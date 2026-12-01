@@ -1,256 +1,202 @@
 {
- "updated": "2026-11-30T11:48:00.798114+00:00",
- "total": 75,
+ "updated": "2026-12-01T02:28:37.614729+00:00",
+ "total": 107,
  "countries": [
+  {
+   "name": "United States",
+   "es": "Estados Unidos",
+   "lat": 39.8,
+   "lon": -98.6,
+   "count": 24,
+   "items": [
+    {
+     "title": "Huckabee accepts Israel Prize on behalf of Trump, says he elevated US-Israel ties 'to new heights'",
+     "link": "https://www.jpost.com/israel-news/article-916675",
+     "source": "JPost.com - The Jerusalem Post - All News from the Middle East, Israel, and the Jewish World",
+     "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3265,w_4898/748665",
+     "ts": 1796093261000,
+     "beat": "medio_oriente",
+     "beatName": "Medio Oriente"
+    },
+    {
+     "title": "‘Global efficacy’: Akeso’s cancer therapy drives share price, US partner’s skyrocketing",
+     "link": "https://www.scmp.com/business/china-business/article/3376363/global-efficacy-akesos-cancer-therapy-drives-share-price-us-partners-skyrocketing",
+     "source": "News - South China Morning Post",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/01/ff249118-158e-40fb-a7d1-ed4f54589b0a_eac01457.jpg?itok=cHBM_nNI&v=1796091550",
+     "ts": 1796091552000,
+     "beat": "china",
+     "beatName": "China"
+    },
+    {
+     "title": "US driver pleads guilty to killing NHL star Johnny Gaudreau and brother",
+     "link": "https://www.theguardian.com/us-news/2026/nov/30/driver-new-jersey-johnny-gaudreau-crash-guilty",
+     "source": "World news | The Guardian",
+     "image": "https://i.guim.co.uk/img/media/b406fb24d0d3dbcee73c8c7893c0781e26e20272/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=d0ad3f185e2a0c31802e9d21f85d5ffa",
+     "ts": 1796090207000,
+     "beat": "actualidad",
+     "beatName": "Actualidad Global"
+    },
+    {
+     "title": "White House: Trump remains committed to disarming Hamas after Gaza briefing",
+     "link": "https://www.jpost.com/middle-east/article-916674",
+     "source": "JPost.com - The Jerusalem Post - All News from the Middle East, Israel, and the Jewish World",
+     "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_2324,w_3486/748663",
+     "ts": 1796088409000,
+     "beat": "medio_oriente",
+     "beatName": "Medio Oriente"
+    },
+    {
+     "title": "US judge pauses execution of Fort Hood shooter",
+     "link": "https://www.dw.com/en/us-judge-pauses-execution-of-fort-hood-shooter/a-80102571?maca=en-rss-en-all-1573-rdf",
+     "source": "Deutsche Welle",
+     "image": "",
+     "ts": 1796087640000,
+     "beat": "actualidad",
+     "beatName": "Actualidad Global"
+    },
+    {
+     "title": "US immigration judge rules pro-Palestinian scholar at Georgetown can be deported",
+     "link": "https://www.jpost.com/international/article-916670",
+     "source": "JPost.com - The Jerusalem Post - All News from the Middle East, Israel, and the Jewish World",
+     "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_735,w_1200/748659",
+     "ts": 1796085188000,
+     "beat": "medio_oriente",
+     "beatName": "Medio Oriente"
+    },
+    {
+     "title": "US judge pauses planned firing squad execution of Fort Hood attacker",
+     "link": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/925e/live/a14aee40-ed13-11f1-99a1-253766e7ad8b.jpg",
+     "ts": 1796084508000,
+     "beat": "actualidad",
+     "beatName": "Actualidad Global"
+    },
+    {
+     "title": "Iran war live: Iran vows new naval steps to counter US blockade ‘soon’",
+     "link": "https://www.aljazeera.com/news/liveblog/2026/12/1/iran-war-live-gas-facility-hit-in-saudi-arabia-houthis-claim-attack?traffic_source=rss",
+     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+     "image": "",
+     "ts": 1796083200000,
+     "beat": "actualidad",
+     "beatName": "Actualidad Global"
+    },
+    {
+     "title": "Iran war live: Iran vows new naval steps to counter US blockade ‘soon’",
+     "link": "https://www.aljazeera.com/news/liveblog/2026/12/1/iran-war-live-gas-facility-hit-in-saudi-arabia-houthis-claim-attack?traffic_source=rss",
+     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+     "image": "",
+     "ts": 1796083200000,
+     "beat": "medio_oriente",
+     "beatName": "Medio Oriente"
+    },
+    {
+     "title": "US judge temporarily halts execution of Fort Hood shooter Nidal Hasan",
+     "link": "https://www.aljazeera.com/news/2026/11/30/us-judge-temporarily-halts-execution-of-fort-hood-shooter-nidal-hasan?traffic_source=rss",
+     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+     "image": "",
+     "ts": 1796083183000,
+     "beat": "actualidad",
+     "beatName": "Actualidad Global"
+    }
+   ]
+  },
   {
    "name": "China",
    "es": "China",
    "lat": 35.9,
    "lon": 104.2,
-   "count": 15,
+   "count": 16,
    "items": [
     {
-     "title": "Democrats prepare to question Nvidia CEO over China chip affair | First Thing",
-     "link": "https://www.theguardian.com/us-news/2026/nov/30/first-thing-democrats-prepare-to-question-nvidia-ceo-over-china-chip-affair",
-     "source": "World news | The Guardian",
-     "image": "https://i.guim.co.uk/img/media/c391870135454dbbbf3565642393a331d1fb82b6/206_426_3114_2491/master/3114.jpg?width=140&quality=85&auto=format&fit=max&s=4e14e8a0a70265d9c37e79db3d07f014",
-     "ts": 1796038161000,
+     "title": "North Korea’s Kim Jong-un takes overnight train to China for first state visit",
+     "link": "https://www.scmp.com/news/china/diplomacy/article/3376362/north-koreas-kim-jong-un-takes-overnight-train-china-first-state-visit",
+     "source": "News - South China Morning Post",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/01/58e7d8af-a228-4ff3-b261-d492cda1dfa9_aeb1f59d.jpg?itok=Unf7hOMv&v=1796090319",
+     "ts": 1796090956000,
+     "beat": "china",
+     "beatName": "China"
+    },
+    {
+     "title": "South Korea’s dilemma over Kim’s China trip: peace hope or nuclear threat?",
+     "link": "https://www.scmp.com/week-asia/politics/article/3376337/south-koreas-dilemma-over-kims-china-trip-peace-hope-or-nuclear-threat",
+     "source": "News - South China Morning Post",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/30/d7367370-b5df-447b-b681-49565e5e59ef_36549f8b.jpg?itok=3CFjeiw1&v=1796050006",
+     "ts": 1796090414000,
+     "beat": "china",
+     "beatName": "China"
+    },
+    {
+     "title": "North Korea's Kim Jong Un heads to China for first state visit",
+     "link": "https://www.npr.org/2026/11/30/g-s1-156285/north-koreas-kim-jong-un-heads-to-china-for-first-state-visit",
+     "source": "NPR Topics: News",
+     "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6788x4525+0+0/resize/6788x4525!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F69%2Fa8%2F9453c2384a00b2321ca8b8705f3c%2Fap26334596576162.jpg",
+     "ts": 1796089644000,
      "beat": "actualidad",
      "beatName": "Actualidad Global"
     },
     {
-     "title": "Seven wonders seen in global landmarks made in Hong Kong Science Park",
-     "link": "https://www.scmp.com/presented/news/hong-kong/topics/7-wonders-made-hong-kong-tech/article/3376060/seven-wonders-seen-global-landmarks-made-hong-kong-science-park",
+     "title": "Hong Kong’s reformed sex crime laws must be explicit on consent",
+     "link": "https://www.scmp.com/opinion/hong-kong-opinion/article/3376130/hong-kongs-reformed-sex-crime-laws-must-be-explicit-consent",
      "source": "News - South China Morning Post",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/2026/11/30/las-vegas.jpg?itok=r1PucP0i",
-     "ts": 1796036893000,
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/28/107bfb05-2cbc-4d9c-9151-be060eb070f4_84deafa6.jpg?itok=tKGYbobP&v=1795860298",
+     "ts": 1796088608000,
      "beat": "china",
      "beatName": "China"
     },
     {
-     "title": "Kick-off for kindness: Hong Kong Football Club holds charity cup for 28th year",
-     "link": "https://www.scmp.com/news/hong-kong/society/article/3376308/kick-kindness-hong-kong-football-club-holds-charity-cup-28th-year",
+     "title": "Foreign carmakers seize initiative in China with blizzard of new model launches",
+     "link": "https://www.scmp.com/business/china-evs/article/3376360/foreign-carmakers-seize-initiative-china-blizzard-new-model-launches",
      "source": "News - South China Morning Post",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/30/9e85c625-b6d7-4425-85dc-43e571bec74b_4fb598ac.jpg?itok=f8z-Vh3o&v=1796033563",
-     "ts": 1796033570000,
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/01/50a18405-17a8-48cc-abda-b7e27cbbec59_01d84039.jpg?itok=WSC0598J&v=1796083597",
+     "ts": 1796086815000,
      "beat": "china",
      "beatName": "China"
     },
     {
-     "title": "As gold’s strategic appeal grows, China’s SOEs look deeper into Africa",
-     "link": "https://www.scmp.com/economy/policy/article/3376269/golds-strategic-appeal-grows-chinas-soes-look-deeper-africa",
+     "title": "SMEs fear cost of Hong Kong’s proposed data breach reporting rules",
+     "link": "https://www.scmp.com/news/hong-kong/society/article/3376341/smes-fear-cost-hong-kongs-proposed-data-breach-reporting-rules",
      "source": "News - South China Morning Post",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/30/5c896a65-231d-4d60-921e-78c59dd6dae0_803df08b.jpg?itok=ieSHjqjc&v=1796022205",
-     "ts": 1796032812000,
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/01/0cf7d2dc-6da8-49ea-9388-a7a2bc30d9b0_8c0fe683.jpg?itok=8w-9gmWy&v=1796056101",
+     "ts": 1796085008000,
      "beat": "china",
      "beatName": "China"
     },
     {
-     "title": "Kim Jong Un to make first state visit to China's Xi Jinping in bid to strengthen ties",
-     "link": "https://www.dw.com/en/kim-jong-un-to-make-first-state-visit-to-china-s-xi-jinping-in-bid-to-strengthen-ties/a-80095243?maca=en-rss-en-all-1573-rdf",
-     "source": "Deutsche Welle",
+     "title": "El norcoreano Kim Jong-un viaja de Pyongyang a Pekín para reunirse con el presidente chino Xi Jinping",
+     "link": "https://www.dw.com/es/el-norcoreano-kim-jong-un-viaja-de-pyongyang-a-pekín-para-reunirse-con-el-presidente-chino-xi-jinping/a-80102561?maca=spa-rss-sp-all-1122-rdf",
+     "source": "Deutsche Welle: DW.COM Spanish",
      "image": "",
-     "ts": 1796032440000,
-     "beat": "actualidad",
-     "beatName": "Actualidad Global"
-    },
-    {
-     "title": "Kim Jong Un to visit China, says state media",
-     "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7584/live/2b4ad270-ec62-11f1-9c48-bfd2486db13d.jpg",
-     "ts": 1796032416000,
-     "beat": "actualidad",
-     "beatName": "Actualidad Global"
-    },
-    {
-     "title": "Hong Kong unveils merger incentives for well-established schools",
-     "link": "https://www.scmp.com/news/hong-kong/education/article/3376302/hong-kong-unveils-merger-incentives-well-established-schools",
-     "source": "News - South China Morning Post",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/30/0b791dbe-64f9-44da-9bd9-b1c8f25df342_b603f4a2.jpg?itok=yR00wJSg&v=1796031328",
-     "ts": 1796031943000,
-     "beat": "china",
-     "beatName": "China"
-    },
-    {
-     "title": "Xi Jinping invites Kim Jong-un to China for state visit",
-     "link": "https://www.theguardian.com/world/2026/nov/30/kim-jong-un-china-state-visit-hosted-by-xi-jinping",
-     "source": "China | The Guardian",
-     "image": "https://i.guim.co.uk/img/media/a406169e168f7dcf703aa177cec24da482d04190/549_79_3358_2687/master/3358.jpg?width=140&quality=85&auto=format&fit=max&s=edbfce97e0da61b2a70e676ebf92402a",
-     "ts": 1796030038000,
-     "beat": "china",
-     "beatName": "China"
-    },
-    {
-     "title": "Hong Kong sets guidelines on how to assess and treat cardiovascular disease",
-     "link": "https://www.scmp.com/news/hong-kong/health-environment/article/3376281/hong-kong-healthcare-body-issues-clinical-guidelines-cardiovascular-disease",
-     "source": "News - South China Morning Post",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/30/59791a19-6a34-4da3-b4a1-d211ffef22f1_6ccb4110.jpg?itok=xZGX_Bm8&v=1796025027",
-     "ts": 1796029039000,
-     "beat": "china",
-     "beatName": "China"
-    },
-    {
-     "title": "How Hong Kong can add business value in the age of agentic AI",
-     "link": "https://www.scmp.com/opinion/hong-kong-opinion/article/3375935/how-hong-kong-can-add-business-value-age-agentic-ai",
-     "source": "News - South China Morning Post",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/30/39b4a3a2-f148-422b-86d2-daadde139e5e_4c58d892.jpg?itok=3X-2H1ow&v=1796006746",
-     "ts": 1796027411000,
-     "beat": "china",
-     "beatName": "China"
-    }
-   ]
-  },
-  {
-   "name": "Spain",
-   "es": "España",
-   "lat": 40.5,
-   "lon": -3.7,
-   "count": 9,
-   "items": [
-    {
-     "title": "Spain election could reopen $1.2b. in Israeli defense contracts canceled by Sánchez - analysis",
-     "link": "https://www.jpost.com/defense-and-tech/article-916579",
-     "source": "JPost.com - The Jerusalem Post - All News from the Middle East, Israel, and the Jewish World",
-     "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3222,w_4825/748528",
-     "ts": 1796041311000,
-     "beat": "medio_oriente",
-     "beatName": "Medio Oriente"
-    },
-    {
-     "title": "Spain's far-right Vox sees path into government with the conservative People's Party",
-     "link": "https://www.dw.com/en/spain-s-far-right-vox-sees-path-into-government-with-the-conservative-people-s-party/a-80096730?maca=en-rss-en-all-1573-rdf",
-     "source": "Deutsche Welle",
-     "image": "",
-     "ts": 1796038680000,
-     "beat": "actualidad",
-     "beatName": "Actualidad Global"
-    },
-    {
-     "title": "Sánchez resigns as leader of Spain’s Socialist party after election defeat – Europe live",
-     "link": "https://www.theguardian.com/world/live/2026/nov/30/spain-conservative-far-right-alberto-nunez-feijoo-vox-pedro-sanchez-europe-latest-news",
-     "source": "World news | The Guardian",
-     "image": "https://i.guim.co.uk/img/media/35ff105f6dfce863d01926f8f889e0fd9b517786/793_204_2754_2203/master/2754.jpg?width=140&quality=85&auto=format&fit=max&s=1f36cda9e05b361965fb33cddc5a8e2b",
-     "ts": 1796038179000,
-     "beat": "actualidad",
-     "beatName": "Actualidad Global"
-    },
-    {
-     "title": "Pedro Sánchez dimite como líder del PSOE y no será diputado tras la derrota electoral en España",
-     "link": "https://www.france24.com/es/europa/20261130-pedro-s%C3%A1nchez-dimite-como-l%C3%ADder-del-psoe-y-no-ser%C3%A1-diputado-tras-la-derrota-electoral-en-espa%C3%B1a",
-     "source": "France 24 - Noticias y actualidad internacional en vivo",
-     "image": "https://s.france24.com/media/display/ed0014cc-ecb0-11f1-8752-2196f73d5710/w:1024/p:16x9/FOTO-PORTADA-ESPANA-PSOE-PEDRO-SANCHEZ.jpg",
-     "ts": 1796038018000,
+     "ts": 1796084100000,
      "beat": "panama_latam",
      "beatName": "Panamá · LatAm"
     },
     {
-     "title": "Pedro Sánchez renuncia a la jefatura del PSOE luego de perder las elecciones generales en España",
-     "link": "https://www.bbc.com/mundo/articles/c9143p78m07yo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Mundo",
-     "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/35a0/live/ecffcb00-ecad-11f1-aefe-a973a49fb758.jpg",
-     "ts": 1796036960000,
-     "beat": "panama_latam",
-     "beatName": "Panamá · LatAm"
-    },
-    {
-     "title": "De Lamborghini a Dolce & Gabbana o el Ritz: por qué España se ha convertido en la nueva meca de las residencias de marca",
-     "link": "https://elpais.com/economia/negocios/2026-11-28/de-lamborghini-a-dolce-gabbana-o-el-ritz-por-que-espana-se-ha-convertido-en-la-nueva-meca-de-las-residencias-de-marca.html",
-     "source": "EL PAÍS Edición América: el periódico global",
-     "image": "https://imagenes.elpais.com/resizer/v2/LUI4RCSOWVC6JMI4NVOCQ2T4MY.jpg?auth=933292089291b8b2b60b5f9c2b9dcc1bf598bb3266f541a12d775653e484e247",
-     "ts": 1796033070000,
-     "beat": "panama_latam",
-     "beatName": "Panamá · LatAm"
-    },
-    {
-     "title": "Trump hails Sanchez’s defeat as world reacts to Spain’s shift to the right",
-     "link": "https://www.aljazeera.com/news/2026/11/30/trump-hails-sanchezs-defeat-as-world-reacts-to-spains-shift-to-the-right?traffic_source=rss",
+     "title": "US warns of ‘significant deterioration in China’s investment climate’",
+     "link": "https://www.aljazeera.com/economy/2026/11/30/us-warns-of-significant-deterioration-in-chinas-investment-climate?traffic_source=rss",
      "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
      "image": "",
-     "ts": 1796029550000,
-     "beat": "medio_oriente",
-     "beatName": "Medio Oriente"
-    },
-    {
-     "title": "Spain’s far right is triumphant, but the left is not defeated",
-     "link": "https://www.aljazeera.com/opinions/2026/11/30/spains-far-right-is-triumphant-but-the-left-is-not-defeated?traffic_source=rss",
-     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-     "image": "",
-     "ts": 1796029081000,
-     "beat": "medio_oriente",
-     "beatName": "Medio Oriente"
-    },
-    {
-     "title": "'Work together, restore Israel-Spain ties': Sa'ar congratulates right-wing on Spanish election win",
-     "link": "https://www.jpost.com/international/article-916551",
-     "source": "JPost.com - The Jerusalem Post - All News from the Middle East, Israel, and the Jewish World",
-     "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4000,w_6000/736998",
-     "ts": 1796027877000,
-     "beat": "medio_oriente",
-     "beatName": "Medio Oriente"
-    }
-   ]
-  },
-  {
-   "name": "Iran",
-   "es": "Irán",
-   "lat": 32.4,
-   "lon": 53.7,
-   "count": 6,
-   "items": [
-    {
-     "title": "Trump: Israel must wait for stable government before launching new strikes on Iran",
-     "link": "https://www.jpost.com/middle-east/iran-news/article-916589",
-     "source": "JPost.com - The Jerusalem Post - All News from the Middle East, Israel, and the Jewish World",
-     "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4335,w_6500/748463",
-     "ts": 1796043801000,
-     "beat": "medio_oriente",
-     "beatName": "Medio Oriente"
-    },
-    {
-     "title": "'Akin to Great Depression': Iran's Rezaei threatens ‘economic crisis’ if US restarts war",
-     "link": "https://www.jpost.com/middle-east/iran-news/article-916574",
-     "source": "JPost.com - The Jerusalem Post - All News from the Middle East, Israel, and the Jewish World",
-     "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_484,w_860/748519",
-     "ts": 1796039125000,
-     "beat": "medio_oriente",
-     "beatName": "Medio Oriente"
-    },
-    {
-     "title": "Iran calls seized Starlink equipment 'lawful spoils', does not address reported military use",
-     "link": "https://www.jpost.com/middle-east/iran-news/article-916572",
-     "source": "JPost.com - The Jerusalem Post - All News from the Middle East, Israel, and the Jewish World",
-     "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3150,w_4724/748505",
-     "ts": 1796037252000,
-     "beat": "medio_oriente",
-     "beatName": "Medio Oriente"
-    },
-    {
-     "title": "Is Iran carrying out double-tap attacks on ships passing through Hormuz?",
-     "link": "https://www.aljazeera.com/news/2026/11/30/is-iran-carrying-out-double-tap-attacks-on-ships-passing-through-hormuz?traffic_source=rss",
-     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-     "image": "",
-     "ts": 1796035991000,
+     "ts": 1796076616000,
      "beat": "actualidad",
      "beatName": "Actualidad Global"
     },
     {
-     "title": "Is Iran carrying out double-tap attacks on ships passing through Hormuz?",
-     "link": "https://www.aljazeera.com/news/2026/11/30/is-iran-carrying-out-double-tap-attacks-on-ships-passing-through-hormuz?traffic_source=rss",
+     "title": "US warns of ‘significant deterioration in China’s investment climate’",
+     "link": "https://www.aljazeera.com/economy/2026/11/30/us-warns-of-significant-deterioration-in-chinas-investment-climate?traffic_source=rss",
      "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
      "image": "",
-     "ts": 1796035991000,
+     "ts": 1796076616000,
      "beat": "medio_oriente",
      "beatName": "Medio Oriente"
     },
     {
-     "title": "Israel trata de convencer ‘in extremis’ a Trump para reactivar la guerra de Irán",
-     "link": "https://elpais.com/internacional/2026-11-30/israel-trata-de-convencer-in-extremis-a-trump-para-reactivar-la-guerra-de-iran.html",
-     "source": "EL PAÍS Edición América: el periódico global",
-     "image": "https://imagenes.elpais.com/resizer/v2/X6FOG5JGANBLNBB73VZ3KDUXTI.JPG?auth=88adc2853040ffb73eabae123ccd5d249ffc35b935c79d3f9ac32735d995d628",
-     "ts": 1796013001000,
-     "beat": "panama_latam",
-     "beatName": "Panamá · LatAm"
+     "title": "China’s new export rules may block US access to robotics hardware",
+     "link": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
+     "source": "Ars Technica",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Tesla-Optimus-robot-conveyor-belt-1152x648.jpg",
+     "ts": 1796076450000,
+     "beat": "tech",
+     "beatName": "Tecnología & IA"
     }
    ]
   },
@@ -259,313 +205,205 @@
    "es": "Israel",
    "lat": 31.0,
    "lon": 34.9,
+   "count": 9,
+   "items": [
+    {
+     "title": "Huckabee accepts Israel Prize on behalf of Trump, says he elevated US-Israel ties 'to new heights'",
+     "link": "https://www.jpost.com/israel-news/article-916675",
+     "source": "JPost.com - The Jerusalem Post - All News from the Middle East, Israel, and the Jewish World",
+     "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3265,w_4898/748665",
+     "ts": 1796093261000,
+     "beat": "medio_oriente",
+     "beatName": "Medio Oriente"
+    },
+    {
+     "title": "Knesset passes first reading of bill to repeal Netanyahu government's judicial selection overhaul",
+     "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916668",
+     "source": "JPost.com - The Jerusalem Post - All News from the Middle East, Israel, and the Jewish World",
+     "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4942,w_7409/748656",
+     "ts": 1796083175000,
+     "beat": "medio_oriente",
+     "beatName": "Medio Oriente"
+    },
+    {
+     "title": "Rafael chairman warns NIS 20 billion defense industry debt threatens Israel's economic standing",
+     "link": "https://www.jpost.com/israel-news/defense-news/article-916666",
+     "source": "JPost.com - The Jerusalem Post - All News from the Middle East, Israel, and the Jewish World",
+     "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3896,w_5843/635074",
+     "ts": 1796079344000,
+     "beat": "medio_oriente",
+     "beatName": "Medio Oriente"
+    },
+    {
+     "title": "Netanyahu calls for mass protest outside Knesset, slams coalition over parliamentary uproar",
+     "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916663",
+     "source": "JPost.com - The Jerusalem Post - All News from the Middle East, Israel, and the Jewish World",
+     "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_537,w_822/748651",
+     "ts": 1796077872000,
+     "beat": "medio_oriente",
+     "beatName": "Medio Oriente"
+    },
+    {
+     "title": "Jerusalem Jewish Film Festival spotlights the diversity of Jewish life and history - preview",
+     "link": "https://www.jpost.com/israel-news/culture/article-916660",
+     "source": "JPost.com - The Jerusalem Post - All News from the Middle East, Israel, and the Jewish World",
+     "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_2664,w_3996/748647",
+     "ts": 1796076176000,
+     "beat": "medio_oriente",
+     "beatName": "Medio Oriente"
+    },
+    {
+     "title": "Beitar Jerusalem claims derby bragging rights as Maccabi Tel Aviv returns to the summit",
+     "link": "https://www.jpost.com/sports/article-916659",
+     "source": "JPost.com - The Jerusalem Post - All News from the Middle East, Israel, and the Jewish World",
+     "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_853,w_1280/748648",
+     "ts": 1796075830000,
+     "beat": "medio_oriente",
+     "beatName": "Medio Oriente"
+    },
+    {
+     "title": "Herzog accepts credentials of new Japanese, Colombian ambassadors to Israel",
+     "link": "https://www.jpost.com/israel-news/article-916656",
+     "source": "JPost.com - The Jerusalem Post - All News from the Middle East, Israel, and the Jewish World",
+     "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_866,w_1280/748642",
+     "ts": 1796075031000,
+     "beat": "medio_oriente",
+     "beatName": "Medio Oriente"
+    },
+    {
+     "title": "Board of Peace officials brief Trump as Israel approves deployment of foreign peacekeepers to Gaza",
+     "link": "https://www.france24.com/en/middle-east/20261130-board-of-peace-officials-brief-trump-as-israel-approves-international-stabilisation-force-in-gaza",
+     "source": "Latest news from the Middle East, daily international news reports - France 24",
+     "image": "https://s.france24.com/media/display/dd1a9bc8-ecfa-11f1-8f0d-1991d4929b54/w:1024/p:16x9/AP26146232383911.jpg",
+     "ts": 1796072397000,
+     "beat": "medio_oriente",
+     "beatName": "Medio Oriente"
+    },
+    {
+     "title": "Roger Waters Claims ‘The Israel Lobby’ Prevented Him From Playing 80 ‘Wall’ Shows at Sphere",
+     "link": "https://www.rollingstone.com/music/music-news/roger-waters-israel-lobby-wall-sphere-1235666036/",
+     "source": "Music – Rolling Stone",
+     "image": "",
+     "ts": 1796055971000,
+     "beat": "musica",
+     "beatName": "Música & Industria"
+    }
+   ]
+  },
+  {
+   "name": "Palestine",
+   "es": "Palestina",
+   "lat": 31.9,
+   "lon": 35.2,
    "count": 6,
    "items": [
     {
-     "title": "Trump: Israel must wait for stable government before launching new strikes on Iran",
-     "link": "https://www.jpost.com/middle-east/iran-news/article-916589",
+     "title": "White House: Trump remains committed to disarming Hamas after Gaza briefing",
+     "link": "https://www.jpost.com/middle-east/article-916674",
      "source": "JPost.com - The Jerusalem Post - All News from the Middle East, Israel, and the Jewish World",
-     "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4335,w_6500/748463",
-     "ts": 1796043801000,
+     "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_2324,w_3486/748663",
+     "ts": 1796088409000,
      "beat": "medio_oriente",
      "beatName": "Medio Oriente"
     },
     {
-     "title": "Vast majority of anti-Netanyahu bloc voters favor Arab support over haredi compromise, poll finds",
-     "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916583",
-     "source": "JPost.com - The Jerusalem Post - All News from the Middle East, Israel, and the Jewish World",
-     "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_5025,w_7537/748526",
-     "ts": 1796042309000,
-     "beat": "medio_oriente",
-     "beatName": "Medio Oriente"
-    },
-    {
-     "title": "Is Israel trying to spoil any post-UNIFIL peacekeeping force in Lebanon?",
-     "link": "https://www.aljazeera.com/features/2026/11/30/is-israel-trying-to-spoil-any-post-unifil-peacekeeping-force-in-lebanon?traffic_source=rss",
+     "title": "Did Palestine just lose its staunchest supporter in Europe?",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/11/30/did-palestine-just-lose-its-staunchest-supporter-in-europe?traffic_source=rss",
      "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
      "image": "",
-     "ts": 1796033712000,
+     "ts": 1796077325000,
      "beat": "actualidad",
      "beatName": "Actualidad Global"
     },
     {
-     "title": "Is Israel trying to spoil any post-UNIFIL peacekeeping force in Lebanon?",
-     "link": "https://www.aljazeera.com/features/2026/11/30/is-israel-trying-to-spoil-any-post-unifil-peacekeeping-force-in-lebanon?traffic_source=rss",
+     "title": "Did Palestine just lose its staunchest supporter in Europe?",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/11/30/did-palestine-just-lose-its-staunchest-supporter-in-europe?traffic_source=rss",
      "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
      "image": "",
-     "ts": 1796033712000,
+     "ts": 1796077325000,
      "beat": "medio_oriente",
      "beatName": "Medio Oriente"
     },
     {
-     "title": "'Work together, restore Israel-Spain ties': Sa'ar congratulates right-wing on Spanish election win",
-     "link": "https://www.jpost.com/international/article-916551",
-     "source": "JPost.com - The Jerusalem Post - All News from the Middle East, Israel, and the Jewish World",
-     "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4000,w_6000/736998",
-     "ts": 1796027877000,
+     "title": "What we know: Spanish journalist assaulted by Israeli settler in the West Bank",
+     "link": "https://www.france24.com/en/tv-shows/truth-or-fake/20261130-what-we-know-spanish-journalist-assaulted-by-israeli-settler-in-the-west-bank",
+     "source": "Latest news from the Middle East, daily international news reports - France 24",
+     "image": "https://s.france24.com/media/display/cf791406-ed07-11f1-8aaa-2196f73d5710/w:1024/p:16x9/Anglais-2026-11-30T19-43-45-744Z.jpg",
+     "ts": 1796075857000,
      "beat": "medio_oriente",
      "beatName": "Medio Oriente"
     },
     {
-     "title": "Israel trata de convencer ‘in extremis’ a Trump para reactivar la guerra de Irán",
-     "link": "https://elpais.com/internacional/2026-11-30/israel-trata-de-convencer-in-extremis-a-trump-para-reactivar-la-guerra-de-iran.html",
-     "source": "EL PAÍS Edición América: el periódico global",
-     "image": "https://imagenes.elpais.com/resizer/v2/X6FOG5JGANBLNBB73VZ3KDUXTI.JPG?auth=88adc2853040ffb73eabae123ccd5d249ffc35b935c79d3f9ac32735d995d628",
-     "ts": 1796013001000,
-     "beat": "panama_latam",
-     "beatName": "Panamá · LatAm"
+     "title": "Board of Peace officials brief Trump as Israel approves deployment of foreign peacekeepers to Gaza",
+     "link": "https://www.france24.com/en/middle-east/20261130-board-of-peace-officials-brief-trump-as-israel-approves-international-stabilisation-force-in-gaza",
+     "source": "Latest news from the Middle East, daily international news reports - France 24",
+     "image": "https://s.france24.com/media/display/dd1a9bc8-ecfa-11f1-8f0d-1991d4929b54/w:1024/p:16x9/AP26146232383911.jpg",
+     "ts": 1796072397000,
+     "beat": "medio_oriente",
+     "beatName": "Medio Oriente"
+    },
+    {
+     "title": "‘Board of Peace’ officials brief Trump and UN on Gaza plan",
+     "link": "https://www.scmp.com/news/world/united-states-canada/article/3376349/board-peace-officials-are-briefing-trump-and-un-gaza-developments",
+     "source": "News - South China Morning Post",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/01/d3b941a0-30df-4d13-b4c9-d5f5428f2874_4f9d3248.jpg?itok=o_QjIMjB&v=1796067145",
+     "ts": 1796067236000,
+     "beat": "china",
+     "beatName": "China"
     }
    ]
   },
   {
-   "name": "India",
-   "es": "India",
-   "lat": 20.6,
-   "lon": 79.0,
+   "name": "United Kingdom",
+   "es": "Reino Unido",
+   "lat": 55.4,
+   "lon": -3.4,
    "count": 5,
    "items": [
     {
-     "title": "Modi revives bill to dramatically redraw India's political map",
-     "link": "https://www.bbc.co.uk/news/articles/c3y0xk5488v9o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/40fb/live/6b798430-eca9-11f1-b49d-d3d9eece4b14.jpg",
-     "ts": 1796033247000,
-     "beat": "actualidad",
-     "beatName": "Actualidad Global"
-    },
-    {
-     "title": "Indonesia’s Papua spaceport plan faces clan revolt as Russia and India circle",
-     "link": "https://www.scmp.com/week-asia/people/article/3376279/indonesias-papua-spaceport-plan-faces-clan-revolt-russia-and-india-circle",
-     "source": "News - South China Morning Post",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/30/efa67022-1291-4982-931d-bc3348a767a5_d654f3ec.jpg?itok=uv52t2HR&v=1796024482",
-     "ts": 1796025619000,
-     "beat": "china",
-     "beatName": "China"
-    },
-    {
-     "title": "India’s Gandhi warns of ‘death of democracy’ over Modi’s parliament expansion",
-     "link": "https://www.scmp.com/news/asia/south-asia/article/3376267/indias-gandhi-warns-death-democracy-over-modis-parliament-expansion",
-     "source": "News - South China Morning Post",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/30/48fe8868-b369-48ab-ac8b-0e10e651ed8d_c3f2f5e7.jpg?itok=hhgW5EqE&v=1796021937",
-     "ts": 1796021939000,
-     "beat": "china",
-     "beatName": "China"
-    },
-    {
-     "title": "Sismos estremecen zonas de Alaska e India pero no causan víctimas ni daños",
-     "link": "https://www.dw.com/es/sismos-estremecen-zonas-de-alaska-e-india-pero-no-causan-víctimas-ni-daños/a-80093964?maca=spa-rss-sp-all-1122-rdf",
-     "source": "Deutsche Welle: DW.COM Spanish",
-     "image": "",
-     "ts": 1796014080000,
-     "beat": "panama_latam",
-     "beatName": "Panamá · LatAm"
-    },
-    {
-     "title": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
-     "link": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/",
-     "source": "TechCrunch",
-     "image": "",
-     "ts": 1795996800000,
-     "beat": "tech",
-     "beatName": "Tecnología & IA"
-    }
-   ]
-  },
-  {
-   "name": "United States",
-   "es": "Estados Unidos",
-   "lat": 39.8,
-   "lon": -98.6,
-   "count": 4,
-   "items": [
-    {
-     "title": "'Akin to Great Depression': Iran's Rezaei threatens ‘economic crisis’ if US restarts war",
-     "link": "https://www.jpost.com/middle-east/iran-news/article-916574",
-     "source": "JPost.com - The Jerusalem Post - All News from the Middle East, Israel, and the Jewish World",
-     "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_484,w_860/748519",
-     "ts": 1796039125000,
-     "beat": "medio_oriente",
-     "beatName": "Medio Oriente"
-    },
-    {
-     "title": "Congress returns ahead of Nvidia hearings and Democrats’ vote for Senate leader – US politics live",
-     "link": "https://www.theguardian.com/us-news/live/2026/nov/30/donald-trump-nvidia-jensen-huang-republicans-democrats-senate-majority-leader-latest-news-updates",
+     "title": "Powell takes aim at Gove’s legacy with sweeping changes to education in England",
+     "link": "https://www.theguardian.com/education/2026/nov/30/powell-education-curriculum-analysis-gove-legacy",
      "source": "World news | The Guardian",
-     "image": "https://i.guim.co.uk/img/media/64ba8040e817c66db39566be7cfba8bd01500879/203_0_2828_2262/master/2828.jpg?width=140&quality=85&auto=format&fit=max&s=936c2a1b58ad1248c4ca5f41e865e25f",
-     "ts": 1796038249000,
+     "image": "https://i.guim.co.uk/img/media/dc1312c0d0a5bd49e96d9b385c7115513f1dae41/212_0_2501_2001/master/2501.jpg?width=140&quality=85&auto=format&fit=max&s=93bcc4b9d69ea1f8d71371456ffc2eaf",
+     "ts": 1796077418000,
      "beat": "actualidad",
      "beatName": "Actualidad Global"
     },
     {
-     "title": "US county court is now paper-only following cybersecurity incident",
-     "link": "https://www.theverge.com/tech/1046182/cyberattack-cook-county-court-paper-only-filings",
-     "source": "The Verge",
-     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23318433/akrales_220309_4977_0182.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-     "ts": 1796034946000,
-     "beat": "tech",
-     "beatName": "Tecnología & IA"
-    },
-    {
-     "title": "Chinese woman helps elderly villagers make US$1.2m a year through online sales",
-     "link": "https://www.scmp.com/news/people-culture/trending-china/article/3376278/chinese-woman-helps-elderly-villagers-make-us12m-year-through-online-sales",
+     "title": "Critics slam UK media over interviews with ex-BBC anchor convicted of child abuse images",
+     "link": "https://www.scmp.com/news/world/europe/article/3376353/critics-slam-uk-media-over-interviews-ex-bbc-anchor-convicted-child-abuse-images",
      "source": "News - South China Morning Post",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/30/17290643-69bd-44d3-958c-46b876686a21_364d03a4.jpg?itok=v-yx4T2g&v=1796024417",
-     "ts": 1796032815000,
-     "beat": "china",
-     "beatName": "China"
-    }
-   ]
-  },
-  {
-   "name": "Pakistan",
-   "es": "Pakistán",
-   "lat": 30.4,
-   "lon": 69.3,
-   "count": 4,
-   "items": [
-    {
-     "title": "Pakistan sends troops to Saudi Arabia to help defend against Houthis",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/11/30/pakistan-sends-troops-to-saudi-arabia-to-help-defend-against-houthis?traffic_source=rss",
-     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-     "image": "",
-     "ts": 1796031781000,
-     "beat": "medio_oriente",
-     "beatName": "Medio Oriente"
-    },
-    {
-     "title": "Can Shehbaz Sharif’s Moscow visit help Pakistan balance its competing ties?",
-     "link": "https://www.aljazeera.com/news-analysis/2026/11/30/can-shehbaz-sharifs-moscow-visit-help-pakistan-balance-its-competing-ties?traffic_source=rss",
-     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-     "image": "",
-     "ts": 1796028262000,
-     "beat": "medio_oriente",
-     "beatName": "Medio Oriente"
-    },
-    {
-     "title": "Pakistan’s first astronaut returns to Earth after historic space mission",
-     "link": "https://www.aljazeera.com/news/2026/11/30/pakistans-first-astronaut-returns-to-earth-after-historic-space-mission?traffic_source=rss",
-     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-     "image": "",
-     "ts": 1796025088000,
-     "beat": "medio_oriente",
-     "beatName": "Medio Oriente"
-    },
-    {
-     "title": "Pakistan police hunt gunmen after 11 miners killed in Balochistan amid rising militancy",
-     "link": "https://www.scmp.com/news/asia/south-asia/article/3376259/pakistan-police-hunt-gunmen-after-11-miners-killed-balochistan-amid-rising-militancy",
-     "source": "News - South China Morning Post",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/30/3f6b8310-9859-4984-9bbe-209860996019_404dfedc.jpg?itok=tv1gQ2_v&v=1796019357",
-     "ts": 1796019361000,
-     "beat": "china",
-     "beatName": "China"
-    }
-   ]
-  },
-  {
-   "name": "Australia",
-   "es": "Australia",
-   "lat": -25.3,
-   "lon": 133.8,
-   "count": 3,
-   "items": [
-    {
-     "title": "Australia pauses Anthropic AI data centre application, firm’s first in country",
-     "link": "https://www.scmp.com/news/asia/australasia/article/3376312/australia-pauses-anthropic-ai-data-centre-application-firms-first-country",
-     "source": "News - South China Morning Post",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/30/96e3cb2c-576b-4942-b122-f61c02fdd6ca_425d6a25.jpg?itok=oflHBrRV&v=1796037738",
-     "ts": 1796037749000,
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/01/71b88013-f645-4c69-81db-e5fa39678cab_5302af0b.jpg?itok=gPg1kmHR&v=1796073339",
+     "ts": 1796072965000,
      "beat": "china",
      "beatName": "China"
     },
     {
-     "title": "Ann Wilson Cancels Sydney Concerts After Breaking Her Leg",
-     "link": "https://www.rollingstone.com/music/music-news/ann-wilson-sydney-concert-cancellation-broken-leg-1235665909/",
-     "source": "Music – Rolling Stone",
-     "image": "",
-     "ts": 1796026535000,
-     "beat": "musica",
-     "beatName": "Música & Industria"
-    },
-    {
-     "title": "Woman Hospitalized After Falling From Balcony at Harry Styles’ Melbourne Concert",
-     "link": "https://www.rollingstone.com/music/music-news/woman-hospitalized-fall-from-balcony-harry-styles-concert-1235665796/",
-     "source": "Music – Rolling Stone",
-     "image": "",
-     "ts": 1795985169000,
-     "beat": "musica",
-     "beatName": "Música & Industria"
-    }
-   ]
-  },
-  {
-   "name": "Russia",
-   "es": "Rusia",
-   "lat": 61.5,
-   "lon": 105.3,
-   "count": 3,
-   "items": [
-    {
-     "title": "Can Shehbaz Sharif’s Moscow visit help Pakistan balance its competing ties?",
-     "link": "https://www.aljazeera.com/news-analysis/2026/11/30/can-shehbaz-sharifs-moscow-visit-help-pakistan-balance-its-competing-ties?traffic_source=rss",
-     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-     "image": "",
-     "ts": 1796028262000,
-     "beat": "medio_oriente",
-     "beatName": "Medio Oriente"
-    },
-    {
-     "title": "Indonesia’s Papua spaceport plan faces clan revolt as Russia and India circle",
-     "link": "https://www.scmp.com/week-asia/people/article/3376279/indonesias-papua-spaceport-plan-faces-clan-revolt-russia-and-india-circle",
-     "source": "News - South China Morning Post",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/30/efa67022-1291-4982-931d-bc3348a767a5_d654f3ec.jpg?itok=uv52t2HR&v=1796024482",
-     "ts": 1796025619000,
-     "beat": "china",
-     "beatName": "China"
-    },
-    {
-     "title": "Russia Is Erasing Memories of the Gulag and Reframing Stalin’s History",
-     "link": "https://www.artnews.com/art-news/news/russia-erasing-memories-gulag-and-reframing-stalin-history-1234808113/",
+     "title": "At Union’s Urging, Victoria and Albert Museum Commits to Pursue London Living Wage Accreditation in 2027",
+     "link": "https://www.artnews.com/art-news/news/victoria-and-albert-museum-union-london-living-wage-accreditation-1234808334/",
      "source": "ARTnews.com",
      "image": "",
-     "ts": 1795804557000,
+     "ts": 1796070704000,
      "beat": "arte",
      "beatName": "Arte · Cultura · Educación"
-    }
-   ]
-  },
-  {
-   "name": "Yemen",
-   "es": "Yemen",
-   "lat": 15.6,
-   "lon": 48.0,
-   "count": 3,
-   "items": [
-    {
-     "title": "Houthis say ‘peace’ proposal sent to Oman for mediation with Saudis",
-     "link": "https://www.aljazeera.com/news/2026/11/30/houthis-say-peace-proposal-sent-to-oman-for-mediation-with-saudis?traffic_source=rss",
-     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-     "image": "",
-     "ts": 1796036821000,
-     "beat": "actualidad",
-     "beatName": "Actualidad Global"
     },
     {
-     "title": "Houthis say ‘peace’ proposal sent to Oman for mediation with Saudis",
-     "link": "https://www.aljazeera.com/news/2026/11/30/houthis-say-peace-proposal-sent-to-oman-for-mediation-with-saudis?traffic_source=rss",
-     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-     "image": "",
-     "ts": 1796036821000,
-     "beat": "medio_oriente",
-     "beatName": "Medio Oriente"
+     "title": "Homeless pair plead guilty to cufflink theft at Prince and Princess of Wales’ mansion",
+     "link": "https://www.scmp.com/news/world/europe/article/3376347/homeless-pair-plead-guilty-cufflink-theft-prince-and-princess-wales-mansion",
+     "source": "News - South China Morning Post",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/01/818ce1a4-6fb1-4cdc-b4e9-cba279aacbda_23572890.jpg?itok=xFqD-NUZ&v=1796064901",
+     "ts": 1796064001000,
+     "beat": "china",
+     "beatName": "China"
     },
     {
-     "title": "Pakistan sends troops to Saudi Arabia to help defend against Houthis",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/11/30/pakistan-sends-troops-to-saudi-arabia-to-help-defend-against-houthis?traffic_source=rss",
-     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-     "image": "",
-     "ts": 1796031781000,
-     "beat": "medio_oriente",
-     "beatName": "Medio Oriente"
+     "title": "UK’s Burnham warns AI could outpace human control, calls for global action",
+     "link": "https://www.scmp.com/news/world/europe/article/3376342/uks-burnham-warns-ai-could-outpace-human-control-calls-global-action",
+     "source": "News - South China Morning Post",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/01/7d17096e-b351-4323-b7ce-01773dab7f0d_19bd91ee.jpg?itok=0-A8o1Od&v=1796056316",
+     "ts": 1796056367000,
+     "beat": "china",
+     "beatName": "China"
     }
    ]
   },
@@ -577,112 +415,427 @@
    "count": 3,
    "items": [
     {
-     "title": "Kim Jong Un to make first state visit to China's Xi Jinping in bid to strengthen ties",
-     "link": "https://www.dw.com/en/kim-jong-un-to-make-first-state-visit-to-china-s-xi-jinping-in-bid-to-strengthen-ties/a-80095243?maca=en-rss-en-all-1573-rdf",
-     "source": "Deutsche Welle",
-     "image": "",
-     "ts": 1796032440000,
+     "title": "North Korea’s Kim Jong-un takes overnight train to China for first state visit",
+     "link": "https://www.scmp.com/news/china/diplomacy/article/3376362/north-koreas-kim-jong-un-takes-overnight-train-china-first-state-visit",
+     "source": "News - South China Morning Post",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/01/58e7d8af-a228-4ff3-b261-d492cda1dfa9_aeb1f59d.jpg?itok=Unf7hOMv&v=1796090319",
+     "ts": 1796090956000,
+     "beat": "china",
+     "beatName": "China"
+    },
+    {
+     "title": "North Korea's Kim Jong Un heads to China for first state visit",
+     "link": "https://www.npr.org/2026/11/30/g-s1-156285/north-koreas-kim-jong-un-heads-to-china-for-first-state-visit",
+     "source": "NPR Topics: News",
+     "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6788x4525+0+0/resize/6788x4525!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F69%2Fa8%2F9453c2384a00b2321ca8b8705f3c%2Fap26334596576162.jpg",
+     "ts": 1796089644000,
      "beat": "actualidad",
      "beatName": "Actualidad Global"
     },
     {
-     "title": "Kim Jong Un to visit China, says state media",
-     "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+     "title": "El norcoreano Kim Jong-un viaja de Pyongyang a Pekín para reunirse con el presidente chino Xi Jinping",
+     "link": "https://www.dw.com/es/el-norcoreano-kim-jong-un-viaja-de-pyongyang-a-pekín-para-reunirse-con-el-presidente-chino-xi-jinping/a-80102561?maca=spa-rss-sp-all-1122-rdf",
+     "source": "Deutsche Welle: DW.COM Spanish",
+     "image": "",
+     "ts": 1796084100000,
+     "beat": "panama_latam",
+     "beatName": "Panamá · LatAm"
+    }
+   ]
+  },
+  {
+   "name": "Russia",
+   "es": "Rusia",
+   "lat": 61.5,
+   "lon": 105.3,
+   "count": 3,
+   "items": [
+    {
+     "title": "Russia proposes local ceasefire to repair power line to Zaporizhzhia nuclear plant",
+     "link": "https://www.scmp.com/news/world/russia-central-asia/article/3376358/russia-proposes-local-ceasefire-repair-power-line-zaporizhzhia-nuclear-plant",
+     "source": "News - South China Morning Post",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/01/46ae4a14-500c-4412-a9e0-44db1bb10448_f5c2c6ae.jpg?itok=uLWYmCD_&v=1796080239",
+     "ts": 1796080309000,
+     "beat": "china",
+     "beatName": "China"
+    },
+    {
+     "title": "Estonia's border shutdown with Russia poses dilemma for families",
+     "link": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss",
      "source": "BBC News",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7584/live/2b4ad270-ec62-11f1-9c48-bfd2486db13d.jpg",
-     "ts": 1796032416000,
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/464b/live/0cef0450-ed0b-11f1-80a2-134e283dd7fd.jpg",
+     "ts": 1796076204000,
      "beat": "actualidad",
      "beatName": "Actualidad Global"
     },
     {
-     "title": "Xi Jinping invites Kim Jong-un to China for state visit",
-     "link": "https://www.theguardian.com/world/2026/nov/30/kim-jong-un-china-state-visit-hosted-by-xi-jinping",
-     "source": "China | The Guardian",
-     "image": "https://i.guim.co.uk/img/media/a406169e168f7dcf703aa177cec24da482d04190/549_79_3358_2687/master/3358.jpg?width=140&quality=85&auto=format&fit=max&s=edbfce97e0da61b2a70e676ebf92402a",
-     "ts": 1796030038000,
+     "title": "Estonia closes Russia border over Ukraine war, alleged sabotage",
+     "link": "https://www.scmp.com/news/world/russia-central-asia/article/3376346/estonia-prepares-shut-russia-border-amid-ukraine-war-tensions",
+     "source": "News - South China Morning Post",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/01/e97f006e-2b3f-4099-a37d-7b1189a9fd3a_282dc0f9.jpg?itok=IDtdVJJI&v=1796060654",
+     "ts": 1796060715000,
      "beat": "china",
      "beatName": "China"
     }
    ]
   },
   {
-   "name": "Lebanon",
-   "es": "Líbano",
-   "lat": 33.9,
-   "lon": 35.9,
+   "name": "Colombia",
+   "es": "Colombia",
+   "lat": 4.6,
+   "lon": -74.3,
+   "count": 3,
+   "items": [
+    {
+     "title": "¿Quién era María Virginia Jiménez, reconocida influencer y empresaria venezolana asesinada a disparos en Medellín? Vínculos con spa y negocios",
+     "link": "https://www.eltiempo.com/colombia/medellin/quien-es-maria-jimenez-reconocida-influencer-y-empresaria-venezolana-asesinada-a-disparos-en-medellin-vinculos-con-spa-y-negocios-que-tenia-3605736",
+     "source": "EL TIEMPO.COM -Colombia",
+     "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/11/30/6b0e1debc37fc.png",
+     "ts": 1796087441000,
+     "beat": "panama_latam",
+     "beatName": "Panamá · LatAm"
+    },
+    {
+     "title": "Metro de Medellín cumple 31 años: así será su expansión con 13 nuevos trenes, el Metro de la 80 y el cable a San Antonio de Prado",
+     "link": "https://www.eltiempo.com/colombia/medellin/metro-de-medellin-cumple-31-anos-asi-sera-su-expansion-con-13-nuevos-trenes-el-metro-de-la-80-y-el-cable-a-san-antonio-de-prado-3605710",
+     "source": "EL TIEMPO.COM -Colombia",
+     "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/11/30/6b0dfb6964aa3.jpeg",
+     "ts": 1796080040000,
+     "beat": "panama_latam",
+     "beatName": "Panamá · LatAm"
+    },
+    {
+     "title": "Hospital Universitario de Santander, HUS, logró certificación internacional en ACV y se consolida como la segunda mejor entidad médica en Colombia",
+     "link": "https://www.eltiempo.com/colombia/santander/hospital-universitario-de-santander-hus-logro-certificacion-internacional-en-acv-y-se-consolida-como-la-segunda-mejor-entidad-medica-en-colombia-3605712",
+     "source": "EL TIEMPO.COM -Colombia",
+     "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2024/12/18/67634f7583998.r_d.646-180-0.jpeg",
+     "ts": 1796080023000,
+     "beat": "panama_latam",
+     "beatName": "Panamá · LatAm"
+    }
+   ]
+  },
+  {
+   "name": "Australia",
+   "es": "Australia",
+   "lat": -25.3,
+   "lon": 133.8,
    "count": 2,
    "items": [
     {
-     "title": "Is Israel trying to spoil any post-UNIFIL peacekeeping force in Lebanon?",
-     "link": "https://www.aljazeera.com/features/2026/11/30/is-israel-trying-to-spoil-any-post-unifil-peacekeeping-force-in-lebanon?traffic_source=rss",
-     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-     "image": "",
-     "ts": 1796033712000,
+     "title": "Bodies of woman and two children found in Sydney a day after husband drowned while fishing",
+     "link": "https://www.bbc.co.uk/news/articles/ck9d762pew2zo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f487/live/91974770-ed16-11f1-8d9d-ab1261085ca0.jpg",
+     "ts": 1796086674000,
      "beat": "actualidad",
      "beatName": "Actualidad Global"
     },
     {
-     "title": "Is Israel trying to spoil any post-UNIFIL peacekeeping force in Lebanon?",
-     "link": "https://www.aljazeera.com/features/2026/11/30/is-israel-trying-to-spoil-any-post-unifil-peacekeeping-force-in-lebanon?traffic_source=rss",
+     "title": "Two children die hours after father drowns in Sydney, with mother later pulled from water",
+     "link": "https://www.theguardian.com/australia-news/2026/dec/01/woman-dead-sydney-wedding-cake-rock-two-children-deceased-riverwood-ntwnfb",
+     "source": "World news | The Guardian",
+     "image": "https://i.guim.co.uk/img/media/5d111f5e2dc3076e77a02444dcc4a66c8dd5f7d8/480_0_4800_3840/master/4800.jpg?width=140&quality=85&auto=format&fit=max&s=f6da041b0a7843f628340f4ba53d4c40",
+     "ts": 1796085918000,
+     "beat": "actualidad",
+     "beatName": "Actualidad Global"
+    }
+   ]
+  },
+  {
+   "name": "Chile",
+   "es": "Chile",
+   "lat": -35.7,
+   "lon": -71.5,
+   "count": 2,
+   "items": [
+    {
+     "title": "Lawmakers in Chile vote down impeachment bid against justice minister",
+     "link": "https://www.aljazeera.com/news/2026/12/1/lawmakers-in-chile-vote-down-impeachment-bid-against-justice-minister?traffic_source=rss",
      "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
      "image": "",
-     "ts": 1796033712000,
+     "ts": 1796086110000,
+     "beat": "actualidad",
+     "beatName": "Actualidad Global"
+    },
+    {
+     "title": "Lawmakers in Chile vote down impeachment bid against justice minister",
+     "link": "https://www.aljazeera.com/news/2026/12/1/lawmakers-in-chile-vote-down-impeachment-bid-against-justice-minister?traffic_source=rss",
+     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+     "image": "",
+     "ts": 1796086110000,
      "beat": "medio_oriente",
      "beatName": "Medio Oriente"
     }
    ]
   },
   {
-   "name": "Myanmar",
-   "es": "Birmania",
-   "lat": 21.9,
-   "lon": 95.9,
+   "name": "Nigeria",
+   "es": "Nigeria",
+   "lat": 9.1,
+   "lon": 8.7,
    "count": 2,
    "items": [
     {
-     "title": "Bus carrying students and school staff crashes in Myanmar, killing 24",
-     "link": "https://www.aljazeera.com/news/2026/11/30/bus-carrying-students-and-school-staff-crashes-in-myanmar-killing-24?traffic_source=rss",
+     "title": "How remote surgery could transform access to healthcare in Nigeria",
+     "link": "https://www.aljazeera.com/news/2026/12/1/how-remote-surgery-could-transform-access-to-healthcare-in-nigeria?traffic_source=rss",
      "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
      "image": "",
-     "ts": 1796033549000,
+     "ts": 1796085803000,
      "beat": "actualidad",
      "beatName": "Actualidad Global"
     },
     {
-     "title": "Bus carrying students and school staff crashes in Myanmar, killing 24",
-     "link": "https://www.aljazeera.com/news/2026/11/30/bus-carrying-students-and-school-staff-crashes-in-myanmar-killing-24?traffic_source=rss",
+     "title": "How remote surgery could transform access to healthcare in Nigeria",
+     "link": "https://www.aljazeera.com/news/2026/12/1/how-remote-surgery-could-transform-access-to-healthcare-in-nigeria?traffic_source=rss",
      "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
      "image": "",
-     "ts": 1796033549000,
+     "ts": 1796085803000,
      "beat": "medio_oriente",
      "beatName": "Medio Oriente"
     }
    ]
   },
   {
-   "name": "Malaysia",
-   "es": "Malasia",
-   "lat": 4.2,
-   "lon": 102.0,
+   "name": "Iran",
+   "es": "Irán",
+   "lat": 32.4,
+   "lon": 53.7,
    "count": 2,
    "items": [
     {
-     "title": "Viral clip of Malaysia kids’ walking event fuels ethnic row, official review",
-     "link": "https://www.scmp.com/week-asia/people/article/3376261/viral-clip-malaysia-kids-walking-event-fuels-ethnic-row-official-review",
+     "title": "Iran war live: Iran vows new naval steps to counter US blockade ‘soon’",
+     "link": "https://www.aljazeera.com/news/liveblog/2026/12/1/iran-war-live-gas-facility-hit-in-saudi-arabia-houthis-claim-attack?traffic_source=rss",
+     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+     "image": "",
+     "ts": 1796083200000,
+     "beat": "actualidad",
+     "beatName": "Actualidad Global"
+    },
+    {
+     "title": "Iran war live: Iran vows new naval steps to counter US blockade ‘soon’",
+     "link": "https://www.aljazeera.com/news/liveblog/2026/12/1/iran-war-live-gas-facility-hit-in-saudi-arabia-houthis-claim-attack?traffic_source=rss",
+     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+     "image": "",
+     "ts": 1796083200000,
+     "beat": "medio_oriente",
+     "beatName": "Medio Oriente"
+    }
+   ]
+  },
+  {
+   "name": "Canada",
+   "es": "Canadá",
+   "lat": 56.1,
+   "lon": -106.3,
+   "count": 2,
+   "items": [
+    {
+     "title": "La maravilla de la naturaleza creada por el impacto de un meteorito gigante en Canadá",
+     "link": "https://www.bbc.com/mundo/articles/cwvg27rm3ez8o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Mundo",
+     "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b46b/live/f01eeae0-ece5-11f1-99b6-a35a62fa4264.jpg",
+     "ts": 1796086451000,
+     "beat": "panama_latam",
+     "beatName": "Panamá · LatAm"
+    },
+    {
+     "title": "Quebec lawmakers can skip oath to King Charles for now, Canada court rules",
+     "link": "https://www.scmp.com/news/world/united-states-canada/article/3376350/quebec-lawmakers-can-skip-oath-king-charles-now-canada-court-rules",
      "source": "News - South China Morning Post",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/30/12cf09d7-e924-417d-a343-722de9d5bba9_05b2ad21.jpg?itok=t3V6bXkQ&v=1796019959",
-     "ts": 1796019966000,
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/01/cbe30a71-2019-48e8-ae89-ecca62c0989a_009aa4b1.jpg?itok=MFO8zGK7&v=1796068973",
+     "ts": 1796069043000,
+     "beat": "china",
+     "beatName": "China"
+    }
+   ]
+  },
+  {
+   "name": "France",
+   "es": "Francia",
+   "lat": 46.2,
+   "lon": 2.2,
+   "count": 2,
+   "items": [
+    {
+     "title": "Cinco años de cárcel para Sarkozy en Francia: ¿por qué fue condenado?",
+     "link": "https://www.france24.com/es/video/20261201-cinco-an%CC%83os-de-ca%CC%81rcel-para-sarkozy-en-francia-por-que%CC%81-fue-condenado",
+     "source": "France 24 - Noticias y actualidad internacional en vivo",
+     "image": "https://s.france24.com/media/display/237e1d42-ed1e-11f1-a165-7f8fe5b7a3f8/w:1024/p:16x9/Cinco-an%CC%83os-de-ca%CC%81rcel-para-Sarkozy-por-que%CC%81-fue-condenado.png",
+     "ts": 1796086181000,
+     "beat": "panama_latam",
+     "beatName": "Panamá · LatAm"
+    },
+    {
+     "title": "France prosecutors seek 17 years in prison for Islamic State propagandist",
+     "link": "https://www.scmp.com/news/world/europe/article/3376343/france-prosecutors-seek-17-years-prison-islamic-state-propagandist",
+     "source": "News - South China Morning Post",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/01/b3490f94-73d7-4356-b644-e7ae2c0ea6e3_f88f86e2.jpg?itok=RHnKe2va&v=1796057724",
+     "ts": 1796057833000,
+     "beat": "china",
+     "beatName": "China"
+    }
+   ]
+  },
+  {
+   "name": "Haiti",
+   "es": "Haití",
+   "lat": 19.0,
+   "lon": -72.3,
+   "count": 2,
+   "items": [
+    {
+     "title": "Bukele defiende su misión en Haití: es \"voluntaria\" y \"no habrá consecuencias\" para quienes la abandonan",
+     "link": "https://www.france24.com/es/am%C3%A9rica-latina/20261201-bukele-defiende-su-misi%C3%B3n-en-hait%C3%AD-es-voluntaria-y-no-habr%C3%A1-consecuencias-para-quienes-la-abandonan",
+     "source": "France 24 - Noticias y actualidad internacional en vivo",
+     "image": "https://s.france24.com/media/display/bec29118-ed1c-11f1-b887-2196f73d5710/w:1024/p:16x9/abc6efcb39b034e1ee7f33e3a742b7b7cc99bdb4w.jpg",
+     "ts": 1796084428000,
+     "beat": "panama_latam",
+     "beatName": "Panamá · LatAm"
+    },
+    {
+     "title": "Today's top news: Occupied Palestinian Territory, Yemen, Myanmar, Sudan, Ukraine, Haiti, Afghanistan",
+     "link": "https://www.unocha.org/news/todays-top-news-occupied-palestinian-territory-yemen-myanmar-sudan-ukraine-haiti-afghanistan",
+     "source": "OCHA - United Nations Office for the Coordination of Humanitarian Affairs",
+     "image": "https://www.unocha.org/sites/default/files/styles/medium/public/2026-11/YEM_112026_UNOCHA_%28101%29.jpg",
+     "ts": 1796065164000,
+     "beat": "desastres",
+     "beatName": "Desastres Naturales"
+    }
+   ]
+  },
+  {
+   "name": "Ukraine",
+   "es": "Ucrania",
+   "lat": 48.4,
+   "lon": 31.2,
+   "count": 2,
+   "items": [
+    {
+     "title": "Today's top news: Occupied Palestinian Territory, Yemen, Myanmar, Sudan, Ukraine, Haiti, Afghanistan",
+     "link": "https://www.unocha.org/news/todays-top-news-occupied-palestinian-territory-yemen-myanmar-sudan-ukraine-haiti-afghanistan",
+     "source": "OCHA - United Nations Office for the Coordination of Humanitarian Affairs",
+     "image": "https://www.unocha.org/sites/default/files/styles/medium/public/2026-11/YEM_112026_UNOCHA_%28101%29.jpg",
+     "ts": 1796065164000,
+     "beat": "desastres",
+     "beatName": "Desastres Naturales"
+    },
+    {
+     "title": "Estonia closes Russia border over Ukraine war, alleged sabotage",
+     "link": "https://www.scmp.com/news/world/russia-central-asia/article/3376346/estonia-prepares-shut-russia-border-amid-ukraine-war-tensions",
+     "source": "News - South China Morning Post",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/01/e97f006e-2b3f-4099-a37d-7b1189a9fd3a_282dc0f9.jpg?itok=IDtdVJJI&v=1796060654",
+     "ts": 1796060715000,
+     "beat": "china",
+     "beatName": "China"
+    }
+   ]
+  },
+  {
+   "name": "Turkey",
+   "es": "Turquía",
+   "lat": 38.9,
+   "lon": 35.2,
+   "count": 2,
+   "items": [
+    {
+     "title": "Jailed Istanbul Mayor receives Belgian degree, potentially clearing path to presidency",
+     "link": "https://www.jpost.com/international/article-916667",
+     "source": "JPost.com - The Jerusalem Post - All News from the Middle East, Israel, and the Jewish World",
+     "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3648,w_5472/748655",
+     "ts": 1796079348000,
+     "beat": "medio_oriente",
+     "beatName": "Medio Oriente"
+    },
+    {
+     "title": "Jailed Erdogan rival Imamoglu gets new degree, reviving Turkey presidential hopes",
+     "link": "https://www.scmp.com/news/world/europe/article/3376356/jailed-erdogan-rival-imamoglu-gets-new-degree-reviving-turkey-presidential-hopes",
+     "source": "News - South China Morning Post",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/01/6a3c0e72-eb4d-4c9d-bd12-127b8b931f10_045c6e07.jpg?itok=GBtx41CF&v=1796077154",
+     "ts": 1796077267000,
+     "beat": "china",
+     "beatName": "China"
+    }
+   ]
+  },
+  {
+   "name": "Japan",
+   "es": "Japón",
+   "lat": 36.2,
+   "lon": 138.3,
+   "count": 2,
+   "items": [
+    {
+     "title": "PLA Daily slams Japan’s push to accelerate military expansion near Taiwan",
+     "link": "https://www.scmp.com/news/china/military/article/3376324/pla-daily-slams-japans-push-accelerate-military-expansion-near-taiwan",
+     "source": "News - South China Morning Post",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/30/9645830c-af09-4ef3-bbfb-de74adca64d2_9d04fe3e.jpg?itok=3g9P43aQ&v=1796041953",
+     "ts": 1796086813000,
      "beat": "china",
      "beatName": "China"
     },
     {
-     "title": "Japanese woman dies in third fatal fall at Malaysia’s KLIA2 airport this year",
-     "link": "https://www.scmp.com/week-asia/people/article/3376247/japanese-woman-dies-third-fatal-fall-malaysias-klia2-airport-year",
+     "title": "Why Japan’s multimillion-dollar push to make basic drugs may still fall short",
+     "link": "https://www.scmp.com/week-asia/politics/article/3376292/why-japans-multi-billion-yen-push-make-basic-drugs-may-still-fall-short",
      "source": "News - South China Morning Post",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/30/75c30be1-65bb-431f-b248-cf2477194307_a7186da0.jpg?itok=ZULkxMgh&v=1796014503",
-     "ts": 1796014506000,
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/30/e8ce1c78-1fd8-49b7-9edd-d96fdd372f6b_64eabc6b.jpg?itok=Mlg-qjNn&v=1796028082",
+     "ts": 1796083223000,
      "beat": "china",
      "beatName": "China"
+    }
+   ]
+  },
+  {
+   "name": "Italy",
+   "es": "Italia",
+   "lat": 41.9,
+   "lon": 12.6,
+   "count": 1,
+   "items": [
+    {
+     "title": "Jeff Koons’s Ex-Wife ‘La Cicciolina’ Runs for Mayor of Rome",
+     "link": "https://news.artnet.com/artnet-bulletin/jeff-koonss-ex-wife-la-cicciolina-runs-for-mayor-of-rome-2843306",
+     "source": "Artnet News",
+     "image": "",
+     "ts": 1796049469000,
+     "beat": "arte",
+     "beatName": "Arte · Cultura · Educación"
+    }
+   ]
+  },
+  {
+   "name": "Bolivia",
+   "es": "Bolivia",
+   "lat": -16.3,
+   "lon": -63.6,
+   "count": 1,
+   "items": [
+    {
+     "title": "Caos en Bolivia: transportistas desafían el estado de excepción e inician una huelga indefinida",
+     "link": "https://www.france24.com/es/am%C3%A9rica-latina/20261201-caos-en-bolivia-transportistas-desaf%C3%ADan-el-estado-de-excepci%C3%B3n-e-inician-una-huelga-indefinida",
+     "source": "France 24 - Noticias y actualidad internacional en vivo",
+     "image": "https://s.france24.com/media/display/edd52478-ed2d-11f1-a4ed-f9cf020caef6/w:1024/p:16x9/95d454da85ef1c082223fb2852a553ae07063c1aw.jpg",
+     "ts": 1796091873000,
+     "beat": "panama_latam",
+     "beatName": "Panamá · LatAm"
+    }
+   ]
+  },
+  {
+   "name": "Ecuador",
+   "es": "Ecuador",
+   "lat": -1.8,
+   "lon": -78.2,
+   "count": 1,
+   "items": [
+    {
+     "title": "Noboa celebra triunfo de la \"democracia plena\" en Ecuador, mientras el correísmo cuestiona los resultados",
+     "link": "https://www.france24.com/es/am%C3%A9rica-latina/20261201-noboa-celebra-triunfo-de-la-democracia-plena-en-ecuador-mientras-el-corre%C3%ADsmo-cuestiona-los-resultados",
+     "source": "France 24 - Noticias y actualidad internacional en vivo",
+     "image": "https://s.france24.com/media/display/6c41bc40-ed29-11f1-8298-f3f429403790/w:1024/p:16x9/33d3f16c5835dd7c3147f750a1dbfe63d025c4a9w.jpg",
+     "ts": 1796089942000,
+     "beat": "panama_latam",
+     "beatName": "Panamá · LatAm"
     }
    ]
   },
@@ -694,119 +847,209 @@
    "count": 1,
    "items": [
     {
-     "title": "Katseye Postpone Mexico City Show Due to Illness",
-     "link": "https://www.rollingstone.com/music/music-news/katseye-postpone-mexico-city-show-illness-1235665715/",
-     "source": "Music – Rolling Stone",
-     "image": "",
-     "ts": 1795966913000,
-     "beat": "musica",
-     "beatName": "Música & Industria"
-    }
-   ]
-  },
-  {
-   "name": "United Kingdom",
-   "es": "Reino Unido",
-   "lat": 55.4,
-   "lon": -3.4,
-   "count": 1,
-   "items": [
-    {
-     "title": "Burnham to face liaison committee as report says tactical voting could deliver 300-seat progressive majority – UK politics live",
-     "link": "https://www.theguardian.com/politics/live/2026/nov/30/andy-burnham-liaison-committee-electoral-reform-proportional-representation-lib-dems-greens-conservatives-uk-politics-latest-news-updates",
-     "source": "World news | The Guardian",
-     "image": "https://i.guim.co.uk/img/media/3997e4185036c6620eb0e6f8a6b2c73d3e89dda8/249_0_4449_3560/master/4449.jpg?width=140&quality=85&auto=format&fit=max&s=c6f91e5cdb6593aa7a9605ea5d99040d",
-     "ts": 1796038564000,
-     "beat": "actualidad",
-     "beatName": "Actualidad Global"
-    }
-   ]
-  },
-  {
-   "name": "Panama",
-   "es": "Panamá",
-   "lat": 8.5,
-   "lon": -80.8,
-   "count": 1,
-   "items": [
-    {
-     "title": "Mina de Donoso: Panamá destinará hasta B/.28.9 millones a asesorías mientras prepara consulta ciudadana",
-     "link": "https://ensegundos.com.pa/2026/11/30/mina-de-donoso-panama-destinara-hasta-b-28-9-millones-a-asesorias-mientras-prepara-consulta-ciudadana/?utm_source=rss&utm_medium=rss&utm_campaign=mina-de-donoso-panama-destinara-hasta-b-28-9-millones-a-asesorias-mientras-prepara-consulta-ciudadana",
+     "title": "Madres buscadoras y estudiantes realizan pega de boletines de desaparecidos en México",
+     "link": "https://ensegundos.com.pa/2026/11/30/madres-buscadoras-y-estudiantes-realizan-pega-de-boletines-de-desaparecidos-en-mexico/?utm_source=rss&utm_medium=rss&utm_campaign=madres-buscadoras-y-estudiantes-realizan-pega-de-boletines-de-desaparecidos-en-mexico",
      "source": "En Segundos Panama",
-     "image": "",
-     "ts": 1796036425000,
+     "image": "https://ensegundos.com.pa/wp-content/uploads/2026/11/ersonas-desaparecidas-participan-durante-una-jornada-de-difusion-de-volantes.jpg",
+     "ts": 1796085048000,
      "beat": "panama_latam",
      "beatName": "Panamá · LatAm"
     }
    ]
   },
   {
-   "name": "Colombia",
-   "es": "Colombia",
-   "lat": 4.6,
-   "lon": -74.3,
+   "name": "El Salvador",
+   "es": "El Salvador",
+   "lat": 13.8,
+   "lon": -88.9,
    "count": 1,
    "items": [
     {
-     "title": "Pico y placa en Medellín para el lunes 30 de noviembre de 2026: conozca las restricciones y los horarios para carros, motos y taxis",
-     "link": "https://www.eltiempo.com/colombia/medellin/pico-y-placa-en-medellin-para-el-lunes-30-de-noviembre-de-2026-conozca-las-restricciones-y-los-horarios-para-carros-motos-y-taxis-3604885",
-     "source": "EL TIEMPO.COM -Colombia",
-     "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2023/09/19/650997ec903fb.png",
-     "ts": 1796023800000,
+     "title": "Bukele defiende su misión en Haití: es \"voluntaria\" y \"no habrá consecuencias\" para quienes la abandonan",
+     "link": "https://www.france24.com/es/am%C3%A9rica-latina/20261201-bukele-defiende-su-misi%C3%B3n-en-hait%C3%AD-es-voluntaria-y-no-habr%C3%A1-consecuencias-para-quienes-la-abandonan",
+     "source": "France 24 - Noticias y actualidad internacional en vivo",
+     "image": "https://s.france24.com/media/display/bec29118-ed1c-11f1-b887-2196f73d5710/w:1024/p:16x9/abc6efcb39b034e1ee7f33e3a742b7b7cc99bdb4w.jpg",
+     "ts": 1796084428000,
      "beat": "panama_latam",
      "beatName": "Panamá · LatAm"
     }
    ]
   },
   {
-   "name": "Saudi Arabia",
-   "es": "Arabia Saudita",
-   "lat": 23.9,
-   "lon": 45.1,
+   "name": "Argentina",
+   "es": "Argentina",
+   "lat": -38.4,
+   "lon": -63.6,
    "count": 1,
    "items": [
     {
-     "title": "Pakistan sends troops to Saudi Arabia to help defend against Houthis",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/11/30/pakistan-sends-troops-to-saudi-arabia-to-help-defend-against-houthis?traffic_source=rss",
-     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+     "title": "YPF, ENI y compañía emiratí firman la mayor inversión privada de la historia de Argentina",
+     "link": "https://ensegundos.com.pa/2026/11/30/ypf-eni-y-compania-emirati-firman-la-mayor-inversion-privada-de-la-historia-de-argentina/?utm_source=rss&utm_medium=rss&utm_campaign=ypf-eni-y-compania-emirati-firman-la-mayor-inversion-privada-de-la-historia-de-argentina",
+     "source": "En Segundos Panama",
+     "image": "https://ensegundos.com.pa/wp-content/uploads/2026/11/compania-energetica-italiana-Eni-Claudio-Descalzi-el-presidente-de-Argentina-Javier-Milei2.jpg",
+     "ts": 1796083241000,
+     "beat": "panama_latam",
+     "beatName": "Panamá · LatAm"
+    }
+   ]
+  },
+  {
+   "name": "Venezuela",
+   "es": "Venezuela",
+   "lat": 6.4,
+   "lon": -66.6,
+   "count": 1,
+   "items": [
+    {
+     "title": "Venezuela: Machado promete un “entorno más atractivo” para la inversión en su programa de gobierno",
+     "link": "https://www.france24.com/es/am%C3%A9rica-latina/20261130-venezuela-machado-promete-un-entorno-m%C3%A1s-atractivo-para-la-inversi%C3%B3n-en-su-programa-de-gobierno",
+     "source": "France 24 - Noticias y actualidad internacional en vivo",
      "image": "",
-     "ts": 1796031781000,
+     "ts": 1796083122000,
+     "beat": "panama_latam",
+     "beatName": "Panamá · LatAm"
+    }
+   ]
+  },
+  {
+   "name": "Yemen",
+   "es": "Yemen",
+   "lat": 15.6,
+   "lon": 48.0,
+   "count": 1,
+   "items": [
+    {
+     "title": "Today's top news: Occupied Palestinian Territory, Yemen, Myanmar, Sudan, Ukraine, Haiti, Afghanistan",
+     "link": "https://www.unocha.org/news/todays-top-news-occupied-palestinian-territory-yemen-myanmar-sudan-ukraine-haiti-afghanistan",
+     "source": "OCHA - United Nations Office for the Coordination of Humanitarian Affairs",
+     "image": "https://www.unocha.org/sites/default/files/styles/medium/public/2026-11/YEM_112026_UNOCHA_%28101%29.jpg",
+     "ts": 1796065164000,
+     "beat": "desastres",
+     "beatName": "Desastres Naturales"
+    }
+   ]
+  },
+  {
+   "name": "Afghanistan",
+   "es": "Afganistán",
+   "lat": 33.9,
+   "lon": 67.7,
+   "count": 1,
+   "items": [
+    {
+     "title": "Today's top news: Occupied Palestinian Territory, Yemen, Myanmar, Sudan, Ukraine, Haiti, Afghanistan",
+     "link": "https://www.unocha.org/news/todays-top-news-occupied-palestinian-territory-yemen-myanmar-sudan-ukraine-haiti-afghanistan",
+     "source": "OCHA - United Nations Office for the Coordination of Humanitarian Affairs",
+     "image": "https://www.unocha.org/sites/default/files/styles/medium/public/2026-11/YEM_112026_UNOCHA_%28101%29.jpg",
+     "ts": 1796065164000,
+     "beat": "desastres",
+     "beatName": "Desastres Naturales"
+    }
+   ]
+  },
+  {
+   "name": "Myanmar",
+   "es": "Birmania",
+   "lat": 21.9,
+   "lon": 95.9,
+   "count": 1,
+   "items": [
+    {
+     "title": "Today's top news: Occupied Palestinian Territory, Yemen, Myanmar, Sudan, Ukraine, Haiti, Afghanistan",
+     "link": "https://www.unocha.org/news/todays-top-news-occupied-palestinian-territory-yemen-myanmar-sudan-ukraine-haiti-afghanistan",
+     "source": "OCHA - United Nations Office for the Coordination of Humanitarian Affairs",
+     "image": "https://www.unocha.org/sites/default/files/styles/medium/public/2026-11/YEM_112026_UNOCHA_%28101%29.jpg",
+     "ts": 1796065164000,
+     "beat": "desastres",
+     "beatName": "Desastres Naturales"
+    }
+   ]
+  },
+  {
+   "name": "Sudan",
+   "es": "Sudán",
+   "lat": 12.9,
+   "lon": 30.2,
+   "count": 1,
+   "items": [
+    {
+     "title": "Today's top news: Occupied Palestinian Territory, Yemen, Myanmar, Sudan, Ukraine, Haiti, Afghanistan",
+     "link": "https://www.unocha.org/news/todays-top-news-occupied-palestinian-territory-yemen-myanmar-sudan-ukraine-haiti-afghanistan",
+     "source": "OCHA - United Nations Office for the Coordination of Humanitarian Affairs",
+     "image": "https://www.unocha.org/sites/default/files/styles/medium/public/2026-11/YEM_112026_UNOCHA_%28101%29.jpg",
+     "ts": 1796065164000,
+     "beat": "desastres",
+     "beatName": "Desastres Naturales"
+    }
+   ]
+  },
+  {
+   "name": "United Arab Emirates",
+   "es": "Emiratos Árabes",
+   "lat": 23.4,
+   "lon": 53.8,
+   "count": 1,
+   "items": [
+    {
+     "title": "UAE's Nusseibeh gains ground despite UN chief race deadlock",
+     "link": "https://www.jpost.com/international/article-916676",
+     "source": "JPost.com - The Jerusalem Post - All News from the Middle East, Israel, and the Jewish World",
+     "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1280,w_1920/748667",
+     "ts": 1796094287000,
      "beat": "medio_oriente",
      "beatName": "Medio Oriente"
     }
    ]
   },
   {
-   "name": "Dem. Rep. Congo",
-   "es": "RD Congo",
-   "lat": -4.0,
-   "lon": 21.8,
+   "name": "Guyana",
+   "es": "Guyana",
+   "lat": 4.9,
+   "lon": -58.9,
    "count": 1,
    "items": [
     {
-     "title": "Congo Ebola deaths pass 6,000, attacks on health workers disrupt response",
-     "link": "https://www.scmp.com/news/world/africa/article/3376306/congo-ebola-deaths-pass-6000-while-attacks-health-workers-disrupt-response",
-     "source": "News - South China Morning Post",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/30/2f063d7c-08b6-4f63-ad39-2aa0d9819253_40b3d365.jpg?itok=LCvFkyif&v=1796032523",
-     "ts": 1796032532000,
-     "beat": "china",
-     "beatName": "China"
+     "title": "US immigration judge rules pro-Palestinian scholar at Georgetown can be deported",
+     "link": "https://www.jpost.com/international/article-916670",
+     "source": "JPost.com - The Jerusalem Post - All News from the Middle East, Israel, and the Jewish World",
+     "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_735,w_1200/748659",
+     "ts": 1796085188000,
+     "beat": "medio_oriente",
+     "beatName": "Medio Oriente"
     }
    ]
   },
   {
-   "name": "Indonesia",
-   "es": "Indonesia",
-   "lat": -0.8,
-   "lon": 113.9,
+   "name": "Poland",
+   "es": "Polonia",
+   "lat": 51.9,
+   "lon": 19.1,
    "count": 1,
    "items": [
     {
-     "title": "Indonesia’s Papua spaceport plan faces clan revolt as Russia and India circle",
-     "link": "https://www.scmp.com/week-asia/people/article/3376279/indonesias-papua-spaceport-plan-faces-clan-revolt-russia-and-india-circle",
+     "title": "Poland’s president blocks bid to ease restrictions on abortion",
+     "link": "https://www.aljazeera.com/news/2026/11/30/polands-president-blocks-bid-to-ease-restrictions-on-abortion?traffic_source=rss",
+     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+     "image": "",
+     "ts": 1796072088000,
+     "beat": "medio_oriente",
+     "beatName": "Medio Oriente"
+    }
+   ]
+  },
+  {
+   "name": "Korea",
+   "es": "Corea del Sur",
+   "lat": 35.9,
+   "lon": 127.8,
+   "count": 1,
+   "items": [
+    {
+     "title": "South Korea’s dilemma over Kim’s China trip: peace hope or nuclear threat?",
+     "link": "https://www.scmp.com/week-asia/politics/article/3376337/south-koreas-dilemma-over-kims-china-trip-peace-hope-or-nuclear-threat",
      "source": "News - South China Morning Post",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/30/efa67022-1291-4982-931d-bc3348a767a5_d654f3ec.jpg?itok=uv52t2HR&v=1796024482",
-     "ts": 1796025619000,
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/30/d7367370-b5df-447b-b681-49565e5e59ef_36549f8b.jpg?itok=3CFjeiw1&v=1796050006",
+     "ts": 1796090414000,
      "beat": "china",
      "beatName": "China"
     }
@@ -820,11 +1063,47 @@
    "count": 1,
    "items": [
     {
-     "title": "Over 8 in 10 Singapore residents back death penalty for serious crimes, survey shows",
-     "link": "https://www.scmp.com/news/asia/southeast-asia/article/3376283/over-8-10-singapore-residents-back-death-penalty-serious-crimes-survey-shows",
+     "title": "Singapore jails ‘serial voyeur’ for taking 203 upskirt photos of colleague during affair",
+     "link": "https://www.scmp.com/news/asia/southeast-asia/article/3376361/singapore-jails-serial-voyeur-taking-203-upskirt-photos-colleague-during-affair",
      "source": "News - South China Morning Post",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/30/8da2613a-a1fb-400c-a26c-7419e9ed59b5_e69895a7.jpg?itok=bva5UK2P&v=1796025283",
-     "ts": 1796025287000,
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/01/461641e2-59ba-4700-a077-b67626d1b87d_1e279637.jpg?itok=8mpxV3wC&v=1796088300",
+     "ts": 1796088310000,
+     "beat": "china",
+     "beatName": "China"
+    }
+   ]
+  },
+  {
+   "name": "Brazil",
+   "es": "Brasil",
+   "lat": -14.2,
+   "lon": -51.9,
+   "count": 1,
+   "items": [
+    {
+     "title": "Chinese ambassador to Brazil denies ‘China shock’ as Brasilia steps up trade defences",
+     "link": "https://www.scmp.com/news/china/article/3376354/chinese-ambassador-brazil-denies-china-shock-brasilia-steps-trade-defences",
+     "source": "News - South China Morning Post",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/01/334f284f-d293-4751-9318-d88d47508ec5_e280b4e6.jpg?itok=xF3ET88d&v=1796075126",
+     "ts": 1796075137000,
+     "beat": "china",
+     "beatName": "China"
+    }
+   ]
+  },
+  {
+   "name": "Netherlands",
+   "es": "Países Bajos",
+   "lat": 52.1,
+   "lon": 5.3,
+   "count": 1,
+   "items": [
+    {
+     "title": "EU backs Netherlands in fight over US curbs on ASML’s China business: ‘agreed not imposed’",
+     "link": "https://www.scmp.com/news/china/diplomacy/article/3376345/agreed-not-imposed-eu-backs-netherlands-fight-over-us-curbs-asmls-china-business",
+     "source": "News - South China Morning Post",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/01/2ffae751-0e0e-4171-83c3-2e7f27197d43_484bd6cf.jpg?itok=INgQqZMY&v=1796059763",
+     "ts": 1796059770000,
      "beat": "china",
      "beatName": "China"
     }
