@@ -1,80 +1,88 @@
 {
- "updated": "2026-12-11T12:06:45.818580+00:00",
+ "updated": "2026-12-12T05:56:41.497817+00:00",
  "terms": [
   {
-   "term": "eisenkot",
-   "count": 10
-  },
-  {
-   "term": "2026",
-   "count": 8
-  },
-  {
-   "term": "israeli",
-   "count": 8
-  },
-  {
-   "term": "china",
-   "count": 8
-  },
-  {
-   "term": "dies",
-   "count": 7
-  },
-  {
-   "term": "alaska",
-   "count": 7
-  },
-  {
-   "term": "hong",
-   "count": 7
-  },
-  {
-   "term": "kong",
-   "count": 7
-  },
-  {
-   "term": "american",
-   "count": 6
-  },
-  {
-   "term": "game",
-   "count": 6
-  },
-  {
-   "term": "trump",
-   "count": 6
-  },
-  {
-   "term": "government",
-   "count": 6
-  },
-  {
-   "term": "mclean",
-   "count": 5
-  },
-  {
-   "term": "2027",
-   "count": 5
+   "term": "milwaukee",
+   "count": 13
   },
   {
    "term": "data",
+   "count": 10
+  },
+  {
+   "term": "alaska",
+   "count": 10
+  },
+  {
+   "term": "trump",
+   "count": 9
+  },
+  {
+   "term": "mosque",
+   "count": 9
+  },
+  {
+   "term": "china",
+   "count": 9
+  },
+  {
+   "term": "israel",
+   "count": 8
+  },
+  {
+   "term": "shooting",
+   "count": 8
+  },
+  {
+   "term": "government",
+   "count": 7
+  },
+  {
+   "term": "attack",
+   "count": 7
+  },
+  {
+   "term": "holiday",
+   "count": 6
+  },
+  {
+   "term": "know",
+   "count": 6
+  },
+  {
+   "term": "show",
    "count": 5
   },
   {
-   "term": "netanyahu",
+   "term": "dead",
    "count": 5
   },
   {
-   "term": "japan",
+   "term": "song",
    "count": 5
   },
   {
-   "term": "orange",
+   "term": "muslim",
    "count": 5
   },
   {
-   "term": "alert",
+   "term": "ukraine",
+   "count": 5
+  },
+  {
+   "term": "senate",
+   "count": 5
+  },
+  {
+   "term": "passes",
+   "count": 5
+  },
+  {
+   "term": "bill",
+   "count": 5
+  },
+  {
+   "term": "kills",
    "count": 5
   },
   {
@@ -82,19 +90,11 @@
    "count": 5
   },
   {
-   "term": "baby",
+   "term": "christmas",
    "count": 4
   },
   {
-   "term": "singer",
-   "count": 4
-  },
-  {
-   "term": "songwriter",
-   "count": 4
-  },
-  {
-   "term": "album",
+   "term": "blue",
    "count": 4
   },
   {
@@ -102,69 +102,65 @@
    "count": 4
   },
   {
-   "term": "show",
+   "term": "world",
    "count": 4
   },
   {
-   "term": "artist",
+   "term": "2026",
    "count": 4
   },
   {
-   "term": "dream",
+   "term": "state",
    "count": 4
   },
   {
-   "term": "pioneer",
+   "term": "york",
    "count": 4
   },
   {
-   "term": "works",
+   "term": "russia",
    "count": 4
   }
  ],
  "entities": [
   {
+   "name": "Milwaukee",
+   "count": 12
+  },
+  {
+   "name": "Alaska",
+   "count": 10
+  },
+  {
+   "name": "Trump",
+   "count": 8
+  },
+  {
    "name": "China",
    "count": 8
   },
   {
-   "name": "Alaska",
-   "count": 7
-  },
-  {
-   "name": "Don McLean",
+   "name": "Muslim",
    "count": 5
   },
   {
-   "name": "American Pie",
+   "name": "Ukraine",
    "count": 5
   },
   {
-   "name": "Trump",
-   "count": 5
+   "name": "Ryanair",
+   "count": 4
   },
   {
-   "name": "Eisenkot",
-   "count": 5
+   "name": "Iran",
+   "count": 4
+  },
+  {
+   "name": "Israel",
+   "count": 4
   },
   {
    "name": "Orange",
-   "count": 5
-  },
-  {
-   "name": "Hong Kong",
-   "count": 5
-  },
-  {
-   "name": "Stream",
-   "count": 4
-  },
-  {
-   "name": "Punch",
-   "count": 4
-  },
-  {
-   "name": "Japan",
    "count": 4
   },
   {
@@ -172,7 +168,35 @@
    "count": 4
   },
   {
-   "name": "Venezuela",
+   "name": "Japan",
+   "count": 4
+  },
+  {
+   "name": "Hong Kong",
+   "count": 4
+  },
+  {
+   "name": "Christmas",
+   "count": 3
+  },
+  {
+   "name": "Blue Light",
+   "count": 3
+  },
+  {
+   "name": "Russia",
+   "count": 3
+  },
+  {
+   "name": "Maryland",
+   "count": 3
+  },
+  {
+   "name": "US Senate",
+   "count": 3
+  },
+  {
+   "name": "Yemen",
    "count": 3
   },
   {
@@ -180,43 +204,19 @@
    "count": 3
   },
   {
-   "name": "Sudan",
+   "name": "Eisenkot",
    "count": 3
   },
   {
-   "name": "Israeli",
-   "count": 3
-  },
-  {
-   "name": "Ukraine",
-   "count": 3
-  },
-  {
-   "name": "Israel",
-   "count": 3
-  },
-  {
-   "name": "Michael McDonald",
+   "name": "Anxiety",
    "count": 2
   },
   {
-   "name": "Vincent",
+   "name": "The Weeknd",
    "count": 2
   },
   {
-   "name": "Singer",
-   "count": 2
-  },
-  {
-   "name": "Songwriter",
-   "count": 2
-  },
-  {
-   "name": "Dies",
-   "count": 2
-  },
-  {
-   "name": "Santiago",
+   "name": "Stream",
    "count": 2
   }
  ]
