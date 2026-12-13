@@ -1,36 +1,44 @@
 {
- "updated": "2026-12-12T22:25:39.995759+00:00",
+ "updated": "2026-12-13T10:01:56.119064+00:00",
  "terms": [
   {
-   "term": "trump",
-   "count": 15
-  },
-  {
-   "term": "serbia",
-   "count": 10
-  },
-  {
-   "term": "china",
-   "count": 9
-  },
-  {
    "term": "alaska",
-   "count": 8
+   "count": 12
   },
   {
-   "term": "israeli",
+   "term": "trump",
+   "count": 11
+  },
+  {
+   "term": "christmas",
    "count": 7
   },
   {
-   "term": "show",
+   "term": "drought",
+   "count": 7
+  },
+  {
+   "term": "hong",
+   "count": 7
+  },
+  {
+   "term": "kong",
+   "count": 7
+  },
+  {
+   "term": "serbia",
    "count": 6
   },
   {
-   "term": "factory",
+   "term": "putin",
    "count": 6
   },
   {
-   "term": "killed",
+   "term": "dead",
+   "count": 5
+  },
+  {
+   "term": "week",
    "count": 5
   },
   {
@@ -38,11 +46,11 @@
    "count": 5
   },
   {
-   "term": "miami",
+   "term": "2026",
    "count": 5
   },
   {
-   "term": "leaders",
+   "term": "india",
    "count": 5
   },
   {
@@ -50,35 +58,19 @@
    "count": 5
   },
   {
-   "term": "muertos",
+   "term": "china",
    "count": 5
   },
   {
-   "term": "hong",
-   "count": 5
-  },
-  {
-   "term": "kong",
-   "count": 5
-  },
-  {
-   "term": "real",
+   "term": "racist",
    "count": 4
   },
   {
-   "term": "return",
+   "term": "play",
    "count": 4
   },
   {
-   "term": "returns",
-   "count": 4
-  },
-  {
-   "term": "justice",
-   "count": 4
-  },
-  {
-   "term": "government",
+   "term": "germany",
    "count": 4
   },
   {
@@ -86,137 +78,145 @@
    "count": 4
   },
   {
-   "term": "2026",
+   "term": "year",
    "count": 4
   },
   {
-   "term": "openai",
+   "term": "australia",
    "count": 4
   },
   {
-   "term": "data",
+   "term": "exclusion",
    "count": 4
   },
   {
-   "term": "urges",
+   "term": "orange",
    "count": 4
   },
   {
-   "term": "jacky",
+   "term": "alert",
    "count": 4
   },
   {
-   "term": "liang",
+   "term": "republic",
    "count": 4
   },
   {
-   "term": "barcelona",
-   "count": 4
+   "term": "azealia",
+   "count": 3
   },
   {
-   "term": "demand",
-   "count": 4
+   "term": "banks",
+   "count": 3
   },
   {
-   "term": "prosor",
-   "count": 4
+   "term": "postponed",
+   "count": 3
+  },
+  {
+   "term": "home",
+   "count": 3
+  },
+  {
+   "term": "chinese",
+   "count": 3
   }
  ],
  "entities": [
   {
-   "name": "Trump",
-   "count": 13
+   "name": "Alaska",
+   "count": 12
   },
   {
-   "name": "Serbia",
+   "name": "Trump",
    "count": 10
   },
   {
-   "name": "China",
-   "count": 9
+   "name": "Christmas",
+   "count": 7
   },
   {
-   "name": "Alaska",
-   "count": 8
+   "name": "Serbia",
+   "count": 6
+  },
+  {
+   "name": "Drought",
+   "count": 6
+  },
+  {
+   "name": "Putin",
+   "count": 6
   },
   {
    "name": "Hong Kong",
-   "count": 5
-  },
-  {
-   "name": "OpenAI",
-   "count": 4
-  },
-  {
-   "name": "Israel",
-   "count": 4
-  },
-  {
-   "name": "Ron Prosor",
-   "count": 4
-  },
-  {
-   "name": "Paris",
-   "count": 3
-  },
-  {
-   "name": "Miami",
-   "count": 3
-  },
-  {
-   "name": "Zelenskyy",
-   "count": 3
-  },
-  {
-   "name": "Argentina",
-   "count": 3
-  },
-  {
-   "name": "Cuba",
-   "count": 3
-  },
-  {
-   "name": "Barcelona",
-   "count": 3
+   "count": 6
   },
   {
    "name": "Eisenkot",
+   "count": 5
+  },
+  {
+   "name": "China",
+   "count": 5
+  },
+  {
+   "name": "Germany",
+   "count": 4
+  },
+  {
+   "name": "Australia",
+   "count": 4
+  },
+  {
+   "name": "India",
+   "count": 4
+  },
+  {
+   "name": "Orange",
+   "count": 4
+  },
+  {
+   "name": "Vance",
    "count": 3
   },
   {
-   "name": "Israeli",
+   "name": "Ukraine",
    "count": 3
   },
   {
-   "name": "Christmas",
+   "name": "Iran",
+   "count": 3
+  },
+  {
+   "name": "Escaped",
+   "count": 3
+  },
+  {
+   "name": "Russia",
+   "count": 3
+  },
+  {
+   "name": "Netanyahu",
+   "count": 3
+  },
+  {
+   "name": "Israel",
+   "count": 3
+  },
+  {
+   "name": "Dead",
    "count": 2
   },
   {
-   "name": "The Weeknd",
+   "name": "United States",
+   "count": 2
+  },
+  {
+   "name": "Azealia Banks",
    "count": 2
   },
   {
    "name": "Meet",
-   "count": 2
-  },
-  {
-   "name": "Blue Light",
-   "count": 2
-  },
-  {
-   "name": "Sotheby",
-   "count": 2
-  },
-  {
-   "name": "Pioneer Works",
-   "count": 2
-  },
-  {
-   "name": "Russia",
-   "count": 2
-  },
-  {
-   "name": "Show HN",
    "count": 2
   }
  ]
