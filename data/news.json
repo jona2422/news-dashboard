@@ -1,10 +1,28 @@
 {
- "updated": "2026-12-19T00:39:56.857844+00:00",
+ "updated": "2026-12-19T06:25:02.259846+00:00",
  "beats": [
   {
    "id": "musica",
    "name": "Música & Industria",
    "items": [
+    {
+     "title": "Rolling Stones Celebrate Keith Richards’ Birthday and His Enduring Friendship With Mick Jagger in New Video",
+     "link": "https://www.rollingstone.com/music/music-news/rolling-stones-celebrate-keith-richards-birthday-mick-jagger-1235680081/",
+     "source": "Music – Rolling Stone",
+     "image": "",
+     "published": "2026-12-19T05:05:40+00:00",
+     "ts": 1797656740000,
+     "count": 1
+    },
+    {
+     "title": "Niall Horan Cancels Shows in Denver, Houston, Phoenix, New Orleans, and Hartford",
+     "link": "https://www.rollingstone.com/music/music-news/niall-horan-cancels-shows-denver-houston-phoenix-hartford-1235680055/",
+     "source": "Music – Rolling Stone",
+     "image": "",
+     "published": "2026-12-19T01:51:04+00:00",
+     "ts": 1797645064000,
+     "count": 1
+    },
     {
      "title": "This BeyHive Devotee Bought an Empty Wooden Box From Beyoncé and Got a Vinyl Gold Mine Instead",
      "link": "https://www.rollingstone.com/music/music-features/beyonce-fan-reacts-948-collectors-box-vinyl-interview-1235679645/",
@@ -238,24 +256,6 @@
      "published": "2026-12-18T14:27:40+00:00",
      "ts": 1797604060000,
      "count": 1
-    },
-    {
-     "title": "Justin Timberlake Alleges Childhood Sexual Abuse by Daycare Worker",
-     "link": "https://pitchfork.com/story/justin-timberlake-alleges-childhood-sexual-abuse-by-daycare-worker/",
-     "source": "RSS: News",
-     "image": "https://media.pitchfork.com/photos/6b252e9a58a3803874b14079/master/pass/GettyImages-2075760475.jpg",
-     "published": "2026-12-18T14:16:17+00:00",
-     "ts": 1797603377000,
-     "count": 1
-    },
-    {
-     "title": "Randy Newman on His New Song About Taylor Swift: ‘I Wanted to See This Phenomenon Up Close’",
-     "link": "https://www.rollingstone.com/music/music-features/randy-newman-taylor-swift-song-take-me-back-1235678055/",
-     "source": "Music – Rolling Stone",
-     "image": "",
-     "published": "2026-12-18T13:59:10+00:00",
-     "ts": 1797602350000,
-     "count": 1
     }
    ]
   },
@@ -263,6 +263,15 @@
    "id": "arte",
    "name": "Arte · Cultura · Educación",
    "items": [
+    {
+     "title": "Bianca Censori’s Robot Speaks! And More Juicy Art-World Gossip",
+     "link": "https://news.artnet.com/market/bianca-censori-lisa-schiff-michaels-wet-paint-2851024",
+     "source": "Artnet News",
+     "image": "",
+     "published": "2026-12-19T01:08:58+00:00",
+     "ts": 1797642538000,
+     "count": 1
+    },
     {
      "title": "Belgian Authorities Seize Thousands of Artworks in Suspected International Forgery Ring",
      "link": "https://www.artnews.com/art-news/news/picasso-fake-artworks-belgium-forgery-investigation-1234811273/",
@@ -505,15 +514,6 @@
      "published": "2026-12-17T22:08:35+00:00",
      "ts": 1797545315000,
      "count": 1
-    },
-    {
-     "title": "‘Art of the New York Subway’ Brims with Hundreds of Underground Installations",
-     "link": "https://www.thisiscolossal.com/2026/12/art-of-the-new-york-subway-book-adrian-brune/",
-     "source": "Colossal",
-     "image": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/subway-10.jpeg",
-     "published": "2026-12-17T22:03:59+00:00",
-     "ts": 1797545039000,
-     "count": 1
     }
    ]
   },
@@ -521,6 +521,69 @@
    "id": "tech",
    "name": "Tecnología & IA",
    "items": [
+    {
+     "title": "Gitlab.com now supports post-quantum SSH keys",
+     "link": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
+     "source": "Hacker News: Front Page",
+     "image": "",
+     "published": "2026-12-19T03:32:27+00:00",
+     "ts": 1797651147000,
+     "count": 1
+    },
+    {
+     "title": "Ask HN: How can one help improve open models?",
+     "link": "https://news.ycombinator.com/item?id=50960937",
+     "source": "Hacker News: Front Page",
+     "image": "",
+     "published": "2026-12-19T03:07:18+00:00",
+     "ts": 1797649638000,
+     "count": 1
+    },
+    {
+     "title": "Cybersecurity leaders are not alright",
+     "link": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
+     "source": "TechCrunch",
+     "image": "",
+     "published": "2026-12-19T02:45:00+00:00",
+     "ts": 1797648300000,
+     "count": 1
+    },
+    {
+     "title": "Expanding our safeguards on AI research",
+     "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+     "source": "Hacker News: Front Page",
+     "image": "",
+     "published": "2026-12-19T01:45:19+00:00",
+     "ts": 1797644719000,
+     "count": 1
+    },
+    {
+     "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
+     "link": "https://weirdware.io/aurora/cyberpunk-performance.html",
+     "source": "Hacker News: Front Page",
+     "image": "",
+     "published": "2026-12-19T01:31:44+00:00",
+     "ts": 1797643904000,
+     "count": 1
+    },
+    {
+     "title": "What Colossal didn’t say about its dire wolves",
+     "link": "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/",
+     "source": "TechCrunch",
+     "image": "",
+     "published": "2026-12-19T01:10:18+00:00",
+     "ts": 1797642618000,
+     "count": 1
+    },
+    {
+     "title": "Linux app support fixes one of the Googlebooks’ biggest problems",
+     "link": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
+     "source": "The Verge",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/asus-googlebook-android-17.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+     "published": "2026-12-18T23:47:42+00:00",
+     "ts": 1797637662000,
+     "count": 1
+    },
     {
      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
      "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
@@ -666,15 +729,6 @@
      "count": 1
     },
     {
-     "title": "PiSKuit: WPA2/WPA3 Bypasses (and More) on GL.iNet's Fixed Mediatek Driver",
-     "link": "https://subjective.work/blog/piskuit/en.html",
-     "source": "Hacker News: Front Page",
-     "image": "",
-     "published": "2026-12-18T20:51:03+00:00",
-     "ts": 1797627063000,
-     "count": 1
-    },
-    {
      "title": "New versions of CockroachDB are going to be closed source",
      "link": "https://www.cockroachlabs.com/blog/source-code-protection/",
      "source": "Hacker News: Front Page",
@@ -718,60 +772,6 @@
      "published": "2026-12-18T20:06:49+00:00",
      "ts": 1797624409000,
      "count": 1
-    },
-    {
-     "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
-     "link": "https://github.com/V3sr/chonk.cpp",
-     "source": "Hacker News: Front Page",
-     "image": "",
-     "published": "2026-12-18T19:57:18+00:00",
-     "ts": 1797623838000,
-     "count": 1
-    },
-    {
-     "title": "Foxfire is the key to this wooden necklace's green glow",
-     "link": "https://arstechnica.com/science/2026/12/this-green-glowing-necklace-is-made-from-bioluminescent-wood/",
-     "source": "Ars Technica",
-     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/bioluminwood-1152x648.jpg",
-     "published": "2026-12-18T19:40:03+00:00",
-     "ts": 1797622803000,
-     "count": 1
-    },
-    {
-     "title": "TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt",
-     "link": "https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/",
-     "source": "TechCrunch",
-     "image": "",
-     "published": "2026-12-18T19:29:10+00:00",
-     "ts": 1797622150000,
-     "count": 1
-    },
-    {
-     "title": "M 7.1 – East of Hokkaido, Japan",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive",
-     "source": "Hacker News: Front Page",
-     "image": "",
-     "published": "2026-12-18T18:48:12+00:00",
-     "ts": 1797619692000,
-     "count": 1
-    },
-    {
-     "title": "Dozens of ICE critics may be unmasked as judge declines to block data demands",
-     "link": "https://arstechnica.com/tech-policy/2026/12/dozens-of-ice-critics-may-be-unmasked-as-judge-declines-to-block-data-demands/",
-     "source": "Ars Technica",
-     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2298642711-1024x648.jpg",
-     "published": "2026-12-18T18:41:54+00:00",
-     "ts": 1797619314000,
-     "count": 1
-    },
-    {
-     "title": "The Snap Specs are a disaster",
-     "link": "https://www.theverge.com/tech/1058099/snap-specs-review-ar-smart-glasses",
-     "source": "The Verge",
-     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268891_Snap_Specs_JSoares_0021.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-     "published": "2026-12-18T18:26:10+00:00",
-     "ts": 1797618370000,
-     "count": 1
     }
    ]
   },
@@ -780,210 +780,39 @@
    "name": "Actualidad Global",
    "items": [
     {
-     "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
-     "link": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7842/live/e3bf6860-ecf9-11f1-acab-11ae6ecdc5c2.jpg",
-     "published": "2026-12-19T00:33:50+00:00",
-     "ts": 1797640430000,
-     "count": 1
-    },
-    {
-     "title": "'I feel like a beggar' - the financial burden cancer patients face in Kenya",
-     "link": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7795/live/91d21850-fad1-11f1-b462-6bbda1ac84cb.jpg",
-     "published": "2026-12-19T00:28:59+00:00",
-     "ts": 1797640139000,
-     "count": 1
-    },
-    {
-     "title": "Trump claims his Epstein bill veto was ‘popular’ with Republican lawmakers who called to thank him – live",
-     "link": "https://www.theguardian.com/us-news/live/2026/dec/18/donald-trump-corey-booker-jeffrey-epstein-files-doj-congress-latest-news-updates",
+     "title": "British man deported from Sweden ended up sleeping rough in UK",
+     "link": "https://www.theguardian.com/politics/2026/dec/19/british-man-deported-from-sweden-ended-up-sleeping-rough-uk",
      "source": "World news | The Guardian",
-     "image": "https://i.guim.co.uk/img/media/07addb95863de98ea226ed9c7f75594fdf0ea1f8/1061_0_5330_4264/master/5330.jpg?width=140&quality=85&auto=format&fit=max&s=121a5e935dd7094c12847c9e66ee2fb2",
-     "published": "2026-12-19T00:24:13+00:00",
-     "ts": 1797639853000,
+     "image": "https://i.guim.co.uk/img/media/c808798f8dc5a0cf5d9987e32c5c7f36baff4e19/984_0_5120_4098/master/5120.jpg?width=140&quality=85&auto=format&fit=max&s=d359b00a7deea6d176f39a40a7e33a21",
+     "published": "2026-12-19T06:00:29+00:00",
+     "ts": 1797660029000,
      "count": 1
     },
     {
-     "title": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
-     "link": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/69fb/live/b1d01980-fb40-11f1-857b-116d6e26972c.jpg",
-     "published": "2026-12-19T00:16:22+00:00",
-     "ts": 1797639382000,
-     "count": 1
-    },
-    {
-     "title": "European Space Agency knocks back Australia’s bid to send Katherine Bennell-Pegg to space",
-     "link": "https://www.theguardian.com/australia-news/2026/dec/19/australian-of-the-year-katherine-bennell-pegg-knocked-back-for-mission-to-international-space-station",
-     "source": "World news | The Guardian",
-     "image": "https://i.guim.co.uk/img/media/c6baf78604459d8fb5c9a31d3660562e2b810638/2549_920_4733_3787/master/4733.jpg?width=140&quality=85&auto=format&fit=max&s=765de6579d1365b59f599351d229e652",
-     "published": "2026-12-19T00:16:00+00:00",
-     "ts": 1797639360000,
-     "count": 1
-    },
-    {
-     "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
-     "link": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/66ea/live/651e0590-fb39-11f1-aee0-8b21f96a9291.jpg",
-     "published": "2026-12-19T00:12:39+00:00",
-     "ts": 1797639159000,
-     "count": 1
-    },
-    {
-     "title": "Trump calls Taiwan-made chips 'made in China'",
-     "link": "https://www.dw.com/en/trump-calls-taiwan-made-chips-made-in-china/a-80265398?maca=en-rss-en-all-1573-rdf",
-     "source": "Deutsche Welle",
-     "image": "",
-     "published": "2026-12-19T00:08:00+00:00",
-     "ts": 1797638880000,
-     "count": 1
-    },
-    {
-     "title": "Luigi Mangione’s sentencing marks end of two-year saga that shocked America",
-     "link": "https://www.theguardian.com/us-news/2026/dec/18/luigi-mangione-sentencing-brian-thompson",
-     "source": "World news | The Guardian",
-     "image": "https://i.guim.co.uk/img/media/3efaac17e2b12c76fc34538411b07966cdeb924b/250_0_2500_2000/master/2500.jpg?width=140&quality=85&auto=format&fit=max&s=988e50e6ec5422b3b92cc519fa132c9e",
-     "published": "2026-12-19T00:05:56+00:00",
-     "ts": 1797638756000,
-     "count": 1
-    },
-    {
-     "title": "A little boy's thank you letter takes this Indian film to Oscars",
-     "link": "https://www.bbc.co.uk/news/articles/cmde11wk203jo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4e8e/live/6ab39f90-fab4-11f1-83aa-1be806eb3ef7.jpg",
-     "published": "2026-12-19T00:01:55+00:00",
-     "ts": 1797638515000,
-     "count": 1
-    },
-    {
-     "title": "Iran war live: Tehran accuses US of arming dissidents, seizes weapons",
-     "link": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons?traffic_source=rss",
+     "title": "MLS Cup: Vancouver Whitecaps beat New England 1-0 to win first title",
+     "link": "https://www.aljazeera.com/sports/2026/12/19/mls-cup-final-vancouver-whitecaps-new-england-revolution-laborda-soccer?traffic_source=rss",
      "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
      "image": "",
-     "published": "2026-12-19T00:00:00+00:00",
-     "ts": 1797638400000,
+     "published": "2026-12-19T05:45:38+00:00",
+     "ts": 1797659138000,
      "count": 1
     },
     {
-     "title": "Canada’s commitment to international law stops at Palestine",
-     "link": "https://www.aljazeera.com/opinions/2026/12/18/canadas-commitment-to-international-law-stops-at-palestine?traffic_source=rss",
+     "title": "‘Shielding families from collapse’: Yemeni women take on low-paid jobs",
+     "link": "https://www.aljazeera.com/economy/2026/12/19/shielding-families-from-collapse-yemeni-women-take-on-low-paid-jobs?traffic_source=rss",
      "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
      "image": "",
-     "published": "2026-12-18T23:55:31+00:00",
-     "ts": 1797638131000,
+     "published": "2026-12-19T05:22:54+00:00",
+     "ts": 1797657774000,
      "count": 1
     },
     {
-     "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-     "link": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/026f/live/b6169770-fb2d-11f1-8cff-032d5705a4e0.jpg",
-     "published": "2026-12-18T23:54:54+00:00",
-     "ts": 1797638094000,
-     "count": 3
-    },
-    {
-     "title": "Sara Duterte’s impeachment is no victory for Philippine democracy",
-     "link": "https://www.aljazeera.com/opinions/2026/12/18/sara-dutertes-impeachment-is-no-victory-for-philippine-democracy?traffic_source=rss",
+     "title": "Hegseth casts himself apart from ‘boring’ conservatives",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/hegseth-casts-himself-apart-from-boring-conservatives?traffic_source=rss",
      "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
      "image": "",
-     "published": "2026-12-18T23:54:45+00:00",
-     "ts": 1797638085000,
-     "count": 1
-    },
-    {
-     "title": "Rep. Cory Mills referred to DOJ over cash payments, alleged misconduct",
-     "link": "https://www.npr.org/2026/12/18/nx-s1-6085720/cory-mills-investigation-doj-ethics-cash",
-     "source": "NPR Topics: News",
-     "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5572x3714+0+0/resize/5572x3714!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe6%2Fc4%2F4759928d42b3b2fca6f40c33cc9e%2Fgettyimages-2272586695.jpg",
-     "published": "2026-12-18T23:47:40+00:00",
-     "ts": 1797637660000,
-     "count": 1
-    },
-    {
-     "title": "Immigrant detainees sue ICE contractor over wages as low as $3 a shift",
-     "link": "https://www.theguardian.com/us-news/2026/dec/18/corecivic-lawsuit-wage-theft",
-     "source": "World news | The Guardian",
-     "image": "https://i.guim.co.uk/img/media/14d81584ee02c4f56827ad53f11f4c89df477951/792_0_4800_3840/master/4800.jpg?width=140&quality=85&auto=format&fit=max&s=ae691087348a1f544d4627f0819a2bb8",
-     "published": "2026-12-18T23:26:27+00:00",
-     "ts": 1797636387000,
-     "count": 1
-    },
-    {
-     "title": "Drones hit three ships off Romania, leaving one captain missing",
-     "link": "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing?traffic_source=rss",
-     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-     "image": "",
-     "published": "2026-12-18T23:24:58+00:00",
-     "ts": 1797636298000,
-     "count": 1
-    },
-    {
-     "title": "Our activist friend got 10 more years in jail and now he's scared we'll forget him",
-     "link": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5cc8/live/5e593c70-fae4-11f1-9a3b-5d1eca5dc5f4.jpg",
-     "published": "2026-12-18T23:01:59+00:00",
-     "ts": 1797634919000,
-     "count": 1
-    },
-    {
-     "title": "Mourners honour Brooklyn subway station assault victim “Jacky”",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/aje-onl-nf_mourners-honour-brooklyn-subway-assault-victim-181226?traffic_source=rss",
-     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-     "image": "",
-     "published": "2026-12-18T22:59:22+00:00",
-     "ts": 1797634762000,
-     "count": 1
-    },
-    {
-     "title": "Cuba’s GDP collapses, US imposes new sanctions: What we know",
-     "link": "https://www.aljazeera.com/news-analysis/2026/12/18/cubas-gdp-collapses-us-imposes-new-sanctions-what-we-know?traffic_source=rss",
-     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-     "image": "",
-     "published": "2026-12-18T22:43:57+00:00",
-     "ts": 1797633837000,
-     "count": 1
-    },
-    {
-     "title": "Scientists discover first new land mammal in the US for 88 years",
-     "link": "https://www.theguardian.com/environment/2026/dec/18/new-shrew-species-discovered",
-     "source": "World news | The Guardian",
-     "image": "https://i.guim.co.uk/img/media/0aa94c72e36e56d0785c969f08e3e917c8e779b2/139_0_1349_1080/master/1349.jpg?width=140&quality=85&auto=format&fit=max&s=bdf0b53ba6d5999f2ac067878b9e49b5",
-     "published": "2026-12-18T22:38:28+00:00",
-     "ts": 1797633508000,
-     "count": 1
-    },
-    {
-     "title": "How UNESCO’s intangible heritage list became a political flashpoint",
-     "link": "https://www.aljazeera.com/features/2026/12/18/how-unescos-intangible-heritage-list-became-a-political-flashpoint?traffic_source=rss",
-     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-     "image": "",
-     "published": "2026-12-18T22:21:51+00:00",
-     "ts": 1797632511000,
-     "count": 1
-    },
-    {
-     "title": "US government to extend Trump tariff refunds to small importers",
-     "link": "https://www.aljazeera.com/economy/2026/12/18/us-government-to-extend-trump-tariff-refunds-to-small-importers?traffic_source=rss",
-     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-     "image": "",
-     "published": "2026-12-18T22:14:40+00:00",
-     "ts": 1797632080000,
-     "count": 1
-    },
-    {
-     "title": "China launches new remote sensing satellite",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/china-launches-new-remote-sensing-satellite?traffic_source=rss",
-     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-     "image": "",
-     "published": "2026-12-18T22:02:14+00:00",
-     "ts": 1797631334000,
+     "published": "2026-12-19T05:20:28+00:00",
+     "ts": 1797657628000,
      "count": 1
     },
     {
@@ -991,44 +820,215 @@
      "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
      "source": "BBC News",
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg",
-     "published": "2026-12-18T21:45:15+00:00",
-     "ts": 1797630315000,
+     "published": "2026-12-19T05:13:33+00:00",
+     "ts": 1797657213000,
      "count": 1
     },
     {
-     "title": "Luigi Mangione sentenced to more than 35 years after health exec killing",
-     "link": "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-sentenced-to-over-35-years-after-health-exec-killing?traffic_source=rss",
+     "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
+     "link": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
+     "source": "World news | The Guardian",
+     "image": "https://i.guim.co.uk/img/media/fff9b22904fe63977fc7baedd48818fde0425f3a/557_0_5574_4459/master/5574.jpg?width=140&quality=85&auto=format&fit=max&s=69ef1a554613e00e2fc44d16e974d08e",
+     "published": "2026-12-19T05:08:46+00:00",
+     "ts": 1797656926000,
+     "count": 1
+    },
+    {
+     "title": "Europe-Russia relations are on a knife edge. Spy agencies disagree on what could happen next",
+     "link": "https://www.theguardian.com/world/2026/dec/19/europe-russia-relations-knife-edge-spy-agencies-what-next-nato",
+     "source": "World news | The Guardian",
+     "image": "https://i.guim.co.uk/img/media/491ca3176185cb8b62e761b97c03afda14a9ba3a/485_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=ec2e4fa36ccd2ea7c6296e29c37925a1",
+     "published": "2026-12-19T05:00:28+00:00",
+     "ts": 1797656428000,
+     "count": 1
+    },
+    {
+     "title": "Rubio clears way to deport Somali refugees without permanent residence",
+     "link": "https://www.aljazeera.com/news/2026/12/19/rubio-clears-way-to-deport-somali-refugees-without-permanent-residence?traffic_source=rss",
      "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
      "image": "",
-     "published": "2026-12-18T21:38:49+00:00",
-     "ts": 1797629929000,
+     "published": "2026-12-19T04:57:37+00:00",
+     "ts": 1797656257000,
      "count": 1
     },
     {
-     "title": "UN approves UNIFIL withdrawal from Lebanon after nearly 50 years",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-clip-unifil-withdrawal-lebanon?traffic_source=rss",
+     "title": "US judge bars use of Guantanamo to hold immigrants awaiting deportation",
+     "link": "https://www.aljazeera.com/news/2026/12/19/us-judge-bars-use-of-guantanamo-to-hold-immigrants-awaiting-deportation?traffic_source=rss",
      "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
      "image": "",
-     "published": "2026-12-18T21:34:12+00:00",
-     "ts": 1797629652000,
+     "published": "2026-12-19T04:54:24+00:00",
+     "ts": 1797656064000,
      "count": 1
     },
     {
-     "title": "‘We are one’: Hundreds gather in NYC to mourn Chinese immigrant Jacky Liang",
-     "link": "https://www.aljazeera.com/news/2026/12/18/we-are-one-hundreds-gather-in-nyc-to-mourn-chinese-immigrant-jacky-liang?traffic_source=rss",
-     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-     "image": "",
-     "published": "2026-12-18T21:29:35+00:00",
-     "ts": 1797629375000,
-     "count": 1
-    },
-    {
-     "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
-     "link": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
+     "title": "Fiji extends state of disaster as El Niño fuels severe drought",
+     "link": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
      "source": "BBC News",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dc02/live/1941a3d0-1a76-11ef-80aa-699d54c46324.png",
-     "published": "2026-12-18T21:18:24+00:00",
-     "ts": 1797628704000,
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9e4d/live/5a9eb7f0-fb51-11f1-99a4-bff8334eb232.jpg",
+     "published": "2026-12-19T04:47:47+00:00",
+     "ts": 1797655667000,
+     "count": 1
+    },
+    {
+     "title": "Hezbollah supporters launch fireworks toward govt headquarters",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/hezbollah-supporters-launch-fireworks-toward-govt-headquarters?traffic_source=rss",
+     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+     "image": "",
+     "published": "2026-12-19T04:06:15+00:00",
+     "ts": 1797653175000,
+     "count": 1
+    },
+    {
+     "title": "Release of new Epstein files face uncertain path even with new law, legal experts say",
+     "link": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a5dc/live/8234cd50-fb50-11f1-a65a-110f865d5ef2.jpg",
+     "published": "2026-12-19T03:33:24+00:00",
+     "ts": 1797651204000,
+     "count": 1
+    },
+    {
+     "title": "UN to appoint caretaker leader after failing to pick new secretary-general",
+     "link": "https://www.aljazeera.com/news/2026/12/19/un-to-appoint-caretaker-leader-after-failing-to-pick-new-secretary-general?traffic_source=rss",
+     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+     "image": "",
+     "published": "2026-12-19T03:28:14+00:00",
+     "ts": 1797650894000,
+     "count": 1
+    },
+    {
+     "title": "NYC subway killing: Jacky Liang's family demands tougher juvenile laws",
+     "link": "https://www.dw.com/en/nyc-subway-killing-jacky-liang-s-family-demands-tougher-juvenile-laws/a-80265465?maca=en-rss-en-all-1573-rdf",
+     "source": "Deutsche Welle",
+     "image": "",
+     "published": "2026-12-19T03:22:00+00:00",
+     "ts": 1797650520000,
+     "count": 1
+    },
+    {
+     "title": "Bolivian teachers clash with police at rally against education reforms",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/bolivian-teachers-clash-with-police-at-rally-against-education-reforms?traffic_source=rss",
+     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+     "image": "",
+     "published": "2026-12-19T03:16:04+00:00",
+     "ts": 1797650164000,
+     "count": 1
+    },
+    {
+     "title": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
+     "link": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/afc7/live/e5009a90-fb55-11f1-8179-a9cbd7e1acc8.jpg",
+     "published": "2026-12-19T03:10:23+00:00",
+     "ts": 1797649823000,
+     "count": 1
+    },
+    {
+     "title": "Secret burial sites found in Mexico amid outcry over missing",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/secret-burial-sites-found-in-mexico-amid-outcry-over-missing?traffic_source=rss",
+     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+     "image": "",
+     "published": "2026-12-19T03:06:36+00:00",
+     "ts": 1797649596000,
+     "count": 1
+    },
+    {
+     "title": "Trump claims his Epstein bill veto was ‘popular’ with Republican lawmakers who called to thank him – as it happened",
+     "link": "https://www.theguardian.com/us-news/live/2026/dec/18/donald-trump-corey-booker-jeffrey-epstein-files-doj-congress-latest-news-updates",
+     "source": "World news | The Guardian",
+     "image": "https://i.guim.co.uk/img/media/07addb95863de98ea226ed9c7f75594fdf0ea1f8/1061_0_5330_4264/master/5330.jpg?width=140&quality=85&auto=format&fit=max&s=121a5e935dd7094c12847c9e66ee2fb2",
+     "published": "2026-12-19T02:55:44+00:00",
+     "ts": 1797648944000,
+     "count": 1
+    },
+    {
+     "title": "Philippines’ ex-VP Duterte accepts removal, asks followers not to protest",
+     "link": "https://www.aljazeera.com/news/2026/12/19/philippines-ex-vp-duterte-accepts-removal-asks-followers-not-to-protest?traffic_source=rss",
+     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+     "image": "",
+     "published": "2026-12-19T02:44:29+00:00",
+     "ts": 1797648269000,
+     "count": 1
+    },
+    {
+     "title": "How Tulum's 'barefoot-luxury' tourism boom went bust",
+     "link": "https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/848a/live/a4a402f0-f1b6-11f1-b2d7-bbd195328efc.jpg",
+     "published": "2026-12-19T01:58:10+00:00",
+     "ts": 1797645490000,
+     "count": 1
+    },
+    {
+     "title": "US soldier convicted of fraud for Polymarket bets on Maduro's capture",
+     "link": "https://www.dw.com/en/us-soldier-convicted-of-fraud-for-polymarket-bets-on-maduro-s-capture/a-80265434?maca=en-rss-en-all-1573-rdf",
+     "source": "Deutsche Welle",
+     "image": "",
+     "published": "2026-12-19T01:54:00+00:00",
+     "ts": 1797645240000,
+     "count": 1
+    },
+    {
+     "title": "Belgian inmates stage prison break worthy of cinema",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/belgian-inmates-stage-prison-break-worthy-of-cinema?traffic_source=rss",
+     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+     "image": "",
+     "published": "2026-12-19T01:34:42+00:00",
+     "ts": 1797644082000,
+     "count": 1
+    },
+    {
+     "title": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
+     "link": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
+     "source": "World news | The Guardian",
+     "image": "https://i.guim.co.uk/img/media/e0018e5b32435840e823cc01d5950dd5867598d9/229_0_3339_2672/master/3339.jpg?width=140&quality=85&auto=format&fit=max&s=3b36015f74147d91b08914053d50c828",
+     "published": "2026-12-19T01:17:07+00:00",
+     "ts": 1797643027000,
+     "count": 1
+    },
+    {
+     "title": "Death toll from mudslide in Peruvian Andes rises to 21",
+     "link": "https://www.aljazeera.com/news/2026/12/19/death-toll-from-mudslide-in-peruvian-andes-rises-to-21?traffic_source=rss",
+     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+     "image": "",
+     "published": "2026-12-19T01:08:07+00:00",
+     "ts": 1797642487000,
+     "count": 1
+    },
+    {
+     "title": "Trump threatens to pull US troops in meeting with South Korean leader",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/trump-threatens-to-pull-us-troops-in-meeting-with-south-korean-leader?traffic_source=rss",
+     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+     "image": "",
+     "published": "2026-12-19T00:52:41+00:00",
+     "ts": 1797641561000,
+     "count": 1
+    },
+    {
+     "title": "Chile firefighters, forestry workers get long jail terms for fatal arson",
+     "link": "https://www.aljazeera.com/news/2026/12/19/chile-firefighters-forestry-workers-get-long-jail-terms-for-fatal-arson?traffic_source=rss",
+     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+     "image": "",
+     "published": "2026-12-19T00:43:17+00:00",
+     "ts": 1797640997000,
+     "count": 1
+    },
+    {
+     "title": "‘Bibles, babies, borders and bullets’: Pete Hegseth sums up worldview in bizarre Turning Point speech",
+     "link": "https://www.theguardian.com/us-news/2026/dec/18/pete-hegseth-turning-point-speech",
+     "source": "World news | The Guardian",
+     "image": "https://i.guim.co.uk/img/media/49c477fbc3f14b7b2153aebc504095787747e762/475_0_5663_4531/master/5663.jpg?width=140&quality=85&auto=format&fit=max&s=915ee3585e40effea81b4ca51a68c287",
+     "published": "2026-12-19T00:42:54+00:00",
+     "ts": 1797640974000,
+     "count": 1
+    },
+    {
+     "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
+     "link": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7842/live/e3bf6860-ecf9-11f1-acab-11ae6ecdc5c2.jpg",
+     "published": "2026-12-19T00:33:50+00:00",
+     "ts": 1797640430000,
      "count": 1
     }
    ]
@@ -1037,6 +1037,141 @@
    "id": "panama_latam",
    "name": "Panamá · LatAm",
    "items": [
+    {
+     "title": "Qué es la singularidad de la IA, el momento en el que las máquinas serán más inteligentes que los humanos (y cómo sabremos si hemos llegado a ella)",
+     "link": "https://www.bbc.com/mundo/articles/cmd911z8ye2vo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Mundo",
+     "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8c9d/live/81410a40-fa5a-11f1-8842-a7f17367fb32.jpg",
+     "published": "2026-12-19T05:00:42+00:00",
+     "ts": 1797656442000,
+     "count": 1
+    },
+    {
+     "title": "Temblor hoy en Colombia | Reportan sismo de magnitud 2,8 en Timaná, Huila, la noche de este viernes 18 de diciembre: epicentro, profundidad y detalles",
+     "link": "https://www.eltiempo.com/colombia/otras-ciudades/temblor-hoy-en-colombia-reportan-sismo-de-magnitud-2-8-en-timana-huila-la-noche-de-este-viernes-18-de-diciembre-epicentro-profundidad-y-detalles-3610578",
+     "source": "EL TIEMPO.COM -Colombia",
+     "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/18/6b25edeb8747d.r_d.300-163-0.png",
+     "published": "2026-12-19T03:06:09+00:00",
+     "ts": 1797649569000,
+     "count": 1
+    },
+    {
+     "title": "Feria a la Arena encenderá el fin de año en Cali con cuatro noches de salsa: así celebrará la Arena USC sus dos años",
+     "link": "https://www.eltiempo.com/colombia/cali/feria-a-la-arena-encendera-el-fin-de-ano-en-cali-con-cuatro-noches-de-salsa-asi-celebrara-la-arena-usc-sus-dos-anos-3610568",
+     "source": "EL TIEMPO.COM -Colombia",
+     "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/09/07/6a9f9037cbe6f.jpeg",
+     "published": "2026-12-19T02:55:28+00:00",
+     "ts": 1797648928000,
+     "count": 1
+    },
+    {
+     "title": "¿Prohibir a AfD victimizaría al partido de extrema derecha alemán?",
+     "link": "https://www.france24.com/es/video/20261219-prohibir-a-afd-victimizar%C3%ADa-al-partido-de-extrema-derecha-alem%C3%A1n",
+     "source": "France 24 - Noticias y actualidad internacional en vivo",
+     "image": "https://s.france24.com/media/display/db2a5ee4-fb54-11f1-9139-93f4f5b28d02/w:1024/p:16x9/ES-20261218-190509-191006-CS.jpg",
+     "published": "2026-12-19T02:41:15+00:00",
+     "ts": 1797648075000,
+     "count": 1
+    },
+    {
+     "title": "Juez declara ilegal plan de Trump para retener migrantes en Guantánamo",
+     "link": "https://www.dw.com/es/juez-declara-ilegal-plan-de-trump-para-retener-migrantes-en-guantánamo/a-80265456?maca=spa-rss-sp-all-1122-rdf",
+     "source": "Deutsche Welle: DW.COM Spanish",
+     "image": "",
+     "published": "2026-12-19T02:28:00+00:00",
+     "ts": 1797647280000,
+     "count": 1
+    },
+    {
+     "title": "El desempleo aumenta al 8,3% en Argentina y alcanza su mayor nivel en cinco años",
+     "link": "https://elpais.com/argentina/2026-12-19/el-desempleo-aumenta-al-83-en-argentina-y-alcanza-su-mayor-nivel-en-cinco-anos.html",
+     "source": "EL PAÍS Edición América: el periódico global",
+     "image": "https://imagenes.elpais.com/resizer/v2/PAPOWJISSNOAJBXNNIRZXAQTV4.jpg?auth=8da33fac556258d05df2c6c94bb2e9e63db1708ca02e8b54b3bd3ed244a27d86",
+     "published": "2026-12-19T02:05:33+00:00",
+     "ts": 1797645933000,
+     "count": 1
+    },
+    {
+     "title": "Saade busca salir de prisión antes de su cumpleaños: familia de Nancy Mestre pide al Inpec frenar permiso y denuncia millonaria reparación pendiente",
+     "link": "https://www.eltiempo.com/colombia/barranquilla/saade-busca-salir-de-prision-antes-de-su-cumpleanos-familia-de-nancy-mestre-pide-al-inpec-frenar-permiso-y-denuncia-millonaria-reparacion-pendiente-3610543",
+     "source": "EL TIEMPO.COM -Colombia",
+     "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2024/04/11/66182116a3109.jpeg",
+     "published": "2026-12-19T02:01:00+00:00",
+     "ts": 1797645660000,
+     "count": 1
+    },
+    {
+     "title": "'Cali se viste de Salsa' confirma su cartel: cinco referentes del género se presentarán el 26 de diciembre en el Diamante de Béisbol",
+     "link": "https://www.eltiempo.com/colombia/cali/cali-se-viste-de-salsa-confirma-su-cartel-cinco-referentes-del-genero-se-presentaran-el-26-de-diciembre-en-el-diamante-de-beisbol-3610554",
+     "source": "EL TIEMPO.COM -Colombia",
+     "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2025/07/15/687671c143aa7.jpeg",
+     "published": "2026-12-19T01:35:00+00:00",
+     "ts": 1797644100000,
+     "count": 1
+    },
+    {
+     "title": "Informe desde Washington: Luigi Mangione es sentenciado a 35 años de prisión",
+     "link": "https://www.france24.com/es/video/20261219-informe-desde-washington-luigi-mangione-es-sentenciado-a-35-a%C3%B1os-de-prisi%C3%B3n",
+     "source": "France 24 - Noticias y actualidad internacional en vivo",
+     "image": "https://s.france24.com/media/display/13ddde7e-fb45-11f1-aabe-216aed18483f/w:1024/p:16x9/ES-20261218-183225-183601-CS.jpg",
+     "published": "2026-12-19T01:02:13+00:00",
+     "ts": 1797642133000,
+     "count": 1
+    },
+    {
+     "title": "Informe desde Berlín: Bundesrat aprueba investigar prohibición al partido AfD",
+     "link": "https://www.france24.com/es/video/20261219-informe-desde-berl%C3%ADn-bundesrat-aprueba-investigar-prohibici%C3%B3n-al-partido-afd",
+     "source": "France 24 - Noticias y actualidad internacional en vivo",
+     "image": "https://s.france24.com/media/display/155af030-fb44-11f1-9e8d-c96e65c7c051/w:1024/p:16x9/ES-20261218-123058-123228-CS.jpg",
+     "published": "2026-12-19T01:00:42+00:00",
+     "ts": 1797642042000,
+     "count": 1
+    },
+    {
+     "title": "Aumentan los asesinatos de 'influencers' en México en medio de la lucha contra el narcotráfico",
+     "link": "https://www.france24.com/es/video/20261219-aumentan-los-asesinatos-de-influencers-en-m%C3%A9xico-en-medio-de-la-lucha-contra-el-narcotr%C3%A1fico",
+     "source": "France 24 - Noticias y actualidad internacional en vivo",
+     "image": "https://s.france24.com/media/display/5d1ac3a6-fb43-11f1-a784-216aed18483f/w:1024/p:16x9/ES-20261218-173932-174146-CS.jpg",
+     "published": "2026-12-19T00:59:28+00:00",
+     "ts": 1797641968000,
+     "count": 1
+    },
+    {
+     "title": "Condenan a prisión a 7 bomberos y funcionarios forestales por los incendios que dejaron más de 130 muertos en Chile en 2024",
+     "link": "https://www.bbc.com/mundo/articles/cxp808y98y8vo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Mundo",
+     "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a5aa/live/c070aa00-fb3a-11f1-b2e7-37090b85b16f.png",
+     "published": "2026-12-19T00:46:18+00:00",
+     "ts": 1797641178000,
+     "count": 1
+    },
+    {
+     "title": "El caso Mangione: un asesinato que sacudió a EE. UU. y destapó la ira contra las aseguradoras de salud",
+     "link": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261219-el-caso-mangione-un-asesinato-que-sacudi%C3%B3-a-ee-uu-y-destap%C3%B3-la-ira-contra-las-aseguradoras-de-salud",
+     "source": "France 24 - Noticias y actualidad internacional en vivo",
+     "image": "https://s.france24.com/media/display/2aa0d22a-fb44-11f1-822b-dda51d11c6f2/w:1024/p:16x9/2026-12-17T221111Z-430705569-RC215PAPW4XK-RTRMADP-3-UNITEDHEALTH-CEO-MANGIONE.jpg",
+     "published": "2026-12-19T00:45:54+00:00",
+     "ts": 1797641154000,
+     "count": 1
+    },
+    {
+     "title": "Misión FINUL se retirará de Líbano: el papel de los cascos azules en la región",
+     "link": "https://www.france24.com/es/video/20261219-misi%C3%B3n-finul-se-retirar%C3%A1-de-l%C3%ADbano-el-papel-de-los-cascos-azules-en-la-regi%C3%B3n",
+     "source": "France 24 - Noticias y actualidad internacional en vivo",
+     "image": "https://s.france24.com/media/display/241727ac-fb39-11f1-8388-216aed18483f/w:1024/p:16x9/ES-20261218-173307-173455-CS.jpg",
+     "published": "2026-12-19T00:44:39+00:00",
+     "ts": 1797641079000,
+     "count": 1
+    },
+    {
+     "title": "Lula absorbe a importantes cuadros del PSOL y refuerza la hegemonía del PT en la izquierda brasileña",
+     "link": "https://elpais.com/america/2026-12-19/lula-absorbe-a-importantes-cuadros-del-psol-y-refuerza-la-hegemonia-del-pt-en-la-izquierda-brasilena.html",
+     "source": "EL PAÍS Edición América: el periódico global",
+     "image": "https://imagenes.elpais.com/resizer/v2/MIVHLDLBXRPI5EMJLUC3NJ4MRM.jpg?auth=9a64bdc55599e1dacfabdb2881300c3d0c0e4ca11fef21a4adde2de8baeda920",
+     "published": "2026-12-19T00:11:12+00:00",
+     "ts": 1797639072000,
+     "count": 1
+    },
     {
      "title": "El alcalde de Cali presentó su balance de gestión en 2026: más de 436 kilómetros de vías recuperadas, inversión en salud y atención a damnificados",
      "link": "https://www.eltiempo.com/colombia/cali/el-alcalde-de-cali-presento-su-balance-de-gestion-en-2026-mas-de-436-kilometros-de-vias-recuperadas-inversion-en-salud-y-atencion-a-damnificados-3610544",
@@ -1056,8 +1191,8 @@
      "count": 1
     },
     {
-     "title": "Francia abre investigación por ciberataque a empresa de inversiones",
-     "link": "https://www.dw.com/es/francia-abre-investigación-por-ciberataque-a-empresa-de-inversiones/a-80265404?maca=spa-rss-sp-all-1122-rdf",
+     "title": "Francia abre investigación por ciberataque contra firma de inversiones",
+     "link": "https://www.dw.com/es/francia-abre-investigación-por-ciberataque-contra-firma-de-inversiones/a-80265404?maca=spa-rss-sp-all-1122-rdf",
      "source": "Deutsche Welle: DW.COM Spanish",
      "image": "",
      "published": "2026-12-18T23:51:00+00:00",
@@ -1153,141 +1288,6 @@
      "published": "2026-12-18T22:28:50+00:00",
      "ts": 1797632930000,
      "count": 1
-    },
-    {
-     "title": "Siete derrotas seguidas en Europa, este Barça es un descalabro",
-     "link": "https://elpais.com/deportes/baloncesto/2026-12-18/siete-derrotas-seguidas-en-europa-este-barca-es-un-descalabro.html",
-     "source": "EL PAÍS Edición América: el periódico global",
-     "image": "https://imagenes.elpais.com/resizer/v2/6GJJEOANARPXNAU5PRFRXZPVKM.jpg?auth=cce370c01f028f73d0e4b61da7a4cd622d413ca54498eeec04a1fdf9b647152d",
-     "published": "2026-12-18T22:24:23+00:00",
-     "ts": 1797632663000,
-     "count": 1
-    },
-    {
-     "title": "La ONU aprueba la retirada de sus cascos azules de Líbano",
-     "link": "https://elpais.com/internacional/2026-12-18/la-onu-aprueba-la-retirada-de-sus-cascos-azules-del-libano.html",
-     "source": "EL PAÍS Edición América: el periódico global",
-     "image": "https://imagenes.elpais.com/resizer/v2/UL75F4B7RFLL5IVRC4QM7F6ULA.jpg?auth=6be6752b09c00e440d9f5be47fb11ffe3744e35ec901c768684a9056d6d3b3a2",
-     "published": "2026-12-18T22:20:29+00:00",
-     "ts": 1797632429000,
-     "count": 2
-    },
-    {
-     "title": "El G7 alerta del auge del terrorismo ultra y de grupos nihilistas radicalizados en internet",
-     "link": "https://ensegundos.com.pa/2026/12/18/el-g7-alerta-del-auge-del-terrorismo-ultra-y-de-grupos-nihilistas-radicalizados-en-internet/?utm_source=rss&utm_medium=rss&utm_campaign=el-g7-alerta-del-auge-del-terrorismo-ultra-y-de-grupos-nihilistas-radicalizados-en-internet",
-     "source": "En Segundos Panama",
-     "image": "",
-     "published": "2026-12-18T22:00:16+00:00",
-     "ts": 1797631216000,
-     "count": 1
-    },
-    {
-     "title": "Frustran atentado y cae abatido presunto responsable del último ataque en la vía Panamericana en Cauca, atribuido a la disidencia 'Carlos Patiño'",
-     "link": "https://www.eltiempo.com/colombia/cali/frustran-atentado-y-cae-abatido-presunto-responsable-del-ultimo-ataque-en-la-via-panamericana-en-cauca-atribuido-a-la-disidencia-carlos-patino-3610508",
-     "source": "EL TIEMPO.COM -Colombia",
-     "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/14/6b1fdb4d38d75.r_d.1090-239-0.png",
-     "published": "2026-12-18T21:59:43+00:00",
-     "ts": 1797631183000,
-     "count": 1
-    },
-    {
-     "title": "Insólito robo en Cali: hombre, aparentemente borracho, entró a una panadería y se llevó dos bolsas de leche sin pagar",
-     "link": "https://www.eltiempo.com/colombia/otras-ciudades/insolito-robo-en-cali-hombre-aparentemente-borracho-entro-a-una-panaderia-y-se-llevo-dos-bolsas-de-leche-sin-pagar-3610486",
-     "source": "EL TIEMPO.COM -Colombia",
-     "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/18/6b25a5c61542e.png",
-     "published": "2026-12-18T21:41:23+00:00",
-     "ts": 1797630083000,
-     "count": 1
-    },
-    {
-     "title": "Luigi Mangione es condenado a más de 35 años de prisión por el asesinato del CEO de UnitedHealthcare",
-     "link": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261218-luigi-mangione-es-condenado-a-m%C3%A1s-de-35-a%C3%B1os-de-prisi%C3%B3n-por-el-asesinato-del-ceo-de-unitedhealthcare",
-     "source": "France 24 - Noticias y actualidad internacional en vivo",
-     "image": "",
-     "published": "2026-12-18T21:32:43+00:00",
-     "ts": 1797629563000,
-     "count": 2
-    },
-    {
-     "title": "‘Naviferias’ de Panamá: las filas que exponen el peso de la tradición y la crisis salarial",
-     "link": "https://ensegundos.com.pa/2026/12/18/naviferias-de-panama-las-filas-que-exponen-el-peso-de-la-tradicion-y-la-crisis-salarial/?utm_source=rss&utm_medium=rss&utm_campaign=naviferias-de-panama-las-filas-que-exponen-el-peso-de-la-tradicion-y-la-crisis-salarial",
-     "source": "En Segundos Panama",
-     "image": "https://ensegundos.com.pa/wp-content/uploads/2026/12/Personas-hacen-fila-para-comprar-alimentos.jpg",
-     "published": "2026-12-18T21:30:06+00:00",
-     "ts": 1797629406000,
-     "count": 1
-    },
-    {
-     "title": "Radiografía de los desaparecidos en Cali: la mayoría de menores de edad son niñas; cuatro niños varones aparecieron sin vida",
-     "link": "https://www.eltiempo.com/colombia/cali/radiografia-de-los-desaparecidos-en-cali-la-mayoria-de-menores-de-edad-son-ninas-cuatro-ninos-varones-aparecieron-sin-vida-3610456",
-     "source": "EL TIEMPO.COM -Colombia",
-     "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2024/02/21/65d586ad78c0c.r_d.657-218-0.png",
-     "published": "2026-12-18T21:25:03+00:00",
-     "ts": 1797629103000,
-     "count": 1
-    },
-    {
-     "title": "La ONU baraja un líder para dos meses tras fracasar otro intento de atajar la crisis",
-     "link": "https://elpais.com/internacional/2026-12-18/la-onu-baraja-un-lider-para-dos-meses-tras-fracasar-otro-intento-de-atajar-la-crisis.html",
-     "source": "EL PAÍS Edición América: el periódico global",
-     "image": "https://imagenes.elpais.com/resizer/v2/3O6BQRBLERELDBVBIGZTXJO62A.jpg?auth=21de74b952b0462937af3cdbd4c93b61226d295b8211e20e0da9613b488446e7",
-     "published": "2026-12-18T21:13:30+00:00",
-     "ts": 1797628410000,
-     "count": 1
-    },
-    {
-     "title": "Papá Noel cambia el trineo por el neopreno y bucea entre tiburones en Río de Janeiro",
-     "link": "https://ensegundos.com.pa/2026/12/18/papa-noel-cambia-el-trineo-por-el-neopreno-y-bucea-entre-tiburones-en-rio-de-janeiro/?utm_source=rss&utm_medium=rss&utm_campaign=papa-noel-cambia-el-trineo-por-el-neopreno-y-bucea-entre-tiburones-en-rio-de-janeiro",
-     "source": "En Segundos Panama",
-     "image": "https://ensegundos.com.pa/wp-content/uploads/2026/12/buzo-disfrazado-de-Papa-Noel-se-prepara.jpg",
-     "published": "2026-12-18T21:00:08+00:00",
-     "ts": 1797627608000,
-     "count": 1
-    },
-    {
-     "title": "Trump dice que no tiene \"nada que ocultar\" después de que el Congreso anulara su veto a la nueva ley sobre los archivos Epstein",
-     "link": "https://www.bbc.com/mundo/articles/ck0533rq9zdyo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Mundo",
-     "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4580/live/080e3b20-fa64-11f1-8fdb-85c4c29a2888.jpg",
-     "published": "2026-12-18T20:57:40+00:00",
-     "ts": 1797627460000,
-     "count": 1
-    },
-    {
-     "title": "Un foro de la ONU pide en Kenia que los gobiernos mantengan la cooperación sobre internet",
-     "link": "https://ensegundos.com.pa/2026/12/18/un-foro-de-la-onu-pide-en-kenia-que-los-gobiernos-mantengan-la-cooperacion-sobre-internet/?utm_source=rss&utm_medium=rss&utm_campaign=un-foro-de-la-onu-pide-en-kenia-que-los-gobiernos-mantengan-la-cooperacion-sobre-internet",
-     "source": "En Segundos Panama",
-     "image": "",
-     "published": "2026-12-18T20:47:55+00:00",
-     "ts": 1797626875000,
-     "count": 1
-    },
-    {
-     "title": "Incautan 170 frascos de ketamina avaluados en $86 millones en Santander: el cargamento era transportado en un bus entre Bogotá-Cúcuta",
-     "link": "https://www.eltiempo.com/colombia/santander/incautan-170-frascos-de-ketamina-avaluados-en-86-millones-en-santander-el-cargamento-era-transportado-en-un-bus-entre-bogota-cucuta-3610479",
-     "source": "EL TIEMPO.COM -Colombia",
-     "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/18/6b259a6660834.jpeg",
-     "published": "2026-12-18T20:44:07+00:00",
-     "ts": 1797626647000,
-     "count": 1
-    },
-    {
-     "title": "¿Qué supone para Asia una tregua comercial entre Trump y Xi?",
-     "link": "https://www.dw.com/es/¿qué-supone-para-asia-una-tregua-comercial-entre-trump-y-xi/a-80265208?maca=spa-rss-sp-all-1122-rdf",
-     "source": "Deutsche Welle: DW.COM Spanish",
-     "image": "",
-     "published": "2026-12-18T20:40:00+00:00",
-     "ts": 1797626400000,
-     "count": 1
-    },
-    {
-     "title": "Rumania confirma que dron impactó un petrolero en sus aguas",
-     "link": "https://www.dw.com/es/rumania-confirma-que-dron-impactó-un-petrolero-en-sus-aguas/a-80265123?maca=spa-rss-sp-all-1122-rdf",
-     "source": "Deutsche Welle: DW.COM Spanish",
-     "image": "",
-     "published": "2026-12-18T20:39:00+00:00",
-     "ts": 1797626340000,
-     "count": 1
     }
    ]
   },
@@ -1296,12 +1296,102 @@
    "name": "Desastres Naturales",
    "items": [
     {
+     "title": "M 5.7 - 252 km SE of Masohi, Indonesia",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u78j",
+     "source": "USGS Magnitude 2.5+ Earthquakes, Past Day",
+     "image": "",
+     "published": "2026-12-19T06:22:15.171000+00:00",
+     "ts": 1797661335171,
+     "count": 1
+    },
+    {
+     "title": "Orange alert: Drought in Burundi, Democratic Republic of Congo, Central African Republic, Cameroon, Djibouti, Eritrea, Ethiopia, Kenya, Nigeria, Rwanda, Sudan, Somalia, South Sudan, Chad, Tanzania, Uganda",
+     "link": "https://www.gdacs.org/report.aspx?eventid=1027450&episodeid=16&eventtype=DR",
+     "source": "GDACS",
+     "image": "",
+     "published": "2026-12-19T05:52:18+00:00",
+     "ts": 1797659538000,
+     "count": 1
+    },
+    {
+     "title": "Orange alert: Drought in Brunei, Indonesia, Cambodia, Laos, Malaysia, Papua New Guinea, Philippines, Singapore, Vietnam",
+     "link": "https://www.gdacs.org/report.aspx?eventid=1018545&episodeid=23&eventtype=DR",
+     "source": "GDACS",
+     "image": "",
+     "published": "2026-12-19T05:51:41+00:00",
+     "ts": 1797659501000,
+     "count": 1
+    },
+    {
+     "title": "Orange alert: Drought in Belize, Costa Rica, Dominican Republic, Guatemala, Honduras, Mexico, Nicaragua, El Salvador",
+     "link": "https://www.gdacs.org/report.aspx?eventid=1027449&episodeid=17&eventtype=DR",
+     "source": "GDACS",
+     "image": "",
+     "published": "2026-12-19T05:49:48+00:00",
+     "ts": 1797659388000,
+     "count": 1
+    },
+    {
+     "title": "Orange alert: Drought in Aruba, Bolivia, Brazil, Colombia, French Guiana, Guyana, Panama, Peru, Suriname, Venezuela",
+     "link": "https://www.gdacs.org/report.aspx?eventid=1023877&episodeid=17&eventtype=DR",
+     "source": "GDACS",
+     "image": "",
+     "published": "2026-12-19T05:48:18+00:00",
+     "ts": 1797659298000,
+     "count": 1
+    },
+    {
+     "title": "Orange alert: Drought in Albania, Austria, Bosnia  and  Herzegovina, Belgium, Bulgaria, Belarus, Switzerland, Czech Republic, Germany, Denmark, Spain, France, Greece, Croatia, Hungary, Ireland, Italy, Liechtenstein, Luxembourg, Montenegro, The Republic of North Macedonia, Poland, Portugal, Romania, Serbia, Sweden, Slovenia, Slovakia, San Marino, Ukraine,",
+     "link": "https://www.gdacs.org/report.aspx?eventid=1018332&episodeid=30&eventtype=DR",
+     "source": "GDACS",
+     "image": "",
+     "published": "2026-12-19T05:47:01+00:00",
+     "ts": 1797659221000,
+     "count": 1
+    },
+    {
+     "title": "M 5.3 - 45 km SSE of Champerico, Guatemala",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u78b",
+     "source": "USGS Magnitude 2.5+ Earthquakes, Past Day",
+     "image": "",
+     "published": "2026-12-19T05:31:33.047000+00:00",
+     "ts": 1797658293047,
+     "count": 2
+    },
+    {
      "title": "M 5.6 - 244 km N of Saipan, Northern Mariana Islands",
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u76p",
      "source": "USGS Magnitude 2.5+ Earthquakes, Past Day",
      "image": "",
-     "published": "2026-12-19T00:38:17.988000+00:00",
-     "ts": 1797640697988,
+     "published": "2026-12-19T04:38:24.857000+00:00",
+     "ts": 1797655104857,
+     "count": 1
+    },
+    {
+     "title": "M 4.6 - 16 km S of Nyaungdon, Burma (Myanmar)",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u789",
+     "source": "USGS Magnitude 2.5+ Earthquakes, Past Day",
+     "image": "",
+     "published": "2026-12-19T04:16:24.040000+00:00",
+     "ts": 1797653784040,
+     "count": 1
+    },
+    {
+     "title": "M 3.9 - 8 km ESE of Lopez Point, CA",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75480136",
+     "source": "USGS Magnitude 2.5+ Earthquakes, Past Day",
+     "image": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/images/tsunami-wave-warning.jpg",
+     "published": "2026-12-19T03:56:46.941000+00:00",
+     "ts": 1797652606941,
+     "count": 2
+    },
+    {
+     "title": "M 7.1 - East of Hokkaido, Japan",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727",
+     "source": "USGS Magnitude 2.5+ Earthquakes, Past Day",
+     "image": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/images/tsunami-wave-warning.jpg",
+     "published": "2026-12-19T02:49:55.406000+00:00",
+     "ts": 1797648595406,
      "count": 1
     },
     {
@@ -1309,18 +1399,18 @@
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u77a",
      "source": "USGS Magnitude 2.5+ Earthquakes, Past Day",
      "image": "",
-     "published": "2026-12-19T00:36:17.647000+00:00",
-     "ts": 1797640577647,
+     "published": "2026-12-19T01:25:10.340000+00:00",
+     "ts": 1797643510340,
      "count": 1
     },
     {
-     "title": "M 7.1 - East of Hokkaido, Japan",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727",
+     "title": "M 4.5 - 123 km SW of Puerto Madero, Mexico",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u76a",
      "source": "USGS Magnitude 2.5+ Earthquakes, Past Day",
-     "image": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/images/tsunami-wave-warning.jpg",
-     "published": "2026-12-18T23:52:49.560000+00:00",
-     "ts": 1797637969560,
-     "count": 1
+     "image": "",
+     "published": "2026-12-19T01:04:44.040000+00:00",
+     "ts": 1797642284040,
+     "count": 2
     },
     {
      "title": "M 5.0 - central Mid-Atlantic Ridge",
@@ -1338,7 +1428,7 @@
      "image": "",
      "published": "2026-12-18T23:26:22.831000+00:00",
      "ts": 1797636382831,
-     "count": 2
+     "count": 1
     },
     {
      "title": "M 3.0 - 6 km WNW of Loving, New Mexico",
@@ -1357,15 +1447,6 @@
      "published": "2026-12-18T23:12:49.040000+00:00",
      "ts": 1797635569040,
      "count": 1
-    },
-    {
-     "title": "M 3.9 - 8 km ESE of Lopez Point, CA",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75480136",
-     "source": "USGS Magnitude 2.5+ Earthquakes, Past Day",
-     "image": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/images/tsunami-wave-warning.jpg",
-     "published": "2026-12-18T23:03:05.052000+00:00",
-     "ts": 1797634985052,
-     "count": 2
     },
     {
      "title": "M 5.1 - 100 km W of El Aguilar, Argentina",
@@ -1393,24 +1474,6 @@
      "published": "2026-12-18T22:32:18.040000+00:00",
      "ts": 1797633138040,
      "count": 2
-    },
-    {
-     "title": "M 5.0 - 57 km WSW of Puerto Madero, Mexico",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u76d",
-     "source": "USGS Magnitude 2.5+ Earthquakes, Past Day",
-     "image": "",
-     "published": "2026-12-18T22:29:50.040000+00:00",
-     "ts": 1797632990040,
-     "count": 1
-    },
-    {
-     "title": "M 4.8 - 98 km WNW of Kirakira, Solomon Islands",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ye",
-     "source": "USGS Magnitude 2.5+ Earthquakes, Past Day",
-     "image": "",
-     "published": "2026-12-18T22:07:19.199000+00:00",
-     "ts": 1797631639199,
-     "count": 1
     },
     {
      "title": "M 2.8 - 9 km NE of Gilroy, CA",
@@ -1476,24 +1539,6 @@
      "count": 1
     },
     {
-     "title": "M 2.5 - 32 km NNW of Pāhala, Hawaii",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/hv74000269",
-     "source": "USGS Magnitude 2.5+ Earthquakes, Past Day",
-     "image": "",
-     "published": "2026-12-18T20:19:51.800000+00:00",
-     "ts": 1797625191800,
-     "count": 1
-    },
-    {
-     "title": "M 2.7 - 23 km ENE of Honaunau-Napoopoo, Hawaii",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75086302",
-     "source": "USGS Magnitude 2.5+ Earthquakes, Past Day",
-     "image": "",
-     "published": "2026-12-18T19:56:16.750000+00:00",
-     "ts": 1797623776750,
-     "count": 1
-    },
-    {
      "title": "M 4.3 - south of the Fiji Islands",
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u751",
      "source": "USGS Magnitude 2.5+ Earthquakes, Past Day",
@@ -1501,51 +1546,6 @@
      "published": "2026-12-18T18:55:03.040000+00:00",
      "ts": 1797620103040,
      "count": 2
-    },
-    {
-     "title": "M 4.5 - 123 km WSW of Gorontalo, Indonesia",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u74t",
-     "source": "USGS Magnitude 2.5+ Earthquakes, Past Day",
-     "image": "",
-     "published": "2026-12-18T18:24:22.040000+00:00",
-     "ts": 1797618262040,
-     "count": 1
-    },
-    {
-     "title": "Today's top news:  Haiti, South America, Yemen, Ukraine",
-     "link": "https://www.unocha.org/news/todays-top-news-haiti-south-america-yemen-ukraine",
-     "source": "OCHA - United Nations Office for the Coordination of Humanitarian Affairs",
-     "image": "https://www.unocha.org/sites/default/files/styles/medium/public/2026-12/damaged_house_landscape.jpg",
-     "published": "2026-12-18T17:56:11+00:00",
-     "ts": 1797616571000,
-     "count": 1
-    },
-    {
-     "title": "M 2.5 - 11 km ESE of Talkeetna, Alaska",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yzrkjf",
-     "source": "USGS Magnitude 2.5+ Earthquakes, Past Day",
-     "image": "",
-     "published": "2026-12-18T17:53:22.754000+00:00",
-     "ts": 1797616402754,
-     "count": 1
-    },
-    {
-     "title": "UN relief chief urges support, protection for families facing escalating violence in Haiti",
-     "link": "https://www.unocha.org/news/un-relief-chief-urges-support-protection-families-facing-escalating-violence-haiti",
-     "source": "OCHA - United Nations Office for the Coordination of Humanitarian Affairs",
-     "image": "https://www.unocha.org/sites/default/files/styles/medium/public/2026-12/As%20violence%20escalates%20in%20Carrefour%2C%20thousands%20of%20people%20%20are%20forced%20to%20flee%20by%20boat%20to%20the%20South%20Department.%20Photo%20Courtesy%20of%20Patrice%20Noel3.jpeg",
-     "published": "2026-12-18T17:02:54+00:00",
-     "ts": 1797613374000,
-     "count": 1
-    },
-    {
-     "title": "M 2.5 - 7 km NE of Cabazon, CA",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41591672",
-     "source": "USGS Magnitude 2.5+ Earthquakes, Past Day",
-     "image": "",
-     "published": "2026-12-18T16:49:09.770000+00:00",
-     "ts": 1797612549770,
-     "count": 1
     }
    ]
   },
@@ -1553,6 +1553,231 @@
    "id": "medio_oriente",
    "name": "Medio Oriente",
    "items": [
+    {
+     "title": "MLS Cup: Vancouver Whitecaps beat New England 1-0 to win first title",
+     "link": "https://www.aljazeera.com/sports/2026/12/19/mls-cup-final-vancouver-whitecaps-new-england-revolution-laborda-soccer?traffic_source=rss",
+     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+     "image": "",
+     "published": "2026-12-19T05:45:38+00:00",
+     "ts": 1797659138000,
+     "count": 1
+    },
+    {
+     "title": "‘Shielding families from collapse’: Yemeni women take on low-paid jobs",
+     "link": "https://www.aljazeera.com/economy/2026/12/19/shielding-families-from-collapse-yemeni-women-take-on-low-paid-jobs?traffic_source=rss",
+     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+     "image": "",
+     "published": "2026-12-19T05:22:54+00:00",
+     "ts": 1797657774000,
+     "count": 1
+    },
+    {
+     "title": "Hegseth casts himself apart from ‘boring’ conservatives",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/hegseth-casts-himself-apart-from-boring-conservatives?traffic_source=rss",
+     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+     "image": "",
+     "published": "2026-12-19T05:20:28+00:00",
+     "ts": 1797657628000,
+     "count": 1
+    },
+    {
+     "title": "Rubio clears way to deport Somali refugees without permanent residence",
+     "link": "https://www.aljazeera.com/news/2026/12/19/rubio-clears-way-to-deport-somali-refugees-without-permanent-residence?traffic_source=rss",
+     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+     "image": "",
+     "published": "2026-12-19T04:57:37+00:00",
+     "ts": 1797656257000,
+     "count": 1
+    },
+    {
+     "title": "US judge bars use of Guantanamo to hold immigrants awaiting deportation",
+     "link": "https://www.aljazeera.com/news/2026/12/19/us-judge-bars-use-of-guantanamo-to-hold-immigrants-awaiting-deportation?traffic_source=rss",
+     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+     "image": "",
+     "published": "2026-12-19T04:54:24+00:00",
+     "ts": 1797656064000,
+     "count": 1
+    },
+    {
+     "title": "Reform Judaism is grappling with wider viewpoints on Israel, some members say it’s not enough",
+     "link": "https://www.jpost.com/israel-news/article-918682",
+     "source": "JPost.com - The Jerusalem Post - All News from the Middle East, Israel, and the Jewish World",
+     "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1228,w_2160/751469",
+     "published": "2026-12-19T04:48:06+00:00",
+     "ts": 1797655686000,
+     "count": 1
+    },
+    {
+     "title": "Defense officials: Israel will reoccupy Gaza if needed to disarm Hamas - report",
+     "link": "https://www.jpost.com/israel-news/defense-news/article-918681",
+     "source": "JPost.com - The Jerusalem Post - All News from the Middle East, Israel, and the Jewish World",
+     "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751471",
+     "published": "2026-12-19T04:44:33+00:00",
+     "ts": 1797655473000,
+     "count": 1
+    },
+    {
+     "title": "Hezbollah supporters launch fireworks toward govt headquarters",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/hezbollah-supporters-launch-fireworks-toward-govt-headquarters?traffic_source=rss",
+     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+     "image": "",
+     "published": "2026-12-19T04:06:15+00:00",
+     "ts": 1797653175000,
+     "count": 1
+    },
+    {
+     "title": "What to watch on TV this week: Moving ‘70 Up’ series is a triumph; muddled ‘P&P’ is a tragedy",
+     "link": "https://www.jpost.com/israel-news/culture/article-918595",
+     "source": "JPost.com - The Jerusalem Post - All News from the Middle East, Israel, and the Jewish World",
+     "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_2953,w_3937/751351",
+     "published": "2026-12-19T03:53:29+00:00",
+     "ts": 1797652409000,
+     "count": 1
+    },
+    {
+     "title": "Pianos in the key of life: Michael Wolpe's festival marks its bar mitzvah with an American program",
+     "link": "https://www.jpost.com/israel-news/culture/article-918555",
+     "source": "JPost.com - The Jerusalem Post - All News from the Middle East, Israel, and the Jewish World",
+     "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_945,w_1417/751308",
+     "published": "2026-12-19T03:53:07+00:00",
+     "ts": 1797652387000,
+     "count": 1
+    },
+    {
+     "title": "UN to appoint caretaker leader after failing to pick new secretary-general",
+     "link": "https://www.aljazeera.com/news/2026/12/19/un-to-appoint-caretaker-leader-after-failing-to-pick-new-secretary-general?traffic_source=rss",
+     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+     "image": "",
+     "published": "2026-12-19T03:28:14+00:00",
+     "ts": 1797650894000,
+     "count": 1
+    },
+    {
+     "title": "Bolivian teachers clash with police at rally against education reforms",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/bolivian-teachers-clash-with-police-at-rally-against-education-reforms?traffic_source=rss",
+     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+     "image": "",
+     "published": "2026-12-19T03:16:04+00:00",
+     "ts": 1797650164000,
+     "count": 1
+    },
+    {
+     "title": "Secret burial sites found in Mexico amid outcry over missing",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/secret-burial-sites-found-in-mexico-amid-outcry-over-missing?traffic_source=rss",
+     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+     "image": "",
+     "published": "2026-12-19T03:06:36+00:00",
+     "ts": 1797649596000,
+     "count": 1
+    },
+    {
+     "title": "American-born Israelis return to US college campuses with an unapologetic message",
+     "link": "https://www.jpost.com/aliyah/article-918496",
+     "source": "JPost.com - The Jerusalem Post - All News from the Middle East, Israel, and the Jewish World",
+     "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_2628,w_3937/751230",
+     "published": "2026-12-19T03:03:33+00:00",
+     "ts": 1797649413000,
+     "count": 1
+    },
+    {
+     "title": "Trump admin advances nearly $7b. in offensive arms to Israel over Democratic pushback - report",
+     "link": "https://www.jpost.com/international/article-918679",
+     "source": "JPost.com - The Jerusalem Post - All News from the Middle East, Israel, and the Jewish World",
+     "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_5382,w_7642/751467",
+     "published": "2026-12-19T03:01:01+00:00",
+     "ts": 1797649261000,
+     "count": 1
+    },
+    {
+     "title": "Philippines’ ex-VP Duterte accepts removal, asks followers not to protest",
+     "link": "https://www.aljazeera.com/news/2026/12/19/philippines-ex-vp-duterte-accepts-removal-asks-followers-not-to-protest?traffic_source=rss",
+     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+     "image": "",
+     "published": "2026-12-19T02:44:29+00:00",
+     "ts": 1797648269000,
+     "count": 1
+    },
+    {
+     "title": "US Gaza plan stalled on ground ahead of Eisenkot-Trump summit, security source says",
+     "link": "https://www.jpost.com/israel-news/article-918677",
+     "source": "JPost.com - The Jerusalem Post - All News from the Middle East, Israel, and the Jewish World",
+     "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/750361",
+     "published": "2026-12-19T02:12:50+00:00",
+     "ts": 1797646370000,
+     "count": 1
+    },
+    {
+     "title": "Lawsuit seeks to block Trump admin from using airline data for ICE airport arrests",
+     "link": "https://www.jpost.com/american-politics/article-918678",
+     "source": "JPost.com - The Jerusalem Post - All News from the Middle East, Israel, and the Jewish World",
+     "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4195,w_6293/751462",
+     "published": "2026-12-19T02:11:02+00:00",
+     "ts": 1797646262000,
+     "count": 1
+    },
+    {
+     "title": "Belgian inmates stage prison break worthy of cinema",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/belgian-inmates-stage-prison-break-worthy-of-cinema?traffic_source=rss",
+     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+     "image": "",
+     "published": "2026-12-19T01:34:42+00:00",
+     "ts": 1797644082000,
+     "count": 1
+    },
+    {
+     "title": "Belgium lectures Israel while Jews are afraid to walk the streets - opinion",
+     "link": "https://www.jpost.com/opinion/article-918506",
+     "source": "JPost.com - The Jerusalem Post - All News from the Middle East, Israel, and the Jewish World",
+     "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/698155",
+     "published": "2026-12-19T01:18:51+00:00",
+     "ts": 1797643131000,
+     "count": 1
+    },
+    {
+     "title": "IDF strikes suspects breaching Gaza's Yellow Line ceasefire buffer",
+     "link": "https://www.jpost.com/israel-news/defense-news/article-918674",
+     "source": "JPost.com - The Jerusalem Post - All News from the Middle East, Israel, and the Jewish World",
+     "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3840,w_5760/751457",
+     "published": "2026-12-19T01:13:44+00:00",
+     "ts": 1797642824000,
+     "count": 1
+    },
+    {
+     "title": "Death toll from mudslide in Peruvian Andes rises to 21",
+     "link": "https://www.aljazeera.com/news/2026/12/19/death-toll-from-mudslide-in-peruvian-andes-rises-to-21?traffic_source=rss",
+     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+     "image": "",
+     "published": "2026-12-19T01:08:07+00:00",
+     "ts": 1797642487000,
+     "count": 1
+    },
+    {
+     "title": "Trump threatens to pull US troops in meeting with South Korean leader",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/trump-threatens-to-pull-us-troops-in-meeting-with-south-korean-leader?traffic_source=rss",
+     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+     "image": "",
+     "published": "2026-12-19T00:52:41+00:00",
+     "ts": 1797641561000,
+     "count": 1
+    },
+    {
+     "title": "Chile firefighters, forestry workers get long jail terms for fatal arson",
+     "link": "https://www.aljazeera.com/news/2026/12/19/chile-firefighters-forestry-workers-get-long-jail-terms-for-fatal-arson?traffic_source=rss",
+     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+     "image": "",
+     "published": "2026-12-19T00:43:17+00:00",
+     "ts": 1797640997000,
+     "count": 1
+    },
+    {
+     "title": "Mangione sentenced to 35 years in killing of UnitedHealthcare CEO",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/mangione-sentenced-to-35-years-in-killing-of-unitedhealthcare-ceo?traffic_source=rss",
+     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+     "image": "",
+     "published": "2026-12-19T00:22:17+00:00",
+     "ts": 1797639737000,
+     "count": 1
+    },
     {
      "title": "Iran war live: Tehran accuses US of arming dissidents, seizes weapons",
      "link": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons?traffic_source=rss",
@@ -1579,231 +1804,6 @@
      "published": "2026-12-18T23:54:45+00:00",
      "ts": 1797638085000,
      "count": 1
-    },
-    {
-     "title": "Drones hit three ships off Romania, leaving one captain missing",
-     "link": "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing?traffic_source=rss",
-     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-     "image": "",
-     "published": "2026-12-18T23:24:58+00:00",
-     "ts": 1797636298000,
-     "count": 1
-    },
-    {
-     "title": "Mourners honour Brooklyn subway station assault victim “Jacky”",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/aje-onl-nf_mourners-honour-brooklyn-subway-assault-victim-181226?traffic_source=rss",
-     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-     "image": "",
-     "published": "2026-12-18T22:59:22+00:00",
-     "ts": 1797634762000,
-     "count": 1
-    },
-    {
-     "title": "Cuba’s GDP collapses, US imposes new sanctions: What we know",
-     "link": "https://www.aljazeera.com/news-analysis/2026/12/18/cubas-gdp-collapses-us-imposes-new-sanctions-what-we-know?traffic_source=rss",
-     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-     "image": "",
-     "published": "2026-12-18T22:43:57+00:00",
-     "ts": 1797633837000,
-     "count": 1
-    },
-    {
-     "title": "Catherine Pollard floated as interim UN chief after 11 inconclusive Security Council polls",
-     "link": "https://www.jpost.com/international/article-918673",
-     "source": "JPost.com - The Jerusalem Post - All News from the Middle East, Israel, and the Jewish World",
-     "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3919,w_5878/751455",
-     "published": "2026-12-18T22:36:41+00:00",
-     "ts": 1797633401000,
-     "count": 1
-    },
-    {
-     "title": "How UNESCO’s intangible heritage list became a political flashpoint",
-     "link": "https://www.aljazeera.com/features/2026/12/18/how-unescos-intangible-heritage-list-became-a-political-flashpoint?traffic_source=rss",
-     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-     "image": "",
-     "published": "2026-12-18T22:21:51+00:00",
-     "ts": 1797632511000,
-     "count": 1
-    },
-    {
-     "title": "US government to extend Trump tariff refunds to small importers",
-     "link": "https://www.aljazeera.com/economy/2026/12/18/us-government-to-extend-trump-tariff-refunds-to-small-importers?traffic_source=rss",
-     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-     "image": "",
-     "published": "2026-12-18T22:14:40+00:00",
-     "ts": 1797632080000,
-     "count": 1
-    },
-    {
-     "title": "It never ends with the Jews: What the Bondi shooting taught Australia - opinion",
-     "link": "https://www.jpost.com/opinion/article-918561",
-     "source": "JPost.com - The Jerusalem Post - All News from the Middle East, Israel, and the Jewish World",
-     "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_5712,w_4284/751312",
-     "published": "2026-12-18T22:12:22+00:00",
-     "ts": 1797631942000,
-     "count": 1
-    },
-    {
-     "title": "Trump says US needs defense bill to ‘finish the job’ with Iran, plans to meet Kim Jong Un in 2027",
-     "link": "https://www.jpost.com/international/article-918672",
-     "source": "JPost.com - The Jerusalem Post - All News from the Middle East, Israel, and the Jewish World",
-     "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3670,w_5500/751454",
-     "published": "2026-12-18T22:12:12+00:00",
-     "ts": 1797631932000,
-     "count": 1
-    },
-    {
-     "title": "China launches new remote sensing satellite",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/china-launches-new-remote-sensing-satellite?traffic_source=rss",
-     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-     "image": "",
-     "published": "2026-12-18T22:02:14+00:00",
-     "ts": 1797631334000,
-     "count": 1
-    },
-    {
-     "title": "Shin Bet weighs whether to bar Netanyahu from right-wing Tel Aviv protest over security fears",
-     "link": "https://www.jpost.com/israel-news/article-918670",
-     "source": "JPost.com - The Jerusalem Post - All News from the Middle East, Israel, and the Jewish World",
-     "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3593,w_5390/751451",
-     "published": "2026-12-18T21:58:23+00:00",
-     "ts": 1797631103000,
-     "count": 1
-    },
-    {
-     "title": "Luigi Mangione sentenced to over 35 years in prison for murder of UnitedHealth CEO",
-     "link": "https://www.jpost.com/international/article-918671",
-     "source": "JPost.com - The Jerusalem Post - All News from the Middle East, Israel, and the Jewish World",
-     "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751453",
-     "published": "2026-12-18T21:55:18+00:00",
-     "ts": 1797630918000,
-     "count": 1
-    },
-    {
-     "title": "Luigi Mangione sentenced to more than 35 years after health exec killing",
-     "link": "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-sentenced-to-over-35-years-after-health-exec-killing?traffic_source=rss",
-     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-     "image": "",
-     "published": "2026-12-18T21:38:49+00:00",
-     "ts": 1797629929000,
-     "count": 1
-    },
-    {
-     "title": "UN approves UNIFIL withdrawal from Lebanon after nearly 50 years",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-clip-unifil-withdrawal-lebanon?traffic_source=rss",
-     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-     "image": "",
-     "published": "2026-12-18T21:34:12+00:00",
-     "ts": 1797629652000,
-     "count": 1
-    },
-    {
-     "title": "‘We are one’: Hundreds gather in NYC to mourn Chinese immigrant Jacky Liang",
-     "link": "https://www.aljazeera.com/news/2026/12/18/we-are-one-hundreds-gather-in-nyc-to-mourn-chinese-immigrant-jacky-liang?traffic_source=rss",
-     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-     "image": "",
-     "published": "2026-12-18T21:29:35+00:00",
-     "ts": 1797629375000,
-     "count": 1
-    },
-    {
-     "title": "US adds 47 entities to trade blacklist, including Megaspeed subsidiary",
-     "link": "https://www.aljazeera.com/economy/2026/12/18/us-adds-47-entities-to-trade-blacklist-including-megaspeed-subsidiary?traffic_source=rss",
-     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-     "image": "",
-     "published": "2026-12-18T20:53:31+00:00",
-     "ts": 1797627211000,
-     "count": 1
-    },
-    {
-     "title": "Drones, arms exports: What’s in Japan’s new national security strategy?",
-     "link": "https://www.aljazeera.com/news-analysis/2026/12/18/drones-arms-exports-whats-in-japans-new-national-security-strategy?traffic_source=rss",
-     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-     "image": "",
-     "published": "2026-12-18T20:47:45+00:00",
-     "ts": 1797626865000,
-     "count": 1
-    },
-    {
-     "title": "Aid needs rising in Chad as tens of thousands flee Sudan conflict: UN",
-     "link": "https://www.aljazeera.com/news/2026/12/18/aid-needs-rising-in-chad-as-tens-of-thousands-flee-sudan-conflict-un?traffic_source=rss",
-     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-     "image": "",
-     "published": "2026-12-18T20:47:38+00:00",
-     "ts": 1797626858000,
-     "count": 1
-    },
-    {
-     "title": "Inside the Israeli-backed militias working with Israel to rid Gaza of Hamas",
-     "link": "https://www.jpost.com/middle-east/article-918666",
-     "source": "JPost.com - The Jerusalem Post - All News from the Middle East, Israel, and the Jewish World",
-     "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/748638",
-     "published": "2026-12-18T20:17:38+00:00",
-     "ts": 1797625058000,
-     "count": 1
-    },
-    {
-     "title": "Israeli Arab leaders demand urgent international protection amid wave of racist attacks",
-     "link": "https://www.jpost.com/israel-news/article-918669",
-     "source": "JPost.com - The Jerusalem Post - All News from the Middle East, Israel, and the Jewish World",
-     "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_768,w_1024/751449",
-     "published": "2026-12-18T20:10:47+00:00",
-     "ts": 1797624647000,
-     "count": 1
-    },
-    {
-     "title": "How tricky will it be to scrap the House of Lords?",
-     "link": "https://www.aljazeera.com/video/inside-story/2026/12/18/how-tricky-will-it-be-to-scrap-the-house-of-lords?traffic_source=rss",
-     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-     "image": "",
-     "published": "2026-12-18T20:08:53+00:00",
-     "ts": 1797624533000,
-     "count": 1
-    },
-    {
-     "title": "Eisenkot: Israeli troops to stay in Gaza, vows to ‘dismantle’ Hamas",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/eisenkot-israeli-troops-to-stay-in-gaza-vows-to-dismantle-hamas?traffic_source=rss",
-     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-     "image": "",
-     "published": "2026-12-18T20:06:49+00:00",
-     "ts": 1797624409000,
-     "count": 1
-    },
-    {
-     "title": "Lebanon cautiously welcomes UN resolution on phased peacekeeper withdrawal",
-     "link": "https://www.aljazeera.com/news/2026/12/18/lebanon-cautiously-welcomes-un-resolution-on-phased-peacekeeper-withdrawal?traffic_source=rss",
-     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-     "image": "",
-     "published": "2026-12-18T20:06:01+00:00",
-     "ts": 1797624361000,
-     "count": 1
-    },
-    {
-     "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
-     "link": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ddbe/live/feea8d00-fb17-11f1-ba4c-1bc97b323afe.jpg",
-     "published": "2026-12-18T19:57:35+00:00",
-     "ts": 1797623855000,
-     "count": 1
-    },
-    {
-     "title": "Israel has a new game in town, and Eisenkot must seize the moment to win back the West - opinion",
-     "link": "https://www.jpost.com/opinion/article-918519",
-     "source": "JPost.com - The Jerusalem Post - All News from the Middle East, Israel, and the Jewish World",
-     "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1289/751260",
-     "published": "2026-12-18T19:51:42+00:00",
-     "ts": 1797623502000,
-     "count": 1
-    },
-    {
-     "title": "Israel's democracy has spoken - now give the new government a chance - opinion",
-     "link": "https://www.jpost.com/opinion/article-918509",
-     "source": "JPost.com - The Jerusalem Post - All News from the Middle East, Israel, and the Jewish World",
-     "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_400,w_711/750263",
-     "published": "2026-12-18T19:48:45+00:00",
-     "ts": 1797623325000,
-     "count": 1
     }
    ]
   },
@@ -1811,6 +1811,168 @@
    "id": "china",
    "name": "China",
    "items": [
+    {
+     "title": "Hongkongers mark winter solstice early as Observatory issues cold weather warning",
+     "link": "https://www.scmp.com/news/hong-kong/health-environment/article/3378698/hongkongers-mark-winter-solstice-early-observatory-issues-cold-weather-warning",
+     "source": "News - South China Morning Post",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/19/57de8767-fc19-4352-b168-dae62651b45c_df4e290f.jpg?itok=jyzs-w73&v=1797660091",
+     "published": "2026-12-19T06:07:08+00:00",
+     "ts": 1797660428000,
+     "count": 1
+    },
+    {
+     "title": "What will China’s funding of governance research in Africa mean for its soft power?",
+     "link": "https://www.scmp.com/news/china/diplomacy/article/3378662/what-will-chinas-funding-governance-research-africa-mean-its-soft-power",
+     "source": "News - South China Morning Post",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/18/3ca0e7ad-a2f2-4789-9779-b33dd27d2051_0592c5b3.jpg?itok=GlrceL7m&v=1797600742",
+     "published": "2026-12-19T06:00:11+00:00",
+     "ts": 1797660011000,
+     "count": 1
+    },
+    {
+     "title": "Trump ties future of US troops in South Korea to trade deficit",
+     "link": "https://www.scmp.com/news/asia/east-asia/article/3378696/trump-ties-future-us-troops-south-korea-trade-deficit",
+     "source": "News - South China Morning Post",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/19/f36033e4-bf11-49e9-b35f-a6989f133246_01fbedaf.jpg?itok=73T2J8kY&v=1797657410",
+     "published": "2026-12-19T05:18:42+00:00",
+     "ts": 1797657522000,
+     "count": 1
+    },
+    {
+     "title": "Some rides at AIA Carnival not available after late shipments delay safety tests",
+     "link": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3378697/some-rides-aia-carnival-not-available-after-late-shipments-delay-safety-tests",
+     "source": "News - South China Morning Post",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/19/828564b7-de08-42ff-a1c5-8525440f85cd_82c59f6f.jpg?itok=iTjK3bYN&v=1797657443",
+     "published": "2026-12-19T05:17:27+00:00",
+     "ts": 1797657447000,
+     "count": 1
+    },
+    {
+     "title": "Possible HK$50 to HK$60 charge at Po Pin Chau to deter no-shows, official says",
+     "link": "https://www.scmp.com/news/hong-kong/society/article/3378695/possible-hk50-hk60-charge-po-pin-chau-deter-no-shows-official-says",
+     "source": "News - South China Morning Post",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/19/0cb243b4-09a4-436b-b8e9-1ee27df96bb9_2b7f952e.jpg?itok=PEBjiRZw&v=1797654739",
+     "published": "2026-12-19T04:32:28+00:00",
+     "ts": 1797654748000,
+     "count": 1
+    },
+    {
+     "title": "UCL rules out Hong Kong campus, eyes Northern Metropolis partnerships",
+     "link": "https://www.scmp.com/news/hong-kong/education/article/3378693/ucl-rules-out-hong-kong-campus-eyes-northern-metropolis-partnerships",
+     "source": "News - South China Morning Post",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/19/752fb1c6-0939-4b14-a535-e9f629b0f02a_68374cf8.jpg?itok=PM0HfBpP&v=1797653927",
+     "published": "2026-12-19T04:18:57+00:00",
+     "ts": 1797653937000,
+     "count": 1
+    },
+    {
+     "title": "Taiwan live-streamer row prompts debate over witch-hunt mentality and security",
+     "link": "https://www.scmp.com/news/china/politics/article/3378659/taiwan-live-streamer-row-prompts-debate-over-witch-hunt-mentality-and-security",
+     "source": "News - South China Morning Post",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/18/75ad55cc-a22d-40f4-bbf8-97141eaaa772_db3a5f77.jpg?itok=hrUsecS7&v=1797599804",
+     "published": "2026-12-19T04:00:11+00:00",
+     "ts": 1797652811000,
+     "count": 1
+    },
+    {
+     "title": "In Indonesia-Singapore diplomacy, sovereignty and security can coexist",
+     "link": "https://www.scmp.com/week-asia/opinion/article/3378644/indonesia-singapore-diplomacy-sovereignty-and-security-can-coexist",
+     "source": "News - South China Morning Post",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/18/8343dd6e-96c2-449c-a10c-ff8d6d1c79b6_f7c370ef.jpg?itok=AP7Hf82N&v=1797590604",
+     "published": "2026-12-19T04:00:08+00:00",
+     "ts": 1797652808000,
+     "count": 1
+    },
+    {
+     "title": "John Lee enroute to Beijing for last duty visit before next Chief Executive election",
+     "link": "https://www.scmp.com/news/hong-kong/politics/article/3378691/john-lee-enroute-beijing-last-duty-visit-next-chief-executive-election",
+     "source": "News - South China Morning Post",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/19/f2f991b9-c604-4b65-af0a-7baf0154a2a8_37f96d8e.jpg?itok=psKLzIa9&v=1797652571",
+     "published": "2026-12-19T03:56:21+00:00",
+     "ts": 1797652581000,
+     "count": 1
+    },
+    {
+     "title": "Japan issues week-long ‘megaquake’ advisory after earthquake off Hokkaido",
+     "link": "https://www.scmp.com/news/asia/east-asia/article/3378690/japan-issues-week-long-megaquake-advisory-after-earthquake-hokkaido",
+     "source": "News - South China Morning Post",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/19/910ce125-5860-4768-8d55-1f92735d55b3_edc89d13.jpg?itok=JG_e57ni&v=1797650425",
+     "published": "2026-12-19T03:20:27+00:00",
+     "ts": 1797650427000,
+     "count": 1
+    },
+    {
+     "title": "From Evergrande to Agile, PAG digs deep for gold in distressed property sector",
+     "link": "https://www.scmp.com/business/article/3378649/evergrande-agile-pag-digs-deep-gold-distressed-property-sector",
+     "source": "News - South China Morning Post",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/18/a38195f1-54ca-4400-aba8-16c428b24650_8622be64.jpg?itok=bI_dhyG_&v=1797593957",
+     "published": "2026-12-19T03:00:13+00:00",
+     "ts": 1797649213000,
+     "count": 1
+    },
+    {
+     "title": "Chinese boy spends hours writing poem in calligraphy on home window partly on knees",
+     "link": "https://www.scmp.com/news/people-culture/trending-china/article/3378689/chinese-boy-spends-hours-writing-poem-calligraphy-home-window-partly-knees",
+     "source": "News - South China Morning Post",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/19/f13b06d4-a311-492d-a376-d6fd15acaf45_f6839e2c.jpg?itok=xic5thrj&v=1797645641",
+     "published": "2026-12-19T02:00:48+00:00",
+     "ts": 1797645648000,
+     "count": 1
+    },
+    {
+     "title": "From missile subs to Pacific defence: how Japan’s military overhaul could challenge China",
+     "link": "https://www.scmp.com/news/china/military/article/3378665/missile-subs-pacific-defence-how-japans-military-overhaul-could-challenge-china",
+     "source": "News - South China Morning Post",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/18/21c14bc2-e971-48f6-b5c0-c8db3df82f97_d770670c.jpg?itok=T_R2X84a&v=1797601809",
+     "published": "2026-12-19T02:00:16+00:00",
+     "ts": 1797645616000,
+     "count": 1
+    },
+    {
+     "title": "Chinese researcher uses OpenAI to crack encryption maths before being banned",
+     "link": "https://www.scmp.com/tech/tech-trends/article/3378637/chinese-researcher-uses-openai-crack-encryption-maths-being-banned",
+     "source": "News - South China Morning Post",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/18/8b9afcff-04d4-4630-a8d8-bfda0e50d30a_91fcd721.jpg?itok=_ESDh__5&v=1797588479",
+     "published": "2026-12-19T02:00:13+00:00",
+     "ts": 1797645613000,
+     "count": 1
+    },
+    {
+     "title": "Indonesia’s new vice-president chases trust in Papua after deadly riots",
+     "link": "https://www.scmp.com/week-asia/politics/article/3378631/indonesias-new-vice-president-chases-trust-papua-after-deadly-riots",
+     "source": "News - South China Morning Post",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/18/9c79fed7-108f-44a0-b352-d7d180f9365e_7e36350c.jpg?itok=mUcKvSVE&v=1797586813",
+     "published": "2026-12-19T02:00:09+00:00",
+     "ts": 1797645609000,
+     "count": 1
+    },
+    {
+     "title": "France deploys 70,000 police to prevent repeat of October riots",
+     "link": "https://www.scmp.com/news/world/europe/article/3378688/france-deploys-70000-police-prevent-repeat-october-riots",
+     "source": "News - South China Morning Post",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/19/a6ec1785-8f3a-476f-8629-141c24bf535f_16cdc88f.jpg?itok=p6kB-40j&v=1797644556",
+     "published": "2026-12-19T01:47:26+00:00",
+     "ts": 1797644846000,
+     "count": 1
+    },
+    {
+     "title": "Jacky Liang marches put paid to the myth of divided overseas Chinese",
+     "link": "https://www.scmp.com/opinion/world-opinion/article/3378548/jacky-liang-marches-put-paid-myth-divided-overseas-chinese",
+     "source": "News - South China Morning Post",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/18/030f04ad-ac92-441c-b3ce-94f41ac819da_18948064.jpg?itok=iDhmqTSi&v=1797560952",
+     "published": "2026-12-19T01:30:09+00:00",
+     "ts": 1797643809000,
+     "count": 1
+    },
+    {
+     "title": "With sky-high airfares, where are Hongkongers headed this Christmas?",
+     "link": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3378526/sky-high-airfares-where-are-hongkongers-headed-christmas",
+     "source": "News - South China Morning Post",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/18/6b0ca050-f780-4009-a01e-de535767878f_407e8192.jpg?itok=AJ-nSP3x&v=1797607763",
+     "published": "2026-12-19T01:00:13+00:00",
+     "ts": 1797642013000,
+     "count": 1
+    },
     {
      "title": "China’s C919 jet expands network outside mainland China with Macau flights",
      "link": "https://www.scmp.com/economy/china-economy/article/3378646/chinas-c919-jet-expands-network-outside-mainland-china-macau-flights",
@@ -1899,168 +2061,6 @@
      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/19/17b43e07-928d-4e6b-ac30-04e80ef6cda6_bf9c333e.jpg?itok=7ZmV5kfX&v=1797628975",
      "published": "2026-12-18T21:23:04+00:00",
      "ts": 1797628984000,
-     "count": 1
-    },
-    {
-     "title": "5 key moments from Chinese subway attack victim Jacky Liang’s New York funeral",
-     "link": "https://www.scmp.com/news/us/article/3378680/5-key-moments-chinese-subway-attack-victim-jacky-liangs-new-york-funeral",
-     "source": "News - South China Morning Post",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/19/4df6f9e2-e323-4d6e-82a8-821d213ad2f7_d066902e.jpg?itok=qsQ9By60&v=1797623888",
-     "published": "2026-12-18T19:58:16+00:00",
-     "ts": 1797623896000,
-     "count": 1
-    },
-    {
-     "title": "First showings of Dune: Part Three in China reportedly cancelled after Dalai Lama comment",
-     "link": "https://www.theguardian.com/world/2026/dec/18/first-showings-of-dune-part-three-in-china-reportedly-cancelled-after-dalai-lama-comment",
-     "source": "China | The Guardian",
-     "image": "https://i.guim.co.uk/img/media/95a2e76347b385597fbfdc7c540ecf7d4e26db32/250_0_2500_2000/master/2500.jpg?width=140&quality=85&auto=format&fit=max&s=f9e3951d8080211898452498b91332a6",
-     "published": "2026-12-18T19:13:43+00:00",
-     "ts": 1797621223000,
-     "count": 1
-    },
-    {
-     "title": "Amid Nvidia scandal, Trump administration blacklists Megaspeed unit",
-     "link": "https://www.scmp.com/news/world/united-states-canada/article/3378679/amid-nvidia-scandal-trump-administration-blacklists-megaspeed-unit",
-     "source": "News - South China Morning Post",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/19/3e7fd87b-c8d2-4345-a816-978a712a4400_b4a79f34.jpg?itok=ICTlHIFp&v=1797619946",
-     "published": "2026-12-18T18:52:37+00:00",
-     "ts": 1797619957000,
-     "count": 1
-    },
-    {
-     "title": "Mauritius says it has agreed to Chagos Islands ‘road map’ with UK",
-     "link": "https://www.scmp.com/news/world/africa/article/3378678/mauritius-says-it-has-agreed-chagos-islands-road-map-uk",
-     "source": "News - South China Morning Post",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/19/373cf106-7990-4bb3-9e72-7ecc497306b6_71d32124.jpg?itok=TlwTcMfq&v=1797616066",
-     "published": "2026-12-18T17:47:49+00:00",
-     "ts": 1797616069000,
-     "count": 1
-    },
-    {
-     "title": "Ukraine hits Crimea’s Kerch Bridge again as Zelensky urges extended ceasefire",
-     "link": "https://www.scmp.com/news/world/russia-central-asia/article/3378677/ukraine-hits-crimeas-kerch-bridge-again-zelensky-urges-extended-ceasefire",
-     "source": "News - South China Morning Post",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/19/116b4408-2289-4bd4-8cd4-e365f01da414_8e74a36c.jpg?itok=uK21AtIq&v=1797614681",
-     "published": "2026-12-18T17:24:50+00:00",
-     "ts": 1797614690000,
-     "count": 1
-    },
-    {
-     "title": "Discovery Bay families weigh hotel stays as water outage enters second day",
-     "link": "https://www.scmp.com/news/hong-kong/society/article/3378675/discovery-bay-families-weigh-hotel-stays-water-outage-enters-second-day",
-     "source": "News - South China Morning Post",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/18/b2bafb32-f78a-410d-89a5-a5245dd2c876_586ef167.jpg?itok=mrTtsB5l&v=1797608037",
-     "published": "2026-12-18T15:33:59+00:00",
-     "ts": 1797608039000,
-     "count": 1
-    },
-    {
-     "title": "Burnham says no royal rift with King Charles over plan to abolish UK House of Lords",
-     "link": "https://www.scmp.com/news/world/europe/article/3378670/burnham-says-no-royal-rift-king-charles-over-plan-abolish-uk-house-lords",
-     "source": "News - South China Morning Post",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/18/d97fae85-c3dc-4ce2-8660-616dd379e4b4_7ddb8828.jpg?itok=bKT6pUt9&v=1797605197",
-     "published": "2026-12-18T14:46:44+00:00",
-     "ts": 1797605204000,
-     "count": 1
-    },
-    {
-     "title": "North Korea’s Looming Undersea Threat",
-     "link": "https://thediplomat.com/2026/12/north-koreas-looming-undersea-threat/",
-     "source": "East Asia – The Diplomat",
-     "image": "https://images.thediplomat.com/v1/td-list-l-2/2026/03/thediplomat_2026-03-10-050320.jpg",
-     "published": "2026-12-18T14:37:00+00:00",
-     "ts": 1797604620000,
-     "count": 1
-    },
-    {
-     "title": "As it happened: Hundreds mourn as ‘modest cook’ and subway victim Jacky Liang is buried",
-     "link": "https://www.scmp.com/news/us/article/3378669/father-and-brother-family-prepares-bid-farewell-jacky-liang-jiecai",
-     "source": "News - South China Morning Post",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/19/c1a7fdf2-b01d-46d0-96fd-28726481fd55_29f7959f.jpg?itok=BEYCYNgR&v=1797626891",
-     "published": "2026-12-18T14:30:15+00:00",
-     "ts": 1797604215000,
-     "count": 1
-    },
-    {
-     "title": "Will Philippines’ Marcos pick vice-president who won’t ‘outshine’ him?",
-     "link": "https://www.scmp.com/week-asia/politics/article/3378667/will-philippines-marcos-pick-vice-president-who-wont-outshine-him",
-     "source": "News - South China Morning Post",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/18/86572ca3-d435-410f-ac64-f3d93b996a2f_e8f063c2.jpg?itok=UX7CQJsG&v=1797603807",
-     "published": "2026-12-18T14:23:33+00:00",
-     "ts": 1797603813000,
-     "count": 1
-    },
-    {
-     "title": "Why China Banned the ‘1644 View of History’",
-     "link": "https://thediplomat.com/2026/12/why-china-banned-the-1644-view-of-history/",
-     "source": "East Asia – The Diplomat",
-     "image": "https://images.thediplomat.com/v1/td-list-l-2/2026/05/thediplomat_2026-05-28-000846.jpg",
-     "published": "2026-12-18T14:18:00+00:00",
-     "ts": 1797603480000,
-     "count": 1
-    },
-    {
-     "title": "Work begins on mother ship for underwater ‘space station’ in South China Sea",
-     "link": "https://www.scmp.com/news/china/science/article/3378650/work-begins-mother-ship-underwater-space-station-south-china-sea",
-     "source": "News - South China Morning Post",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/18/c47adea5-14b6-4ffd-8de0-bf864ae4a99d_9de6f2fd.jpg?itok=df403ee6&v=1797594165",
-     "published": "2026-12-18T14:00:08+00:00",
-     "ts": 1797602408000,
-     "count": 1
-    },
-    {
-     "title": "China Isn’t Killing the Humanities",
-     "link": "https://thediplomat.com/2026/12/china-isnt-killing-the-humanities/",
-     "source": "East Asia – The Diplomat",
-     "image": "https://images.thediplomat.com/v1/td-list-l-2/2022/05/thediplomat_2022-05-20-150349.jpg",
-     "published": "2026-12-18T13:42:00+00:00",
-     "ts": 1797601320000,
-     "count": 1
-    },
-    {
-     "title": "An eye for an exam? Smart glasses banned from DSE, with violators disqualified",
-     "link": "https://www.scmp.com/news/hong-kong/society/article/3378661/eye-exam-smart-glasses-banned-dse-violators-disqualified",
-     "source": "News - South China Morning Post",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/18/d877436b-ff3d-4c46-b3f8-145c25cbcf88_75f53fb6.jpg?itok=-2PWuZpe&v=1797600558",
-     "published": "2026-12-18T13:29:25+00:00",
-     "ts": 1797600565000,
-     "count": 1
-    },
-    {
-     "title": "Japan Overhauls Its Security and Defense Strategy for a Changing World Order",
-     "link": "https://thediplomat.com/2026/12/japan-overhauls-its-security-and-defense-strategy-for-a-changing-world-order/",
-     "source": "East Asia – The Diplomat",
-     "image": "https://images.thediplomat.com/v1/td-list-l-2/2026/12/thediplomat_2026-12-18-222534.jpg",
-     "published": "2026-12-18T13:23:00+00:00",
-     "ts": 1797600180000,
-     "count": 1
-    },
-    {
-     "title": "Only 1 in 5 Hong Kong firms meet basic cybersecurity standards for outsourced services",
-     "link": "https://www.scmp.com/news/hong-kong/society/article/3378656/only-1-5-hong-kong-firms-meet-basic-cybersecurity-standards-outsourced-services",
-     "source": "News - South China Morning Post",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/18/52a808ef-4dc0-4c22-a989-644421079dba_39b05dc6.jpg?itok=FgzmV2nR&v=1797598942",
-     "published": "2026-12-18T13:05:25+00:00",
-     "ts": 1797599125000,
-     "count": 1
-    },
-    {
-     "title": "When fame becomes deadly: Mexican influencers caught in cartel crossfire",
-     "link": "https://www.scmp.com/news/world/americas/article/3378657/when-fame-becomes-deadly-mexican-influencers-caught-cartel-crossfire",
-     "source": "News - South China Morning Post",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/18/93ff874e-bac3-4286-be4b-e371b927bb6d_5b1b0741.jpg?itok=MscWthVE&v=1797599048",
-     "published": "2026-12-18T13:04:12+00:00",
-     "ts": 1797599052000,
-     "count": 1
-    },
-    {
-     "title": "China sent the world’s biggest multifold umbrella antenna into space to warn of landslides",
-     "link": "https://www.scmp.com/news/china/science/article/3378571/china-sent-worlds-biggest-multifold-umbrella-antenna-space-warn-landslides",
-     "source": "News - South China Morning Post",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/18/463eb679-0df2-4f8c-92f7-13c38b5b55d8_04935fd2.jpg?itok=90QKDQI1&v=1797571574",
-     "published": "2026-12-18T13:00:15+00:00",
-     "ts": 1797598815000,
      "count": 1
     }
    ]
