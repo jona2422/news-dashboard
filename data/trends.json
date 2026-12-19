@@ -1,44 +1,56 @@
 {
- "updated": "2026-12-19T06:25:02.259846+00:00",
+ "updated": "2026-12-19T13:21:10.639233+00:00",
  "terms": [
   {
-   "term": "trump",
-   "count": 11
-  },
-  {
-   "term": "week",
-   "count": 6
-  },
-  {
    "term": "china",
+   "count": 10
+  },
+  {
+   "term": "trump",
+   "count": 8
+  },
+  {
+   "term": "israel",
+   "count": 8
+  },
+  {
+   "term": "israeli",
+   "count": 7
+  },
+  {
+   "term": "years",
    "count": 6
   },
   {
-   "term": "drought",
+   "term": "alaska",
    "count": 6
   },
   {
-   "term": "south",
+   "term": "hong",
    "count": 6
+  },
+  {
+   "term": "kong",
+   "count": 6
+  },
+  {
+   "term": "west",
+   "count": 5
+  },
+  {
+   "term": "christmas",
+   "count": 5
   },
   {
    "term": "2026",
    "count": 5
   },
   {
-   "term": "japan",
+   "term": "rules",
    "count": 5
   },
   {
-   "term": "mexico",
-   "count": 5
-  },
-  {
-   "term": "mangione",
-   "count": 5
-  },
-  {
-   "term": "indonesia",
+   "term": "central",
    "count": 5
   },
   {
@@ -50,11 +62,23 @@
    "count": 5
   },
   {
+   "term": "drought",
+   "count": 5
+  },
+  {
    "term": "republic",
    "count": 5
   },
   {
-   "term": "colombia",
+   "term": "dune",
+   "count": 4
+  },
+  {
+   "term": "need",
+   "count": 4
+  },
+  {
+   "term": "know",
    "count": 4
   },
   {
@@ -62,74 +86,62 @@
    "count": 4
   },
   {
+   "term": "world",
+   "count": 4
+  },
+  {
+   "term": "crisis",
+   "count": 4
+  },
+  {
+   "term": "singapore",
+   "count": 4
+  },
+  {
    "term": "security",
    "count": 4
   },
   {
-   "term": "next",
+   "term": "iraq",
    "count": 4
   },
   {
-   "term": "leader",
+   "term": "syria",
    "count": 4
   },
   {
-   "term": "police",
+   "term": "killed",
    "count": 4
   },
   {
-   "term": "troops",
+   "term": "france",
    "count": 4
   },
   {
-   "term": "chile",
+   "term": "kataib",
    "count": 4
-  },
-  {
-   "term": "años",
-   "count": 4
-  },
-  {
-   "term": "prisión",
-   "count": 4
-  },
-  {
-   "term": "contra",
-   "count": 4
-  },
-  {
-   "term": "israel",
-   "count": 4
-  },
-  {
-   "term": "chinese",
-   "count": 4
-  },
-  {
-   "term": "three",
-   "count": 3
-  },
-  {
-   "term": "north",
-   "count": 3
-  },
-  {
-   "term": "american",
-   "count": 3
-  },
-  {
-   "term": "tour",
-   "count": 3
   }
  ],
  "entities": [
   {
-   "name": "Trump",
-   "count": 11
+   "name": "Israel",
+   "count": 8
   },
   {
-   "name": "Japan",
-   "count": 5
+   "name": "Trump",
+   "count": 7
+  },
+  {
+   "name": "China",
+   "count": 7
+  },
+  {
+   "name": "Israeli",
+   "count": 7
+  },
+  {
+   "name": "Alaska",
+   "count": 6
   },
   {
    "name": "Orange",
@@ -140,31 +152,63 @@
    "count": 5
   },
   {
-   "name": "China",
+   "name": "Hong Kong",
    "count": 5
   },
   {
-   "name": "Mexico",
+   "name": "Christmas",
    "count": 4
   },
   {
-   "name": "Chile",
+   "name": "Iraq",
    "count": 4
   },
   {
-   "name": "Indonesia",
+   "name": "Syria",
    "count": 4
   },
   {
-   "name": "Israel",
+   "name": "France",
    "count": 4
   },
   {
-   "name": "Chinese",
+   "name": "Kataib Hezbollah",
    "count": 4
+  },
+  {
+   "name": "Dune",
+   "count": 3
   },
   {
    "name": "Linux",
+   "count": 3
+  },
+  {
+   "name": "Lebanon",
+   "count": 3
+  },
+  {
+   "name": "West Bank",
+   "count": 3
+  },
+  {
+   "name": "Gaza",
+   "count": 3
+  },
+  {
+   "name": "Ecuador",
+   "count": 3
+  },
+  {
+   "name": "South Korea",
+   "count": 3
+  },
+  {
+   "name": "Greece",
+   "count": 3
+  },
+  {
+   "name": "Singapore",
    "count": 3
   },
   {
@@ -172,52 +216,8 @@
    "count": 3
   },
   {
-   "name": "Jacky Liang",
+   "name": "Iran",
    "count": 3
-  },
-  {
-   "name": "Philippines",
-   "count": 3
-  },
-  {
-   "name": "South Korean",
-   "count": 3
-  },
-  {
-   "name": "Colombia",
-   "count": 3
-  },
-  {
-   "name": "Cali",
-   "count": 3
-  },
-  {
-   "name": "Argentina",
-   "count": 3
-  },
-  {
-   "name": "Luigi Mangione",
-   "count": 3
-  },
-  {
-   "name": "Taiwan",
-   "count": 3
-  },
-  {
-   "name": "Stream",
-   "count": 2
-  },
-  {
-   "name": "Christmas",
-   "count": 2
-  },
-  {
-   "name": "Year",
-   "count": 2
-  },
-  {
-   "name": "Bianca Censori",
-   "count": 2
   }
  ]
 }
