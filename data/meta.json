@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-20T06:32:26.108826+00:00",
- "sources_ok": 41,
+ "updated": "2026-12-20T13:29:42.947017+00:00",
+ "sources_ok": 40,
  "sources_total": 41,
  "beats": [
   {
@@ -45,6 +45,14 @@
   }
  ],
  "feeds": [
+  {
+   "beat": "desastres",
+   "url": "https://www.unocha.org/rss.xml",
+   "source": "unocha.org",
+   "ok": false,
+   "count": 0,
+   "error": "sin items"
+  },
   {
    "beat": "actualidad",
    "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
@@ -183,14 +191,6 @@
   },
   {
    "beat": "desastres",
-   "url": "https://www.unocha.org/rss.xml",
-   "source": "OCHA - United Nations Office for the Coordination of Humanitarian Affairs",
-   "ok": true,
-   "count": 10,
-   "error": ""
-  },
-  {
-   "beat": "desastres",
    "url": "https://earthobservatory.nasa.gov/feeds/natural-hazards.rss",
    "source": "NASA Science",
    "ok": true,
@@ -298,7 +298,7 @@
    "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/america/portada",
    "source": "EL PAÍS Edición América: el periódico global",
    "ok": true,
-   "count": 101,
+   "count": 103,
    "error": ""
   },
   {
