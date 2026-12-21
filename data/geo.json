@@ -1,101 +1,200 @@
 {
- "updated": "2026-12-21T09:15:52.248257+00:00",
- "total": 86,
+ "updated": "2026-12-21T19:12:13.935155+00:00",
+ "total": 111,
  "countries": [
+  {
+   "name": "United States",
+   "es": "Estados Unidos",
+   "lat": 39.8,
+   "lon": -98.6,
+   "count": 18,
+   "items": [
+    {
+     "title": "Insiders say Trump rushed deals taking US stakes in untested tech firms",
+     "link": "https://arstechnica.com/tech-policy/2026/12/insiders-say-trump-rushed-deals-taking-us-stakes-in-untested-tech-firms/",
+     "source": "Ars Technica",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2199394726-1152x648.jpg",
+     "ts": 1797880084000,
+     "beat": "tech",
+     "beatName": "Tecnología & IA"
+    },
+    {
+     "title": "What's at stake as Eisenkot presses Trump to restore $7 billion in US military aid? - analysis",
+     "link": "https://www.jpost.com/israel-news/article-918919",
+     "source": "JPost.com - The Jerusalem Post - All News from the Middle East, Israel, and the Jewish World",
+     "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3580,w_5370/751555",
+     "ts": 1797878418000,
+     "beat": "medio_oriente",
+     "beatName": "Medio Oriente"
+    },
+    {
+     "title": "PM’s office hopes Netanyahu will not sabotage Eisenkot’s visit to US, meeting with Trump",
+     "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918917",
+     "source": "JPost.com - The Jerusalem Post - All News from the Middle East, Israel, and the Jewish World",
+     "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/751698",
+     "ts": 1797878358000,
+     "beat": "medio_oriente",
+     "beatName": "Medio Oriente"
+    },
+    {
+     "title": "El primer ministro de Groenlandia revela que elaboraron un plan por si EE.UU. lo capturaba a él como a Maduro",
+     "link": "https://www.bbc.com/mundo/articles/cmkggw840vydo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Mundo",
+     "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e284/live/83b0ce50-fd66-11f1-9a65-0bf1ce1069b4.jpg",
+     "ts": 1797875396000,
+     "beat": "panama_latam",
+     "beatName": "Panamá · LatAm"
+    },
+    {
+     "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
+     "link": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/30d1/live/e256b610-fd5f-11f1-bba1-1dc7aaef0ea9.jpg",
+     "ts": 1797875255000,
+     "beat": "actualidad",
+     "beatName": "Actualidad Global"
+    },
+    {
+     "title": "Eisenkot heads to US for Trump summit focused on Iran's nuclear program, Gaza peace plan",
+     "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918905",
+     "source": "JPost.com - The Jerusalem Post - All News from the Middle East, Israel, and the Jewish World",
+     "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/750572",
+     "ts": 1797872422000,
+     "beat": "medio_oriente",
+     "beatName": "Medio Oriente"
+    },
+    {
+     "title": "Rory Stewart: The United States may no longer be on our side",
+     "link": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/21/rory-stewart-the-united-states-may-no-longer-be-on-our-side?traffic_source=rss",
+     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+     "image": "",
+     "ts": 1797872400000,
+     "beat": "actualidad",
+     "beatName": "Actualidad Global"
+    },
+    {
+     "title": "Rory Stewart: The United States may no longer be on our side",
+     "link": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/21/rory-stewart-the-united-states-may-no-longer-be-on-our-side?traffic_source=rss",
+     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+     "image": "",
+     "ts": 1797872400000,
+     "beat": "medio_oriente",
+     "beatName": "Medio Oriente"
+    },
+    {
+     "title": "Greenland's PM says plan made in case he was seized by US",
+     "link": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/48b7/live/b1a3fee0-fd4d-11f1-846a-eb263a05727a.jpg",
+     "ts": 1797871655000,
+     "beat": "actualidad",
+     "beatName": "Actualidad Global"
+    },
+    {
+     "title": "US targeted car in southern Iraq where several people were killed, US official tells 'Post'",
+     "link": "https://www.jpost.com/middle-east/article-918909",
+     "source": "JPost.com - The Jerusalem Post - All News from the Middle East, Israel, and the Jewish World",
+     "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751729",
+     "ts": 1797871384000,
+     "beat": "medio_oriente",
+     "beatName": "Medio Oriente"
+    }
+   ]
+  },
   {
    "name": "China",
    "es": "China",
    "lat": 35.9,
    "lon": 104.2,
-   "count": 16,
+   "count": 14,
    "items": [
     {
-     "title": "Markets shrug off US export control legislation on chip sales to China – business live",
-     "link": "https://www.theguardian.com/business/live/2026/dec/21/stock-markets-us-clampdown-chip-exports-china-nvidia-latest-news-updates",
+     "title": "Russia’s Putin praises giant Arctic gas field once intended for exports to China",
+     "link": "https://www.scmp.com/news/world/russia-central-asia/article/3378901/russias-putin-praises-giant-arctic-gas-field-once-intended-exports-china",
+     "source": "News - South China Morning Post",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/22/404f5b77-ef30-447b-9aa2-470e8b1f0cae_e2f143b8.jpg?itok=jx27wT_r&v=1797879839",
+     "ts": 1797879970000,
+     "beat": "china",
+     "beatName": "China"
+    },
+    {
+     "title": "China threatens ‘resolute measures’ if House passes bill to tighten export controls on advanced chips amid Nvidia scandal – live",
+     "link": "https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates",
      "source": "World news | The Guardian",
-     "image": "https://i.guim.co.uk/img/media/be56cbe7dd0dc3eeb3dc2111b1eb8e61d58092f5/125_0_4625_3700/master/4625.jpg?width=140&quality=85&auto=format&fit=max&s=49dd0d68779fd103f33d32d179867470",
-     "ts": 1797843753000,
+     "image": "https://i.guim.co.uk/img/media/b16d757eec2ac5fe9dc790f1ed1e842992c9ed11/329_0_2668_2135/master/2668.jpg?width=140&quality=85&auto=format&fit=max&s=925cff7efea187e6c5c3e9248c15cf74",
+     "ts": 1797879185000,
      "beat": "actualidad",
      "beatName": "Actualidad Global"
     },
     {
-     "title": "Real test for Europe is to manage its China dependency, not eliminate it",
-     "link": "https://www.scmp.com/opinion/world-opinion/article/3378658/real-test-europe-manage-its-china-dependency-not-eliminate-it",
+     "title": "Hong Kong’s pension reforms draw international recognition",
+     "link": "https://www.scmp.com/presented/news/hong-kong/topics/hong-kongs-mpf-global-stage/article/3378150/hong-kongs-pension-reforms-draw-international-recognition",
      "source": "News - South China Morning Post",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/18/c5ec3643-0708-4848-b98f-569c39418470_d7e0cde7.jpg?itok=VGs46PAD&v=1797599704",
-     "ts": 1797841805000,
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/2026/12/15/A9300970_R.jpg?itok=r1uD1Nar",
+     "ts": 1797868806000,
      "beat": "china",
      "beatName": "China"
     },
     {
-     "title": "China confirms three MERS cases to WHO",
-     "link": "https://www.aljazeera.com/news/2026/12/21/china-confirms-three-mers-cases-to-who?traffic_source=rss",
-     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-     "image": "",
-     "ts": 1797839896000,
+     "title": "China vows measures against US laws to restrict AI chip exports",
+     "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/afb6/live/2a17c490-fd14-11f1-adc9-23e6e114da34.jpg",
+     "ts": 1797868481000,
      "beat": "actualidad",
      "beatName": "Actualidad Global"
     },
     {
-     "title": "China confirms three MERS cases to WHO",
-     "link": "https://www.aljazeera.com/news/2026/12/21/china-confirms-three-mers-cases-to-who?traffic_source=rss",
-     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-     "image": "",
-     "ts": 1797839896000,
-     "beat": "medio_oriente",
-     "beatName": "Medio Oriente"
-    },
-    {
-     "title": "Man arrested after knifepoint robbery at Hong Kong jewellery shop",
-     "link": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3378838/man-arrested-after-knifepoint-robbery-hong-kong-jewellery-shop",
+     "title": "Hong Kong offers up to HK$5 million in funding to primary schools that merge",
+     "link": "https://www.scmp.com/news/hong-kong/education/article/3378888/hong-kong-offers-hk5-million-funding-primary-schools-merge",
      "source": "News - South China Morning Post",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/21/998d690f-e6c3-4b1e-8a9d-e1fbd6d5086a_698684c2.jpg?itok=4azNoloD&v=1797838632",
-     "ts": 1797838639000,
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/21/4ad1d695-0f7b-4fc3-a625-d4de8aef6bbd_261dfe60.jpg?itok=z6VpUwAh&v=1797858846",
+     "ts": 1797859383000,
      "beat": "china",
      "beatName": "China"
     },
     {
-     "title": "How a new wave of young private collectors is setting up art spaces in Hong Kong",
-     "link": "https://www.scmp.com/lifestyle/arts/article/3378607/how-new-wave-young-private-collectors-setting-art-spaces-hong-kong",
+     "title": "Fee disputes make up 85% of complaints about Hong Kong elderly care homes: watchdog",
+     "link": "https://www.scmp.com/news/hong-kong/society/article/3378876/fee-disputes-make-85-complaints-about-hong-kong-elderly-care-homes-watchdog",
      "source": "News - South China Morning Post",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/21/c5ad4a1d-8d93-410c-8e4c-c2b5ba8ba51a_88c3d86c.jpg?itok=9lmkOpQZ&v=1797828658",
-     "ts": 1797837306000,
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/21/3aef3398-4eaf-4624-8932-c8042e1806d1_a59e295d.jpg?itok=05QVE_Jc&v=1797852792",
+     "ts": 1797858297000,
      "beat": "china",
      "beatName": "China"
     },
     {
-     "title": "Hong Kong IPO market set for quiet year-end finish, but still ranks No 2 globally for 2026",
-     "link": "https://www.scmp.com/business/banking-finance/article/3378828/hong-kong-ipo-market-set-quiet-year-end-finish-still-ranks-no-2-globally-2026",
+     "title": "Fourth catapult on China’s Type 004 signals bid to match US supercarriers",
+     "link": "https://www.scmp.com/news/china/military/article/3378881/fourth-catapult-chinas-type-004-signals-bid-match-us-supercarriers",
      "source": "News - South China Morning Post",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/21/a7236258-9592-444a-a699-9fee731dcaa0_08b91af8.jpg?itok=jVuu4OmL&v=1797834782",
-     "ts": 1797834897000,
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/21/04d6e96b-69e7-48ff-b1c4-3f75e4016192_e5fbffb1.jpg?itok=skv7BrPg&v=1797854902",
+     "ts": 1797858011000,
      "beat": "china",
      "beatName": "China"
     },
     {
-     "title": "China confirms first Mers virus cases since 2015, including one death",
-     "link": "https://www.theguardian.com/world/2026/dec/21/china-confirms-mers-virus-cases-one-death",
-     "source": "World news | The Guardian",
-     "image": "https://i.guim.co.uk/img/media/aba06df90c757a621a501edd11398f061f98d0a4/106_0_1969_1576/master/1969.jpg?width=140&quality=85&auto=format&fit=max&s=95ee564953c96437cf1d7a79e6f204da",
-     "ts": 1797832736000,
-     "beat": "actualidad",
-     "beatName": "Actualidad Global"
-    },
-    {
-     "title": "China confirms first Mers virus cases since 2015, including one death",
-     "link": "https://www.theguardian.com/world/2026/dec/21/china-confirms-mers-virus-cases-one-death",
-     "source": "China | The Guardian",
-     "image": "https://i.guim.co.uk/img/media/aba06df90c757a621a501edd11398f061f98d0a4/106_0_1969_1576/master/1969.jpg?width=140&quality=85&auto=format&fit=max&s=95ee564953c96437cf1d7a79e6f204da",
-     "ts": 1797832736000,
+     "title": "Hong Kong worker injured in TV display accident at Kai Tak Stadium",
+     "link": "https://www.scmp.com/news/hong-kong/society/article/3378884/hong-kong-worker-injured-after-giant-tv-display-falls-kai-tak-stadium",
+     "source": "News - South China Morning Post",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/21/424ec8ea-dba6-4bf9-bab5-4da75ff8e883_815c4dfd.jpg?itok=_snXn_0J&v=1797856884",
+     "ts": 1797857453000,
      "beat": "china",
      "beatName": "China"
     },
     {
-     "title": "Hong Kong Jockey Club nurse’s bail extended on 13 counts of deception",
-     "link": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3378819/hong-kong-jockey-club-nurses-bail-extended-13-counts-deception",
+     "title": "CK Asset’s winning US$408 million bid for Hong Kong Sha Tin site meets market expectations",
+     "link": "https://www.scmp.com/business/markets/article/3378883/ck-assets-winning-us408-million-bid-hong-kong-sha-tin-site-meets-market-expectations",
      "source": "News - South China Morning Post",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/21/d5662bd9-629c-42b7-bfea-89c4a8de465b_53f2ab85.jpg?itok=JOffL4Mi&v=1797832523",
-     "ts": 1797832531000,
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/21/a1ab1d32-c8be-42e7-b7d8-684532065f23_2b8cf9af.jpg?itok=wadszcpU&v=1797856520",
+     "ts": 1797856530000,
+     "beat": "china",
+     "beatName": "China"
+    },
+    {
+     "title": "Hong Kong cold snap heats up hotpot demand as shoppers bundle up and farmers fret",
+     "link": "https://www.scmp.com/news/hong-kong/society/article/3378873/hong-kong-cold-snap-heats-hotpot-demand-shoppers-bundle-and-farmers-fret",
+     "source": "News - South China Morning Post",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/21/aac5bbe5-86ae-4453-88bc-cab31c6e3ba7_c50d8f37.jpg?itok=kw7Jplgw&v=1797851972",
+     "ts": 1797854416000,
      "beat": "china",
      "beatName": "China"
     }
@@ -106,538 +205,97 @@
    "es": "Israel",
    "lat": 31.0,
    "lon": 34.9,
-   "count": 10,
+   "count": 14,
    "items": [
     {
-     "title": "Barrot pledges renewed ties with Israel, increased pressure on Iran in meeting with Lapid",
-     "link": "https://www.jpost.com/israel-news/article-918844",
-     "source": "JPost.com - The Jerusalem Post - All News from the Middle East, Israel, and the Jewish World",
-     "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3379,w_5069/751654",
-     "ts": 1797844061000,
-     "beat": "medio_oriente",
-     "beatName": "Medio Oriente"
-    },
-    {
-     "title": "Explosive manufacturing compound, bulletproof vehicle, weapons seized in northern Israel raids",
-     "link": "https://www.jpost.com/israel-news/crime-in-israel/article-918839",
-     "source": "JPost.com - The Jerusalem Post - All News from the Middle East, Israel, and the Jewish World",
-     "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751643",
-     "ts": 1797840077000,
-     "beat": "medio_oriente",
-     "beatName": "Medio Oriente"
-    },
-    {
-     "title": "How Israel turned Jordan’s water scarcity into political dependency",
-     "link": "https://www.aljazeera.com/opinions/2026/12/21/how-israel-turned-jordans-water-scarcity-into-political-dependency?traffic_source=rss",
+     "title": "Will Benjamin Netanyahu be able to make a comeback?",
+     "link": "https://www.aljazeera.com/video/inside-story/2026/12/21/will-benjamin-netanyahu-be-able-to-make-a-comeback?traffic_source=rss",
      "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
      "image": "",
-     "ts": 1797839894000,
+     "ts": 1797878477000,
      "beat": "actualidad",
      "beatName": "Actualidad Global"
     },
     {
-     "title": "How Israel turned Jordan’s water scarcity into political dependency",
-     "link": "https://www.aljazeera.com/opinions/2026/12/21/how-israel-turned-jordans-water-scarcity-into-political-dependency?traffic_source=rss",
+     "title": "Will Benjamin Netanyahu be able to make a comeback?",
+     "link": "https://www.aljazeera.com/video/inside-story/2026/12/21/will-benjamin-netanyahu-be-able-to-make-a-comeback?traffic_source=rss",
      "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
      "image": "",
-     "ts": 1797839894000,
+     "ts": 1797878477000,
      "beat": "medio_oriente",
      "beatName": "Medio Oriente"
     },
     {
-     "title": "Netanyahu's PMO handover to Eisenkot echoes his troubled transition to Bennett - analysis",
-     "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918836",
+     "title": "PM’s office hopes Netanyahu will not sabotage Eisenkot’s visit to US, meeting with Trump",
+     "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918917",
      "source": "JPost.com - The Jerusalem Post - All News from the Middle East, Israel, and the Jewish World",
-     "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_400,w_711/751639",
-     "ts": 1797839667000,
+     "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/751698",
+     "ts": 1797878358000,
      "beat": "medio_oriente",
      "beatName": "Medio Oriente"
     },
     {
-     "title": "Tel Aviv-bound Wizz Air flight returns to Rome after suspicious object found in cockpit",
-     "link": "https://www.jpost.com/international/article-918832",
+     "title": "Spanish pro-Israel group files complaints over antisemitic abuse of Israeli footballer Orian Goren",
+     "link": "https://www.jpost.com/diaspora/antisemitism/article-918914",
      "source": "JPost.com - The Jerusalem Post - All News from the Middle East, Israel, and the Jewish World",
-     "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751634",
-     "ts": 1797829441000,
+     "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3333,w_5000/751733",
+     "ts": 1797876438000,
      "beat": "medio_oriente",
      "beatName": "Medio Oriente"
     },
     {
-     "title": "Israel suspected in Iranian scientist assassination",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/israel-suspected-in-iranian-scientist-assassination?traffic_source=rss",
+     "title": "Most Canadian Jews oppose Israel arms embargo, favor targeted settler sanctions - poll",
+     "link": "https://www.jpost.com/diaspora/article-918912",
+     "source": "JPost.com - The Jerusalem Post - All News from the Middle East, Israel, and the Jewish World",
+     "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_5106,w_7656/751732",
+     "ts": 1797874235000,
+     "beat": "medio_oriente",
+     "beatName": "Medio Oriente"
+    },
+    {
+     "title": "Morocco's king hails Eisenkot as Israel's first PM of Moroccan Jewish heritage in personal letter",
+     "link": "https://www.jpost.com/israel-news/article-918906",
+     "source": "JPost.com - The Jerusalem Post - All News from the Middle East, Israel, and the Jewish World",
+     "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_2666,w_4000/751722",
+     "ts": 1797873303000,
+     "beat": "medio_oriente",
+     "beatName": "Medio Oriente"
+    },
+    {
+     "title": "Jerusalem Daily: Israeli teens chant ‘Death to Arabs’ outside pharmacy",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/jerusalem-daily-israeli-teens-chant-death-to-arabs-outside-pharmacy?traffic_source=rss",
      "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
      "image": "",
-     "ts": 1797828423000,
+     "ts": 1797871869000,
+     "beat": "actualidad",
+     "beatName": "Actualidad Global"
+    },
+    {
+     "title": "Jerusalem Daily: Israeli teens chant ‘Death to Arabs’ outside pharmacy",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/jerusalem-daily-israeli-teens-chant-death-to-arabs-outside-pharmacy?traffic_source=rss",
+     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+     "image": "",
+     "ts": 1797871869000,
      "beat": "medio_oriente",
      "beatName": "Medio Oriente"
     },
     {
-     "title": "Israel y Francia buscan recomponer sus relaciones, pero mantienen desacuerdos por Gaza",
-     "link": "https://www.france24.com/es/video/20261221-israel-y-francia-buscan-recomponer-sus-relaciones-pero-mantienen-desacuerdos-por-gaza",
-     "source": "France 24 - Noticias y actualidad internacional en vivo",
-     "image": "https://s.france24.com/media/display/30d7486e-fce7-11f1-8801-216aed18483f/w:1024/p:16x9/ES-20261220-180750-180940-CS.jpg",
-     "ts": 1797820896000,
-     "beat": "panama_latam",
-     "beatName": "Panamá · LatAm"
-    },
-    {
-     "title": "¿Milicias apoyadas por Israel en Gaza? Operaciones contra Hamás y denuncias de asesinatos",
-     "link": "https://www.france24.com/es/video/20261221-milicias-apoyadas-por-israel-en-gaza-operaciones-contra-ham%C3%A1s-y-denuncias-de-asesinatos",
-     "source": "France 24 - Noticias y actualidad internacional en vivo",
-     "image": "https://s.france24.com/media/display/0789346e-fce1-11f1-aa95-dda51d11c6f2/w:1024/p:16x9/ES-20261220-160637-160915-CS.jpg",
-     "ts": 1797818696000,
-     "beat": "panama_latam",
-     "beatName": "Panamá · LatAm"
-    },
-    {
-     "title": "Arie Kacowicz: \"El problema esencial es que Netanyahu no acepta la legitimidad del Gobierno\"",
-     "link": "https://www.france24.com/es/video/20261221-arie-kacowicz-el-problema-esencial-es-que-netanyahu-no-acepta-la-legitimidad-del-gobierno",
-     "source": "France 24 - Noticias y actualidad internacional en vivo",
-     "image": "https://s.france24.com/media/display/216c38e2-fcda-11f1-b9bb-dda51d11c6f2/w:1024/p:16x9/ES-20261220-130420-131014-CS.jpg",
-     "ts": 1797815105000,
-     "beat": "panama_latam",
-     "beatName": "Panamá · LatAm"
-    }
-   ]
-  },
-  {
-   "name": "United States",
-   "es": "Estados Unidos",
-   "lat": 39.8,
-   "lon": -98.6,
-   "count": 9,
-   "items": [
-    {
-     "title": "Markets shrug off US export control legislation on chip sales to China – business live",
-     "link": "https://www.theguardian.com/business/live/2026/dec/21/stock-markets-us-clampdown-chip-exports-china-nvidia-latest-news-updates",
+     "title": "Israel increases security minister’s protection after violent rightwing protests",
+     "link": "https://www.theguardian.com/world/2026/dec/21/israel-increases-protection-security-minister-yair-golan-violent-rightwing-protests",
      "source": "World news | The Guardian",
-     "image": "https://i.guim.co.uk/img/media/be56cbe7dd0dc3eeb3dc2111b1eb8e61d58092f5/125_0_4625_3700/master/4625.jpg?width=140&quality=85&auto=format&fit=max&s=49dd0d68779fd103f33d32d179867470",
-     "ts": 1797843753000,
+     "image": "https://i.guim.co.uk/img/media/a1f6c827853870c61a59851fb29bd107c2c66f34/1440_0_7200_5760/master/7200.jpg?width=140&quality=85&auto=format&fit=max&s=b7908e0d76388280faaabb7faf5eaf73",
+     "ts": 1797871844000,
      "beat": "actualidad",
      "beatName": "Actualidad Global"
     },
     {
-     "title": "US chip row damaged Singapore’s reputation, minister says",
-     "link": "https://www.scmp.com/week-asia/economics/article/3378834/us-chip-row-damaged-singapores-reputation-minister-says",
-     "source": "News - South China Morning Post",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/21/29029e77-52c7-4cae-b833-51e2b0a558d7_5162a189.jpg?itok=6qTbEbSl&v=1797837014",
-     "ts": 1797837017000,
-     "beat": "china",
-     "beatName": "China"
-    },
-    {
-     "title": "Chinese AI developers tailor models to domestic chips as US curbs tighten",
-     "link": "https://www.scmp.com/tech/tech-war/article/3378811/chinese-ai-developers-tailor-models-domestic-chips-us-curbs-tighten",
-     "source": "News - South China Morning Post",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/21/eaac7606-feba-4d00-932e-d53b92d1cf9e_5479fbfc.jpg?itok=GG9jK_ci&v=1797829261",
-     "ts": 1797832810000,
-     "beat": "china",
-     "beatName": "China"
-    },
-    {
-     "title": "Beijing sees stalled US$14b Taiwan arms sale as a test of US sincerity: former official",
-     "link": "https://www.scmp.com/news/china/politics/article/3378796/beijing-sees-stalled-us14b-taiwan-arms-sale-test-us-sincerity-former-official",
-     "source": "News - South China Morning Post",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/21/a5684ce2-cb24-4f32-bb30-4ba4280ab5ee_beb89199.jpg?itok=JhHbSRtD&v=1797823293",
-     "ts": 1797825604000,
-     "beat": "china",
-     "beatName": "China"
-    },
-    {
-     "title": "15 scientists and experts who left the United States to pursue careers in China in 2026",
-     "link": "https://www.scmp.com/news/china/science/article/3377402/15-scientists-and-experts-who-left-united-states-pursue-careers-china-2026",
-     "source": "News - South China Morning Post",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/09/2a2feea0-0e27-4c9d-a15c-851daca24bb1_6893153b.jpg?itok=ZpZnDSN1&v=1796798847",
-     "ts": 1797823208000,
-     "beat": "china",
-     "beatName": "China"
-    },
-    {
-     "title": "Ataques de Trump en el Caribe y el Pacífico: 73 bombardeos, más de 250 muertos y denuncias contra EE. UU.",
-     "link": "https://www.france24.com/es/am%C3%A9rica-latina/20261220-ataques-de-trump-en-el-caribe-y-el-pac%C3%ADfico-73-bombardeos-m%C3%A1s-de-250-muertos-y-denuncias-contra-ee-uu",
-     "source": "France 24 - Noticias y actualidad internacional en vivo",
-     "image": "https://s.france24.com/media/display/ea201896-edab-11f1-b981-f3f429403790/w:1024/p:16x9/8022f4d9c25790df3546e0183b8604386a4318d7.jpg",
-     "ts": 1797807379000,
-     "beat": "panama_latam",
-     "beatName": "Panamá · LatAm"
-    },
-    {
-     "title": "EEUU: Senado aprueba control a venta de chips tras escándalo de Nvidia",
-     "link": "https://www.dw.com/es/eeuu-senado-aprueba-control-a-venta-de-chips-tras-escándalo-de-nvidia/a-80268587?maca=spa-rss-sp-all-1122-rdf",
-     "source": "Deutsche Welle: DW.COM Spanish",
-     "image": "",
-     "ts": 1797802560000,
-     "beat": "panama_latam",
-     "beatName": "Panamá · LatAm"
-    },
-    {
-     "title": "US Senate passes new chip export controls",
-     "link": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
-     "source": "TechCrunch",
-     "image": "",
-     "ts": 1797800706000,
-     "beat": "tech",
-     "beatName": "Tecnología & IA"
-    },
-    {
-     "title": "How Beavis and Butt-Head Slacked Their Way to the White House in Do America",
-     "link": "https://consequence.net/2026/12/how-beavis-and-butt-head-slacked-their-way-to-the-white-house-in-do-america/",
-     "source": "Consequence",
-     "image": "https://consequence.net/wp-content/uploads/2016/12/bbwhitehouse.jpeg?quality=80",
-     "ts": 1797781806000,
-     "beat": "musica",
-     "beatName": "Música & Industria"
-    }
-   ]
-  },
-  {
-   "name": "Iran",
-   "es": "Irán",
-   "lat": 32.4,
-   "lon": 53.7,
-   "count": 7,
-   "items": [
-    {
-     "title": "Barrot pledges renewed ties with Israel, increased pressure on Iran in meeting with Lapid",
-     "link": "https://www.jpost.com/israel-news/article-918844",
-     "source": "JPost.com - The Jerusalem Post - All News from the Middle East, Israel, and the Jewish World",
-     "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3379,w_5069/751654",
-     "ts": 1797844061000,
-     "beat": "medio_oriente",
-     "beatName": "Medio Oriente"
-    },
-    {
-     "title": "Two more ships attacked in Hormuz as Iran remains defiant",
-     "link": "https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant?traffic_source=rss",
-     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-     "image": "",
-     "ts": 1797842270000,
-     "beat": "actualidad",
-     "beatName": "Actualidad Global"
-    },
-    {
-     "title": "Two more ships attacked in Hormuz as Iran remains defiant",
-     "link": "https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant?traffic_source=rss",
-     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-     "image": "",
-     "ts": 1797842270000,
-     "beat": "medio_oriente",
-     "beatName": "Medio Oriente"
-    },
-    {
-     "title": "Iran’s security establishment is taking over rationing and losing cover",
-     "link": "https://www.aljazeera.com/opinions/2026/12/21/irans-security-establishment-is-taking-over-rationing-and-losing-cover?traffic_source=rss",
-     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-     "image": "",
-     "ts": 1797840223000,
-     "beat": "actualidad",
-     "beatName": "Actualidad Global"
-    },
-    {
-     "title": "Iran’s security establishment is taking over rationing and losing cover",
-     "link": "https://www.aljazeera.com/opinions/2026/12/21/irans-security-establishment-is-taking-over-rationing-and-losing-cover?traffic_source=rss",
-     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-     "image": "",
-     "ts": 1797840223000,
-     "beat": "medio_oriente",
-     "beatName": "Medio Oriente"
-    },
-    {
-     "title": "Adolescente salta a campo de fútbol en Irán y se convierte en símbolo",
-     "link": "https://www.dw.com/es/adolescente-salta-a-campo-de-fútbol-en-irán-y-se-convierte-en-símbolo/a-80268966?maca=spa-rss-sp-all-1122-rdf",
-     "source": "Deutsche Welle: DW.COM Spanish",
-     "image": "",
-     "ts": 1797839220000,
-     "beat": "panama_latam",
-     "beatName": "Panamá · LatAm"
-    },
-    {
-     "title": "From Iran to Saudi Arabia: Which issues will shape Eisenkot's first meeting with Trump? - explainer",
-     "link": "https://www.jpost.com/israel-news/article-918834",
-     "source": "JPost.com - The Jerusalem Post - All News from the Middle East, Israel, and the Jewish World",
-     "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/750572",
-     "ts": 1797834033000,
-     "beat": "medio_oriente",
-     "beatName": "Medio Oriente"
-    }
-   ]
-  },
-  {
-   "name": "India",
-   "es": "India",
-   "lat": 20.6,
-   "lon": 79.0,
-   "count": 4,
-   "items": [
-    {
-     "title": "India news: Opposition demands debate on SIR in Parliament",
-     "link": "https://www.dw.com/en/india-news-opposition-demands-debate-on-sir-in-parliament/live-80268914?maca=en-rss-en-all-1573-rdf",
-     "source": "Deutsche Welle",
-     "image": "",
-     "ts": 1797838680000,
-     "beat": "actualidad",
-     "beatName": "Actualidad Global"
-    },
-    {
-     "title": "'The young are dying': Drones carrying heroin plague skies of India's Punjab",
-     "link": "https://www.bbc.co.uk/news/videos/cke898jj03g8o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b191/live/21fbdad0-fd0a-11f1-83aa-1be806eb3ef7.jpg",
-     "ts": 1797834280000,
-     "beat": "actualidad",
-     "beatName": "Actualidad Global"
-    },
-    {
-     "title": "Air India reports staff to police over theft of plane parts",
-     "link": "https://www.scmp.com/news/asia/south-asia/article/3378815/air-india-reports-staff-police-over-theft-plane-parts",
-     "source": "News - South China Morning Post",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/21/87e2a4a7-f99a-4b1b-81a1-efcf7ed374cc_888f757d.jpg?itok=zH09zyvO&v=1797830475",
-     "ts": 1797830540000,
-     "beat": "china",
-     "beatName": "China"
-    },
-    {
-     "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
-     "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
-     "source": "TechCrunch",
-     "image": "",
-     "ts": 1797814800000,
-     "beat": "tech",
-     "beatName": "Tecnología & IA"
-    }
-   ]
-  },
-  {
-   "name": "Lebanon",
-   "es": "Líbano",
-   "lat": 33.9,
-   "lon": 35.9,
-   "count": 4,
-   "items": [
-    {
-     "title": "Lebanon judge issues arrest warrant for ex-army chief over Beirut blast",
-     "link": "https://www.aljazeera.com/news/2026/12/21/lebanon-judge-issues-arrest-warrant-for-ex-army-chief-over-beirut-blast?traffic_source=rss",
-     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-     "image": "",
-     "ts": 1797841739000,
-     "beat": "actualidad",
-     "beatName": "Actualidad Global"
-    },
-    {
-     "title": "Lebanon judge issues arrest warrant for ex-army chief over Beirut blast",
-     "link": "https://www.aljazeera.com/news/2026/12/21/lebanon-judge-issues-arrest-warrant-for-ex-army-chief-over-beirut-blast?traffic_source=rss",
-     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-     "image": "",
-     "ts": 1797841739000,
-     "beat": "medio_oriente",
-     "beatName": "Medio Oriente"
-    },
-    {
-     "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-     "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b7b1/live/0cedb9d0-fc77-11f1-857b-116d6e26972c.jpg",
-     "ts": 1797823239000,
-     "beat": "medio_oriente",
-     "beatName": "Medio Oriente"
-    },
-    {
-     "title": "Primer ministro de Líbano llama a unidad para evitar \"sedición\"",
-     "link": "https://www.dw.com/es/primer-ministro-de-líbano-llama-a-unidad-para-evitar-sedición/a-80268644?maca=spa-rss-sp-all-1122-rdf",
-     "source": "Deutsche Welle: DW.COM Spanish",
-     "image": "",
-     "ts": 1797812160000,
-     "beat": "panama_latam",
-     "beatName": "Panamá · LatAm"
-    }
-   ]
-  },
-  {
-   "name": "Australia",
-   "es": "Australia",
-   "lat": -25.3,
-   "lon": 133.8,
-   "count": 4,
-   "items": [
-    {
-     "title": "Australia’s world-first MDMA therapy opens ‘way forward’ after trauma",
-     "link": "https://www.scmp.com/news/asia/australasia/article/3378848/australias-world-first-mdma-therapy-opens-way-forward-after-trauma",
-     "source": "News - South China Morning Post",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/21/928bee86-9f3c-4afd-9982-76ef39975de7_f63d7ca6.jpg?itok=DIiPUHCi&v=1797842734",
-     "ts": 1797842739000,
-     "beat": "china",
-     "beatName": "China"
-    },
-    {
-     "title": "Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules",
-     "link": "https://www.bbc.co.uk/news/articles/cmd99d7pvz74o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/49f4/live/1d087ab0-fcd3-11f1-b416-013f5be3f990.jpg",
-     "ts": 1797837904000,
-     "beat": "actualidad",
-     "beatName": "Actualidad Global"
-    },
-    {
-     "title": "Alicia Kaur wants to bring her Iranian partner to Australia for Christmas. But the government refused his tourist visa",
-     "link": "https://www.theguardian.com/australia-news/2026/dec/21/iran-india-tourist-visa-australia-refused-home-affairs-department-war-ntwnfb",
+     "title": "Israel increases security minister’s protection after violent rightwing protests",
+     "link": "https://www.theguardian.com/world/2026/dec/21/israel-increases-protection-security-minister-yair-golan-violent-rightwing-protests",
      "source": "Middle East and north Africa | The Guardian",
-     "image": "https://i.guim.co.uk/img/media/97100facc1d3cfdc2bc8709c0aec576c4e0103cb/0_191_2309_1847/master/2309.jpg?width=140&quality=85&auto=format&fit=max&s=2161820b0f67aed58a8092ffaaf22f4b",
-     "ts": 1797836631000,
+     "image": "https://i.guim.co.uk/img/media/a1f6c827853870c61a59851fb29bd107c2c66f34/1440_0_7200_5760/master/7200.jpg?width=140&quality=85&auto=format&fit=max&s=b7908e0d76388280faaabb7faf5eaf73",
+     "ts": 1797871844000,
      "beat": "medio_oriente",
      "beatName": "Medio Oriente"
-    },
-    {
-     "title": "Catastrophic bushfire conditions for parts of Australia with temperatures set to climb past 40C",
-     "link": "https://www.theguardian.com/australia-news/2026/dec/21/pre-christmas-heatwave-warnings-for-five-australian-states-with-temperatures-set-to-climb-past-40c",
-     "source": "World news | The Guardian",
-     "image": "https://i.guim.co.uk/img/media/7bf3f665a45fcaed5020144bede0ae67e8774f8e/126_0_3779_3024/master/3779.jpg?width=140&quality=85&auto=format&fit=max&s=a0e29c72ab2ce54c7e9ee8b8299a7c9b",
-     "ts": 1797833579000,
-     "beat": "actualidad",
-     "beatName": "Actualidad Global"
-    }
-   ]
-  },
-  {
-   "name": "Malaysia",
-   "es": "Malasia",
-   "lat": 4.2,
-   "lon": 102.0,
-   "count": 4,
-   "items": [
-    {
-     "title": "Malaysia’s PM under pressure after coalition partner quits",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/malaysias-pm-under-pressure-after-coalition-partner-quits?traffic_source=rss",
-     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-     "image": "",
-     "ts": 1797835181000,
-     "beat": "actualidad",
-     "beatName": "Actualidad Global"
-    },
-    {
-     "title": "Malaysia’s PM under pressure after coalition partner quits",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/malaysias-pm-under-pressure-after-coalition-partner-quits?traffic_source=rss",
-     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-     "image": "",
-     "ts": 1797835181000,
-     "beat": "medio_oriente",
-     "beatName": "Medio Oriente"
-    },
-    {
-     "title": "Key political coalition pulls support for Malaysia PM Anwar Ibrahim",
-     "link": "https://www.aljazeera.com/news/2026/12/21/key-political-coalition-pulls-support-for-malaysia-pm-anwar-ibrahim?traffic_source=rss",
-     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-     "image": "",
-     "ts": 1797827658000,
-     "beat": "medio_oriente",
-     "beatName": "Medio Oriente"
-    },
-    {
-     "title": "Malaysia’s Barisan Nasional quits PM Anwar’s government",
-     "link": "https://www.scmp.com/week-asia/politics/article/3378790/malaysias-barisan-nasional-quits-pm-anwars-government",
-     "source": "News - South China Morning Post",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/21/d43e8ebf-5054-4c20-859b-425ee03d99af_4162a3cb.jpg?itok=m2IzJSUT&v=1797820646",
-     "ts": 1797820648000,
-     "beat": "china",
-     "beatName": "China"
-    }
-   ]
-  },
-  {
-   "name": "Palestine",
-   "es": "Palestina",
-   "lat": 31.9,
-   "lon": 35.2,
-   "count": 3,
-   "items": [
-    {
-     "title": "French FM enters Gaza Strip, first non-Israeli minister to do so since Oct. 7",
-     "link": "https://www.jpost.com/israel-news/article-918843",
-     "source": "JPost.com - The Jerusalem Post - All News from the Middle East, Israel, and the Jewish World",
-     "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_763,w_1624/751658",
-     "ts": 1797843425000,
-     "beat": "medio_oriente",
-     "beatName": "Medio Oriente"
-    },
-    {
-     "title": "Israel y Francia buscan recomponer sus relaciones, pero mantienen desacuerdos por Gaza",
-     "link": "https://www.france24.com/es/video/20261221-israel-y-francia-buscan-recomponer-sus-relaciones-pero-mantienen-desacuerdos-por-gaza",
-     "source": "France 24 - Noticias y actualidad internacional en vivo",
-     "image": "https://s.france24.com/media/display/30d7486e-fce7-11f1-8801-216aed18483f/w:1024/p:16x9/ES-20261220-180750-180940-CS.jpg",
-     "ts": 1797820896000,
-     "beat": "panama_latam",
-     "beatName": "Panamá · LatAm"
-    },
-    {
-     "title": "¿Milicias apoyadas por Israel en Gaza? Operaciones contra Hamás y denuncias de asesinatos",
-     "link": "https://www.france24.com/es/video/20261221-milicias-apoyadas-por-israel-en-gaza-operaciones-contra-ham%C3%A1s-y-denuncias-de-asesinatos",
-     "source": "France 24 - Noticias y actualidad internacional en vivo",
-     "image": "https://s.france24.com/media/display/0789346e-fce1-11f1-aa95-dda51d11c6f2/w:1024/p:16x9/ES-20261220-160637-160915-CS.jpg",
-     "ts": 1797818696000,
-     "beat": "panama_latam",
-     "beatName": "Panamá · LatAm"
-    }
-   ]
-  },
-  {
-   "name": "Ecuador",
-   "es": "Ecuador",
-   "lat": -1.8,
-   "lon": -78.2,
-   "count": 3,
-   "items": [
-    {
-     "title": "Death toll rises to 19 in Ecuador floods linked to El Nino",
-     "link": "https://www.aljazeera.com/news/2026/12/21/death-toll-rises-to-19-in-ecuador-floods-linked-to-el-nino?traffic_source=rss",
-     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-     "image": "",
-     "ts": 1797830453000,
-     "beat": "medio_oriente",
-     "beatName": "Medio Oriente"
-    },
-    {
-     "title": "Ecuador reporta 85 muertos, unos 300.000 afectados y varios desaparecidos por el fenómeno de El Niño",
-     "link": "https://www.france24.com/es/am%C3%A9rica-latina/20261221-ecuador-reporta-85-muertos-unos-300-000-afectados-y-varios-desaparecidos-por-el-fen%C3%B3meno-de-el-ni%C3%B1o",
-     "source": "France 24 - Noticias y actualidad internacional en vivo",
-     "image": "https://s.france24.com/media/display/fd3d7fa6-fcd6-11f1-8a0a-216aed18483f/w:1024/p:16x9/2026-12-19T185423Z-1375783074-RC2IAPAN6O1O-RTRMADP-3-ECUADOR-FLOODS.jpg",
-     "ts": 1797814297000,
-     "beat": "panama_latam",
-     "beatName": "Panamá · LatAm"
-    },
-    {
-     "title": "Carolina Lozano: “Al menos 85 muertos y 300.000 afectados por la emergencia en Ecuador”",
-     "link": "https://www.france24.com/es/video/20261221-carolina-lozano-al-menos-85-muertos-y-300-000-afectados-por-la-emergencia-en-ecuador",
-     "source": "France 24 - Noticias y actualidad internacional en vivo",
-     "image": "https://s.france24.com/media/display/345e4ea4-fcd5-11f1-829b-dda51d11c6f2/w:1024/p:16x9/ES-20261220-190220-190726-CS.jpg",
-     "ts": 1797813129000,
-     "beat": "panama_latam",
-     "beatName": "Panamá · LatAm"
-    }
-   ]
-  },
-  {
-   "name": "Singapore",
-   "es": "Singapur",
-   "lat": 1.35,
-   "lon": 103.8,
-   "count": 2,
-   "items": [
-    {
-     "title": "US chip row damaged Singapore’s reputation, minister says",
-     "link": "https://www.scmp.com/week-asia/economics/article/3378834/us-chip-row-damaged-singapores-reputation-minister-says",
-     "source": "News - South China Morning Post",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/21/29029e77-52c7-4cae-b833-51e2b0a558d7_5162a189.jpg?itok=6qTbEbSl&v=1797837014",
-     "ts": 1797837017000,
-     "beat": "china",
-     "beatName": "China"
-    },
-    {
-     "title": "Think You Know Pop Art? A Singapore Blockbuster Reframes Its Global Reach",
-     "link": "https://news.artnet.com/art-world/national-gallery-of-singapore-pop-after-pop-exhibition-2851035",
-     "source": "Artnet News",
-     "image": "",
-     "ts": 1797604529000,
-     "beat": "arte",
-     "beatName": "Arte · Cultura · Educación"
     }
    ]
   },
@@ -646,25 +304,520 @@
    "es": "Reino Unido",
    "lat": 55.4,
    "lon": -3.4,
-   "count": 2,
+   "count": 8,
    "items": [
     {
-     "title": "Plans for overhaul of UK corporate reporting put savers at risk, campaigners warn",
-     "link": "https://www.theguardian.com/business/2026/dec/21/uk-corporate-reporting-rules-changes-letter-campaign-groups-experts",
-     "source": "World news | The Guardian",
-     "image": "https://i.guim.co.uk/img/media/0ec06bbd14696444370d10765c3d43400fadc7d8/340_0_6471_5182/master/6471.jpg?width=140&quality=85&auto=format&fit=max&s=7339e1f5913607416ae5892f88adea66",
-     "ts": 1797843630000,
+     "title": "Condenan a cadena perpetua al hombre que drogó a su esposa para que él y otros hombres abusaran sexualmente de ella en Reino Unido",
+     "link": "https://www.bbc.com/mundo/articles/c6rrrlvvjwr8o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Mundo",
+     "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/69b1/live/3b6394c0-fd57-11f1-857b-116d6e26972c.jpg",
+     "ts": 1797876571000,
+     "beat": "panama_latam",
+     "beatName": "Panamá · LatAm"
+    },
+    {
+     "title": "Is UK PM Andy Burnham on track to end homelessness?",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/is-uk-pm-andy-burnham-on-track-to-end-homelessness?traffic_source=rss",
+     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+     "image": "",
+     "ts": 1797869055000,
      "beat": "actualidad",
      "beatName": "Actualidad Global"
     },
     {
-     "title": "Two Saudi diplomats accused of rape reportedly flee UK",
-     "link": "https://www.theguardian.com/world/2026/dec/21/saudi-diplomats-uk-rape-allegations",
-     "source": "World news | The Guardian",
-     "image": "https://i.guim.co.uk/img/media/66cf5f98e0b65ed6f2b4fec5fd1235a6a3b6583a/685_36_4383_3507/master/4383.jpg?width=140&quality=85&auto=format&fit=max&s=dc9ccbb15f864b9f424aa849f8b6f78f",
-     "ts": 1797840462000,
+     "title": "Is UK PM Andy Burnham on track to end homelessness?",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/is-uk-pm-andy-burnham-on-track-to-end-homelessness?traffic_source=rss",
+     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+     "image": "",
+     "ts": 1797869055000,
+     "beat": "medio_oriente",
+     "beatName": "Medio Oriente"
+    },
+    {
+     "title": "UK man jailed for life for drugging, raping wife and offering her for sex with strangers",
+     "link": "https://www.scmp.com/news/world/europe/article/3378897/uk-man-who-raped-wife-pelicot-case-gets-life-sentence",
+     "source": "News - South China Morning Post",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/21/268d65dc-4f1b-4864-9fc2-e4e1f6eb085e_c6b9ef2d.jpg?itok=nr9FWJNN&v=1797868303",
+     "ts": 1797868312000,
+     "beat": "china",
+     "beatName": "China"
+    },
+    {
+     "title": "‘We often work through a lot of trauma’: Homelessness rises in Britain",
+     "link": "https://www.aljazeera.com/news/2026/12/21/we-often-work-through-a-lot-of-trauma-homelessness-rises-in-britain?traffic_source=rss",
+     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+     "image": "",
+     "ts": 1797868162000,
      "beat": "actualidad",
      "beatName": "Actualidad Global"
+    },
+    {
+     "title": "‘We often work through a lot of trauma’: Homelessness rises in Britain",
+     "link": "https://www.aljazeera.com/news/2026/12/21/we-often-work-through-a-lot-of-trauma-homelessness-rises-in-britain?traffic_source=rss",
+     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+     "image": "",
+     "ts": 1797868162000,
+     "beat": "medio_oriente",
+     "beatName": "Medio Oriente"
+    },
+    {
+     "title": "UK Museum Reclassifies Pre-Raphaelite Copy as a True Rossetti",
+     "link": "https://www.artnews.com/art-news/news/rossetti-painting-reattributed-fitzwilliam-museum-copy-1234811358/",
+     "source": "ARTnews.com",
+     "image": "",
+     "ts": 1797866827000,
+     "beat": "arte",
+     "beatName": "Arte · Cultura · Educación"
+    },
+    {
+     "title": "U.K. Museum Discovers Its Rossetti ‘Copy’ Is the Real Thing",
+     "link": "https://news.artnet.com/artnet-bulletin/rossetti-fitzwilliam-museum-2851708",
+     "source": "Artnet News",
+     "image": "",
+     "ts": 1797855810000,
+     "beat": "arte",
+     "beatName": "Arte · Cultura · Educación"
+    }
+   ]
+  },
+  {
+   "name": "Palestine",
+   "es": "Palestina",
+   "lat": 31.9,
+   "lon": 35.2,
+   "count": 7,
+   "items": [
+    {
+     "title": "Dos bebés mueren por hipotermia en Gaza, y ya son cinco en el último mes",
+     "link": "https://elpais.com/internacional/2026-12-21/dos-bebes-mueren-por-hipotermia-en-gaza-y-ya-son-cinco-en-el-ultimo-mes.html",
+     "source": "EL PAÍS Edición América: el periódico global",
+     "image": "https://imagenes.elpais.com/resizer/v2/WQZ7BPP3GVKAFBNQ4C45G5SI2M.jpg?auth=060780a568def0d77f8f4d84316790c1f333230aa7b3474afb982752cfc63579",
+     "ts": 1797875243000,
+     "beat": "panama_latam",
+     "beatName": "Panamá · LatAm"
+    },
+    {
+     "title": "Eisenkot heads to US for Trump summit focused on Iran's nuclear program, Gaza peace plan",
+     "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918905",
+     "source": "JPost.com - The Jerusalem Post - All News from the Middle East, Israel, and the Jewish World",
+     "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/750572",
+     "ts": 1797872422000,
+     "beat": "medio_oriente",
+     "beatName": "Medio Oriente"
+    },
+    {
+     "title": "El canciller francés hace una visita \"simbólica\" a Gaza, la primera de un ministro de Exteriores en tres años",
+     "link": "https://www.france24.com/es/medio-oriente/20261221-el-canciller-franc%C3%A9s-hace-una-visita-simb%C3%B3lica-a-gaza-la-primera-de-un-ministro-de-exteriores-en-tres-a%C3%B1os",
+     "source": "France 24 - Noticias y actualidad internacional en vivo",
+     "image": "https://s.france24.com/media/display/0f6f7f4a-fd26-11f1-9217-dda51d11c6f2/w:1024/p:16x9/2026-12-21T085831Z-173020012-RC27CPAQ86FG-RTRMADP-3-ISRAEL-PALESTINIANS-FRANCE-FM-KEREM-SHALOM.jpg",
+     "ts": 1797871871000,
+     "beat": "panama_latam",
+     "beatName": "Panamá · LatAm"
+    },
+    {
+     "title": "France’s foreign minister briefly visits Gaza",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/frances-foreign-minister-briefly-visits-gaza?traffic_source=rss",
+     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+     "image": "",
+     "ts": 1797871673000,
+     "beat": "actualidad",
+     "beatName": "Actualidad Global"
+    },
+    {
+     "title": "France’s foreign minister briefly visits Gaza",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/frances-foreign-minister-briefly-visits-gaza?traffic_source=rss",
+     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+     "image": "",
+     "ts": 1797871673000,
+     "beat": "medio_oriente",
+     "beatName": "Medio Oriente"
+    },
+    {
+     "title": "At least three killed after Israel shells UNRWA building in Gaza",
+     "link": "https://www.aljazeera.com/news/2026/12/21/at-least-three-killed-after-israel-shells-unrwa-building-in-gaza?traffic_source=rss",
+     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+     "image": "",
+     "ts": 1797868881000,
+     "beat": "actualidad",
+     "beatName": "Actualidad Global"
+    },
+    {
+     "title": "At least three killed after Israel shells UNRWA building in Gaza",
+     "link": "https://www.aljazeera.com/news/2026/12/21/at-least-three-killed-after-israel-shells-unrwa-building-in-gaza?traffic_source=rss",
+     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+     "image": "",
+     "ts": 1797868881000,
+     "beat": "medio_oriente",
+     "beatName": "Medio Oriente"
+    }
+   ]
+  },
+  {
+   "name": "Russia",
+   "es": "Rusia",
+   "lat": 61.5,
+   "lon": 105.3,
+   "count": 6,
+   "items": [
+    {
+     "title": "Russia’s Putin praises giant Arctic gas field once intended for exports to China",
+     "link": "https://www.scmp.com/news/world/russia-central-asia/article/3378901/russias-putin-praises-giant-arctic-gas-field-once-intended-exports-china",
+     "source": "News - South China Morning Post",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/22/404f5b77-ef30-447b-9aa2-470e8b1f0cae_e2f143b8.jpg?itok=jx27wT_r&v=1797879839",
+     "ts": 1797879970000,
+     "beat": "china",
+     "beatName": "China"
+    },
+    {
+     "title": "Serbia, su plan de adhesión a la UE y su postura sobre Rusia",
+     "link": "https://www.dw.com/es/serbia-su-plan-de-adhesión-a-la-ue-y-su-postura-sobre-rusia/a-80268386?maca=spa-rss-sp-all-1122-rdf",
+     "source": "Deutsche Welle: DW.COM Spanish",
+     "image": "",
+     "ts": 1797877020000,
+     "beat": "panama_latam",
+     "beatName": "Panamá · LatAm"
+    },
+    {
+     "title": "Art Collector Roman Abramovich Accused of Helping Russia Evade Western Sanctions",
+     "link": "https://www.artnews.com/art-news/news/roman-abramovich-art-collector-russia-sanctions-evasion-1234811406/",
+     "source": "ARTnews.com",
+     "image": "",
+     "ts": 1797875782000,
+     "beat": "arte",
+     "beatName": "Arte · Cultura · Educación"
+    },
+    {
+     "title": "Russia accused of involvement in deadly Serbia factory blasts",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/russia-accused-of-involvement-in-deadly-serbia-factory-blasts?traffic_source=rss",
+     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+     "image": "",
+     "ts": 1797872885000,
+     "beat": "actualidad",
+     "beatName": "Actualidad Global"
+    },
+    {
+     "title": "Russia accused of involvement in deadly Serbia factory blasts",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/russia-accused-of-involvement-in-deadly-serbia-factory-blasts?traffic_source=rss",
+     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+     "image": "",
+     "ts": 1797872885000,
+     "beat": "medio_oriente",
+     "beatName": "Medio Oriente"
+    },
+    {
+     "title": "‘Sleeper’ Sienese Panels Looted by Nazis Head to Christie’s, Collector Roman Abramovich Aided Kremlin With Money-Laundering, and More: Morning Links for December 21, 2026",
+     "link": "https://www.artnews.com/art-news/news/sleeper-sienese-panels-looted-by-nazis-head-to-christies-1234811343/",
+     "source": "ARTnews.com",
+     "image": "",
+     "ts": 1797861600000,
+     "beat": "arte",
+     "beatName": "Arte · Cultura · Educación"
+    }
+   ]
+  },
+  {
+   "name": "Iran",
+   "es": "Irán",
+   "lat": 32.4,
+   "lon": 53.7,
+   "count": 6,
+   "items": [
+    {
+     "title": "Trump says Iran given ‘hope certificate’ after Pentagon funding bill fails",
+     "link": "https://www.aljazeera.com/news/2026/12/21/trump-says-iran-given-hope-certificate-after-pentagon-funding-bill-fails?traffic_source=rss",
+     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+     "image": "",
+     "ts": 1797877581000,
+     "beat": "actualidad",
+     "beatName": "Actualidad Global"
+    },
+    {
+     "title": "Trump says Iran given ‘hope certificate’ after Pentagon funding bill fails",
+     "link": "https://www.aljazeera.com/news/2026/12/21/trump-says-iran-given-hope-certificate-after-pentagon-funding-bill-fails?traffic_source=rss",
+     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+     "image": "",
+     "ts": 1797877581000,
+     "beat": "medio_oriente",
+     "beatName": "Medio Oriente"
+    },
+    {
+     "title": "Ormuz, Irán y Maduro capturado: las claves de un 2026 que cambió al mundo",
+     "link": "https://www.france24.com/es/programas/en-primera-plana/20261221-ormuz-ir%C3%A1n-y-maduro-capturado-las-claves-de-un-2026-que-cambi%C3%B3-el-mundo",
+     "source": "France 24 - Noticias y actualidad internacional en vivo",
+     "image": "https://s.france24.com/media/display/52986fc6-484f-11f0-8072-005056bfb2b6/w:1024/p:16x9/trump-19.jpg",
+     "ts": 1797872630000,
+     "beat": "panama_latam",
+     "beatName": "Panamá · LatAm"
+    },
+    {
+     "title": "Eisenkot heads to US for Trump summit focused on Iran's nuclear program, Gaza peace plan",
+     "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918905",
+     "source": "JPost.com - The Jerusalem Post - All News from the Middle East, Israel, and the Jewish World",
+     "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/750572",
+     "ts": 1797872422000,
+     "beat": "medio_oriente",
+     "beatName": "Medio Oriente"
+    },
+    {
+     "title": "Netanyahu says Israel must strike Iran ‘with or without the US’",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/netanyahu-says-israel-must-strike-iran-with-or-without-the?traffic_source=rss",
+     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+     "image": "",
+     "ts": 1797869283000,
+     "beat": "actualidad",
+     "beatName": "Actualidad Global"
+    },
+    {
+     "title": "Netanyahu says Israel must strike Iran ‘with or without the US’",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/netanyahu-says-israel-must-strike-iran-with-or-without-the?traffic_source=rss",
+     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+     "image": "",
+     "ts": 1797869283000,
+     "beat": "medio_oriente",
+     "beatName": "Medio Oriente"
+    }
+   ]
+  },
+  {
+   "name": "Sudan",
+   "es": "Sudán",
+   "lat": 12.9,
+   "lon": 30.2,
+   "count": 5,
+   "items": [
+    {
+     "title": "Today's top news: South Sudan, Sudan, Democratic Republic of the Congo, Occupied Palestinian Territory, Ukraine",
+     "link": "https://www.unocha.org/news/todays-top-news-south-sudan-sudan-democratic-republic-congo-occupied-palestinian-territory",
+     "source": "OCHA - United Nations Office for the Coordination of Humanitarian Affairs",
+     "image": "https://www.unocha.org/sites/default/files/styles/medium/public/2026-12/South%20Sudan%20farm.jpg",
+     "ts": 1797877485000,
+     "beat": "desastres",
+     "beatName": "Desastres Naturales"
+    },
+    {
+     "title": "Sudan gold mine collapse kills at least 30 people",
+     "link": "https://www.aljazeera.com/news/2026/12/21/sudan-gold-mine-collapse-kills-at-least-30-people?traffic_source=rss",
+     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+     "image": "",
+     "ts": 1797874326000,
+     "beat": "actualidad",
+     "beatName": "Actualidad Global"
+    },
+    {
+     "title": "Sudan gold mine collapse kills at least 30 people",
+     "link": "https://www.aljazeera.com/news/2026/12/21/sudan-gold-mine-collapse-kills-at-least-30-people?traffic_source=rss",
+     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+     "image": "",
+     "ts": 1797874326000,
+     "beat": "medio_oriente",
+     "beatName": "Medio Oriente"
+    },
+    {
+     "title": "As famine is projected in parts of South Sudan, drought pushes Lafon communities to the brink",
+     "link": "https://www.unocha.org/news/famine-projected-parts-south-sudan-drought-pushes-lafon-communities-brink",
+     "source": "OCHA - United Nations Office for the Coordination of Humanitarian Affairs",
+     "image": "https://www.unocha.org/sites/default/files/styles/medium/public/2026-12/Josephine%20South%20Sudan.png",
+     "ts": 1797871456000,
+     "beat": "desastres",
+     "beatName": "Desastres Naturales"
+    },
+    {
+     "title": "Sudan’s people “cannot afford another year of war”, UN deputy relief chief tells Security Council",
+     "link": "https://www.unocha.org/news/sudans-people-cannot-afford-another-year-war-un-deputy-relief-chief-tells-security-council",
+     "source": "OCHA - United Nations Office for the Coordination of Humanitarian Affairs",
+     "image": "https://www.unocha.org/sites/default/files/styles/medium/public/2026-12/UNI1031659.JPG",
+     "ts": 1797868228000,
+     "beat": "desastres",
+     "beatName": "Desastres Naturales"
+    }
+   ]
+  },
+  {
+   "name": "Japan",
+   "es": "Japón",
+   "lat": 36.2,
+   "lon": 138.3,
+   "count": 3,
+   "items": [
+    {
+     "title": "Japan favoured by AI models when tested on open-ended cultural questions",
+     "link": "https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds",
+     "source": "Hacker News: Front Page",
+     "image": "",
+     "ts": 1797871761000,
+     "beat": "tech",
+     "beatName": "Tecnología & IA"
+    },
+    {
+     "title": "Japan eyes deterrence and nuclear submarines, but its defence overhaul faces limits",
+     "link": "https://www.scmp.com/news/china/diplomacy/article/3378852/japan-eyes-deterrence-and-nuclear-submarines-its-defence-overhaul-faces-limits",
+     "source": "News - South China Morning Post",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/21/6ddee379-b3ff-4e4c-9cb8-3bd76b066f2c_a6725bb9.jpg?itok=974tc5ER&v=1797843560",
+     "ts": 1797861608000,
+     "beat": "china",
+     "beatName": "China"
+    },
+    {
+     "title": "Japan jails man for 18 months over hamster killing",
+     "link": "https://www.scmp.com/news/asia/east-asia/article/3378878/japan-jails-man-18-months-over-hamster-killing",
+     "source": "News - South China Morning Post",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/21/91050296-e4d2-485d-aa76-e0d201e35d3f_0aa183aa.jpg?itok=4i6dBLN8&v=1797853161",
+     "ts": 1797853163000,
+     "beat": "china",
+     "beatName": "China"
+    }
+   ]
+  },
+  {
+   "name": "Serbia",
+   "es": "Serbia",
+   "lat": 44.0,
+   "lon": 21.0,
+   "count": 3,
+   "items": [
+    {
+     "title": "Serbia, su plan de adhesión a la UE y su postura sobre Rusia",
+     "link": "https://www.dw.com/es/serbia-su-plan-de-adhesión-a-la-ue-y-su-postura-sobre-rusia/a-80268386?maca=spa-rss-sp-all-1122-rdf",
+     "source": "Deutsche Welle: DW.COM Spanish",
+     "image": "",
+     "ts": 1797877020000,
+     "beat": "panama_latam",
+     "beatName": "Panamá · LatAm"
+    },
+    {
+     "title": "Russia accused of involvement in deadly Serbia factory blasts",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/russia-accused-of-involvement-in-deadly-serbia-factory-blasts?traffic_source=rss",
+     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+     "image": "",
+     "ts": 1797872885000,
+     "beat": "actualidad",
+     "beatName": "Actualidad Global"
+    },
+    {
+     "title": "Russia accused of involvement in deadly Serbia factory blasts",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/russia-accused-of-involvement-in-deadly-serbia-factory-blasts?traffic_source=rss",
+     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+     "image": "",
+     "ts": 1797872885000,
+     "beat": "medio_oriente",
+     "beatName": "Medio Oriente"
+    }
+   ]
+  },
+  {
+   "name": "Lebanon",
+   "es": "Líbano",
+   "lat": 33.9,
+   "lon": 35.9,
+   "count": 3,
+   "items": [
+    {
+     "title": "Beirut port blast judge issues new arrest warrants for former senior officials",
+     "link": "https://www.bbc.co.uk/news/articles/cvlyy8xxzl5po?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8418/live/5a0c0bf0-fd61-11f1-bba1-1dc7aaef0ea9.jpg",
+     "ts": 1797874699000,
+     "beat": "medio_oriente",
+     "beatName": "Medio Oriente"
+    },
+    {
+     "title": "Lebanon begins legal action against ex-president Michel Aoun over 2020 port blast",
+     "link": "https://www.scmp.com/news/world/middle-east/article/3378899/lebanon-begins-legal-action-against-ex-president-michel-aoun-over-2020-port-blast",
+     "source": "News - South China Morning Post",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/22/aa4b67aa-daa6-4af1-baaa-ff10a7c19840_47c54d32.jpg?itok=54avXsbd&v=1797874610",
+     "ts": 1797874691000,
+     "beat": "china",
+     "beatName": "China"
+    },
+    {
+     "title": "La FINUL se prepara para iniciar su retirada del Líbano tras casi cinco décadas",
+     "link": "https://www.france24.com/es/video/20261221-la-finul-se-prepara-para-iniciar-su-retirada-del-l%C3%ADbano-tras-casi-cinco-d%C3%A9cadas",
+     "source": "France 24 - Noticias y actualidad internacional en vivo",
+     "image": "https://s.france24.com/media/display/3fa6dd70-fd5d-11f1-8d05-b345180e84f4/w:1024/p:16x9/capture-b6238647.jpg",
+     "ts": 1797871365000,
+     "beat": "panama_latam",
+     "beatName": "Panamá · LatAm"
+    }
+   ]
+  },
+  {
+   "name": "France",
+   "es": "Francia",
+   "lat": 46.2,
+   "lon": 2.2,
+   "count": 2,
+   "items": [
+    {
+     "title": "France’s foreign minister briefly visits Gaza",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/frances-foreign-minister-briefly-visits-gaza?traffic_source=rss",
+     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+     "image": "",
+     "ts": 1797871673000,
+     "beat": "actualidad",
+     "beatName": "Actualidad Global"
+    },
+    {
+     "title": "France’s foreign minister briefly visits Gaza",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/frances-foreign-minister-briefly-visits-gaza?traffic_source=rss",
+     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+     "image": "",
+     "ts": 1797871673000,
+     "beat": "medio_oriente",
+     "beatName": "Medio Oriente"
+    }
+   ]
+  },
+  {
+   "name": "Greenland",
+   "es": "Groenlandia",
+   "lat": 71.7,
+   "lon": -42.6,
+   "count": 2,
+   "items": [
+    {
+     "title": "El primer ministro de Groenlandia revela que elaboraron un plan por si EE.UU. lo capturaba a él como a Maduro",
+     "link": "https://www.bbc.com/mundo/articles/cmkggw840vydo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Mundo",
+     "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e284/live/83b0ce50-fd66-11f1-9a65-0bf1ce1069b4.jpg",
+     "ts": 1797875396000,
+     "beat": "panama_latam",
+     "beatName": "Panamá · LatAm"
+    },
+    {
+     "title": "Greenland's PM says plan made in case he was seized by US",
+     "link": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/48b7/live/b1a3fee0-fd4d-11f1-846a-eb263a05727a.jpg",
+     "ts": 1797871655000,
+     "beat": "actualidad",
+     "beatName": "Actualidad Global"
+    }
+   ]
+  },
+  {
+   "name": "Venezuela",
+   "es": "Venezuela",
+   "lat": 6.4,
+   "lon": -66.6,
+   "count": 2,
+   "items": [
+    {
+     "title": "El primer ministro de Groenlandia revela que elaboraron un plan por si EE.UU. lo capturaba a él como a Maduro",
+     "link": "https://www.bbc.com/mundo/articles/cmkggw840vydo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Mundo",
+     "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e284/live/83b0ce50-fd66-11f1-9a65-0bf1ce1069b4.jpg",
+     "ts": 1797875396000,
+     "beat": "panama_latam",
+     "beatName": "Panamá · LatAm"
+    },
+    {
+     "title": "Ormuz, Irán y Maduro capturado: las claves de un 2026 que cambió al mundo",
+     "link": "https://www.france24.com/es/programas/en-primera-plana/20261221-ormuz-ir%C3%A1n-y-maduro-capturado-las-claves-de-un-2026-que-cambi%C3%B3-el-mundo",
+     "source": "France 24 - Noticias y actualidad internacional en vivo",
+     "image": "https://s.france24.com/media/display/52986fc6-484f-11f0-8072-005056bfb2b6/w:1024/p:16x9/trump-19.jpg",
+     "ts": 1797872630000,
+     "beat": "panama_latam",
+     "beatName": "Panamá · LatAm"
     }
    ]
   },
@@ -676,67 +829,67 @@
    "count": 2,
    "items": [
     {
-     "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-     "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/13db/live/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg",
-     "ts": 1797834754000,
-     "beat": "actualidad",
-     "beatName": "Actualidad Global"
+     "title": "Today's top news: South Sudan, Sudan, Democratic Republic of the Congo, Occupied Palestinian Territory, Ukraine",
+     "link": "https://www.unocha.org/news/todays-top-news-south-sudan-sudan-democratic-republic-congo-occupied-palestinian-territory",
+     "source": "OCHA - United Nations Office for the Coordination of Humanitarian Affairs",
+     "image": "https://www.unocha.org/sites/default/files/styles/medium/public/2026-12/South%20Sudan%20farm.jpg",
+     "ts": 1797877485000,
+     "beat": "desastres",
+     "beatName": "Desastres Naturales"
     },
     {
-     "title": "In Kyiv, the show goes on: Ukrainian ballet offers hope on Christmas Eve",
-     "link": "https://www.theguardian.com/world/2026/dec/21/shchedryk-ballet-kyiv-ukraine-hope-strength",
-     "source": "World news | The Guardian",
-     "image": "https://i.guim.co.uk/img/media/fc84f843f26ef015597b9ad1aeb0671a6dc7dd30/601_191_5386_4309/master/5386.jpg?width=140&quality=85&auto=format&fit=max&s=2af53c8036b56d9a9c18b86c17910cd5",
-     "ts": 1797832826000,
-     "beat": "actualidad",
-     "beatName": "Actualidad Global"
+     "title": "Christmas Day truce set for Ukraine war but will both sides play ball?",
+     "link": "https://www.scmp.com/opinion/world-opinion/article/3378674/christmas-day-truce-set-ukraine-war-will-both-sides-play-ball",
+     "source": "News - South China Morning Post",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/18/358b9d41-8674-4331-960a-a79ef84321c4_dc569ff5.jpg?itok=YPCYxr0o&v=1797607033",
+     "ts": 1797856208000,
+     "beat": "china",
+     "beatName": "China"
     }
    ]
   },
   {
-   "name": "Colombia",
-   "es": "Colombia",
-   "lat": 4.6,
-   "lon": -74.3,
+   "name": "S. Sudan",
+   "es": "Sudán del Sur",
+   "lat": 6.9,
+   "lon": 31.3,
    "count": 2,
    "items": [
     {
-     "title": "Pico y placa en Medellín para el lunes 21 de diciembre de 2026: restricciones para carros, motos y taxis",
-     "link": "https://www.eltiempo.com/colombia/medellin/pico-y-placa-en-medellin-para-el-lunes-21-de-diciembre-de-2026-restricciones-para-carros-motos-y-taxis-3610311",
-     "source": "EL TIEMPO.COM -Colombia",
-     "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2021/09/06/61365401d6f4a.jpeg",
-     "ts": 1797838200000,
-     "beat": "panama_latam",
-     "beatName": "Panamá · LatAm"
+     "title": "Today's top news: South Sudan, Sudan, Democratic Republic of the Congo, Occupied Palestinian Territory, Ukraine",
+     "link": "https://www.unocha.org/news/todays-top-news-south-sudan-sudan-democratic-republic-congo-occupied-palestinian-territory",
+     "source": "OCHA - United Nations Office for the Coordination of Humanitarian Affairs",
+     "image": "https://www.unocha.org/sites/default/files/styles/medium/public/2026-12/South%20Sudan%20farm.jpg",
+     "ts": 1797877485000,
+     "beat": "desastres",
+     "beatName": "Desastres Naturales"
     },
     {
-     "title": "Historia del rescate de perrita en el río Medellín: 'No me dé nada. Pídale a Dios por mí', dijo el héroe, un habitante de calle, a dueña de la mascota",
-     "link": "https://www.eltiempo.com/colombia/medellin/historia-del-rescate-de-perrita-en-el-rio-medellin-no-me-de-nada-pidale-a-dios-por-mi-dijo-el-heroe-un-habitante-de-calle-a-duena-de-la-mascota-3610796",
-     "source": "EL TIEMPO.COM -Colombia",
-     "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/20/6b286945b3ebd.png",
-     "ts": 1797810525000,
-     "beat": "panama_latam",
-     "beatName": "Panamá · LatAm"
+     "title": "As famine is projected in parts of South Sudan, drought pushes Lafon communities to the brink",
+     "link": "https://www.unocha.org/news/famine-projected-parts-south-sudan-drought-pushes-lafon-communities-brink",
+     "source": "OCHA - United Nations Office for the Coordination of Humanitarian Affairs",
+     "image": "https://www.unocha.org/sites/default/files/styles/medium/public/2026-12/Josephine%20South%20Sudan.png",
+     "ts": 1797871456000,
+     "beat": "desastres",
+     "beatName": "Desastres Naturales"
     }
    ]
   },
   {
-   "name": "Argentina",
-   "es": "Argentina",
-   "lat": -38.4,
-   "lon": -63.6,
+   "name": "Qatar",
+   "es": "Catar",
+   "lat": 25.3,
+   "lon": 51.2,
    "count": 1,
    "items": [
     {
-     "title": "Six Sex Takes Pleasure Seriously at Her Buenos Aires Homecoming: Review + Setlist",
-     "link": "https://consequence.net/2026/12/six-sex-buenos-aires-homecoming-review/",
-     "source": "Consequence",
-     "image": "https://consequence.net/wp-content/uploads/2026/12/Six-Sex-on-stage-C-Art-Media-01.jpg?quality=80",
-     "ts": 1797803760000,
-     "beat": "musica",
-     "beatName": "Música & Industria"
+     "title": "Qatar’s New Quadrennial Finds Hope Amid Conflict",
+     "link": "https://news.artnet.com/art-world/rubaiya-quadrennial-2842536",
+     "source": "Artnet News",
+     "image": "",
+     "ts": 1797877204000,
+     "beat": "arte",
+     "beatName": "Arte · Cultura · Educación"
     }
    ]
   },
@@ -759,108 +912,36 @@
    ]
   },
   {
-   "name": "Japan",
-   "es": "Japón",
-   "lat": 36.2,
-   "lon": 138.3,
+   "name": "Argentina",
+   "es": "Argentina",
+   "lat": -38.4,
+   "lon": -63.6,
    "count": 1,
    "items": [
     {
-     "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
-     "link": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
-     "source": "Hacker News: Front Page",
-     "image": "",
-     "ts": 1797812536000,
-     "beat": "tech",
-     "beatName": "Tecnología & IA"
-    }
-   ]
-  },
-  {
-   "name": "Russia",
-   "es": "Rusia",
-   "lat": 61.5,
-   "lon": 105.3,
-   "count": 1,
-   "items": [
-    {
-     "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-     "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/13db/live/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg",
-     "ts": 1797834754000,
-     "beat": "actualidad",
-     "beatName": "Actualidad Global"
-    }
-   ]
-  },
-  {
-   "name": "Thailand",
-   "es": "Tailandia",
-   "lat": 15.9,
-   "lon": 100.9,
-   "count": 1,
-   "items": [
-    {
-     "title": "Rescatan a 250 migrantes, incluidos rohinyás, en islas de Tailandia",
-     "link": "https://www.dw.com/es/rescatan-a-250-migrantes-incluidos-rohinyás-en-islas-de-tailandia/a-80268791?maca=spa-rss-sp-all-1122-rdf",
-     "source": "Deutsche Welle: DW.COM Spanish",
-     "image": "",
-     "ts": 1797834060000,
+     "title": "Por qué la Argentina de Milei cayó en recesión en medio de una economía \"a dos velocidades\"",
+     "link": "https://www.bbc.com/mundo/watch/cwz007v3zej8o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Mundo",
+     "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1861/live/b68c0bd0-fd6d-11f1-b462-6bbda1ac84cb.png",
+     "ts": 1797879009000,
      "beat": "panama_latam",
      "beatName": "Panamá · LatAm"
     }
    ]
   },
   {
-   "name": "Dem. Rep. Congo",
-   "es": "RD Congo",
-   "lat": -4.0,
-   "lon": 21.8,
+   "name": "Colombia",
+   "es": "Colombia",
+   "lat": 4.6,
+   "lon": -74.3,
    "count": 1,
    "items": [
     {
-     "title": "RD del Congo ensaya dos nuevas vacunas contra el ébola ante el aumento de contagios",
-     "link": "https://www.france24.com/es/video/20261221-rd-del-congo-ensaya-dos-nuevas-vacunas-contra-el-%C3%A9bola-ante-el-aumento-de-contagios",
-     "source": "France 24 - Noticias y actualidad internacional en vivo",
-     "image": "https://s.france24.com/media/display/cf1915ec-fce8-11f1-bdbb-c96e65c7c051/w:1024/p:16x9/ES-20261220-191329-191514-CS.jpg",
-     "ts": 1797821384000,
-     "beat": "panama_latam",
-     "beatName": "Panamá · LatAm"
-    }
-   ]
-  },
-  {
-   "name": "France",
-   "es": "Francia",
-   "lat": 46.2,
-   "lon": 2.2,
-   "count": 1,
-   "items": [
-    {
-     "title": "Israel y Francia buscan recomponer sus relaciones, pero mantienen desacuerdos por Gaza",
-     "link": "https://www.france24.com/es/video/20261221-israel-y-francia-buscan-recomponer-sus-relaciones-pero-mantienen-desacuerdos-por-gaza",
-     "source": "France 24 - Noticias y actualidad internacional en vivo",
-     "image": "https://s.france24.com/media/display/30d7486e-fce7-11f1-8801-216aed18483f/w:1024/p:16x9/ES-20261220-180750-180940-CS.jpg",
-     "ts": 1797820896000,
-     "beat": "panama_latam",
-     "beatName": "Panamá · LatAm"
-    }
-   ]
-  },
-  {
-   "name": "Cuba",
-   "es": "Cuba",
-   "lat": 21.5,
-   "lon": -77.8,
-   "count": 1,
-   "items": [
-    {
-     "title": "¿Qué tan probable es una intervención militar estadounidense en Cuba?",
-     "link": "https://www.france24.com/es/video/20261221-qu%C3%A9-tan-probable-es-una-intervenci%C3%B3n-militar-estadounidense-en-cuba",
-     "source": "France 24 - Noticias y actualidad internacional en vivo",
-     "image": "https://s.france24.com/media/display/ef0e8794-fcdc-11f1-8c1d-b345180e84f4/w:1024/p:16x9/ES-20261220-131211-131355-CS.jpg",
-     "ts": 1797818477000,
+     "title": "Medellín rompió récord histórico de calor: las temperaturas alcanzaron los 33 °C, una cifra que no se veía desde 1972",
+     "link": "https://www.eltiempo.com/colombia/medellin/medellin-rompio-record-historico-de-calor-las-temperaturas-alcanzaron-los-33-c-una-cifra-que-no-se-veia-desde-3610959",
+     "source": "EL TIEMPO.COM -Colombia",
+     "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/21/6b296325bc179.jpeg",
+     "ts": 1797875286000,
      "beat": "panama_latam",
      "beatName": "Panamá · LatAm"
     }
@@ -874,31 +955,13 @@
    "count": 1,
    "items": [
     {
-     "title": "Un Madrid redondo festeja con Mbappé derrotando al Deportivo",
-     "link": "https://elpais.com/deportes/futbol/2026-12-20/un-madrid-redondo-festeja-con-mbappe-derrotando-al-deportivo.html",
-     "source": "EL PAÍS Edición América: el periódico global",
-     "image": "https://imagenes.elpais.com/resizer/v2/DHH7YBA3BBFWVOOZQEJZ2TQJCU.jpg?auth=7cf28110b88540b489d60be091f5a46e300333af091729d43ee888dd2f7852f9",
-     "ts": 1797805075000,
+     "title": "España: Pedro Sánchez indulta al exfiscal general del Estado Álvaro García Ortiz",
+     "link": "https://www.france24.com/es/video/20261221-espa%C3%B1a-pedro-s%C3%A1nchez-indulta-al-exfiscal-general-del-estado-%C3%A1lvaro-garc%C3%ADa-ortiz",
+     "source": "France 24 - Noticias y actualidad internacional en vivo",
+     "image": "https://s.france24.com/media/display/4b1387da-fd5d-11f1-b674-c96e65c7c051/w:1024/p:16x9/ES-20261221-100414-100606-CS.jpg",
+     "ts": 1797871492000,
      "beat": "panama_latam",
      "beatName": "Panamá · LatAm"
-    }
-   ]
-  },
-  {
-   "name": "Saudi Arabia",
-   "es": "Arabia Saudita",
-   "lat": 23.9,
-   "lon": 45.1,
-   "count": 1,
-   "items": [
-    {
-     "title": "From Iran to Saudi Arabia: Which issues will shape Eisenkot's first meeting with Trump? - explainer",
-     "link": "https://www.jpost.com/israel-news/article-918834",
-     "source": "JPost.com - The Jerusalem Post - All News from the Middle East, Israel, and the Jewish World",
-     "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/750572",
-     "ts": 1797834033000,
-     "beat": "medio_oriente",
-     "beatName": "Medio Oriente"
     }
    ]
   },
@@ -910,11 +973,65 @@
    "count": 1,
    "items": [
     {
-     "title": "Tel Aviv-bound Wizz Air flight returns to Rome after suspicious object found in cockpit",
-     "link": "https://www.jpost.com/international/article-918832",
+     "title": "Italia: la llegada de 800 migrantes en cinco días reaviva la preocupación por los cruces marítimos",
+     "link": "https://www.france24.com/es/video/20261221-la-llegada-de-al-menos-800-migrantes-en-cinco-d%C3%ADas-reaviva-la-alerta-en-italia",
+     "source": "France 24 - Noticias y actualidad internacional en vivo",
+     "image": "https://s.france24.com/media/display/015a6b72-fd58-11f1-8590-93f4f5b28d02/w:1024/p:16x9/ES-20261221-100213-100339-CS.jpg",
+     "ts": 1797871408000,
+     "beat": "panama_latam",
+     "beatName": "Panamá · LatAm"
+    }
+   ]
+  },
+  {
+   "name": "Dem. Rep. Congo",
+   "es": "RD Congo",
+   "lat": -4.0,
+   "lon": 21.8,
+   "count": 1,
+   "items": [
+    {
+     "title": "Today's top news: South Sudan, Sudan, Democratic Republic of the Congo, Occupied Palestinian Territory, Ukraine",
+     "link": "https://www.unocha.org/news/todays-top-news-south-sudan-sudan-democratic-republic-congo-occupied-palestinian-territory",
+     "source": "OCHA - United Nations Office for the Coordination of Humanitarian Affairs",
+     "image": "https://www.unocha.org/sites/default/files/styles/medium/public/2026-12/South%20Sudan%20farm.jpg",
+     "ts": 1797877485000,
+     "beat": "desastres",
+     "beatName": "Desastres Naturales"
+    }
+   ]
+  },
+  {
+   "name": "Uganda",
+   "es": "Uganda",
+   "lat": 1.4,
+   "lon": 32.3,
+   "count": 1,
+   "items": [
+    {
+     "title": "Uganda: How pooled funds helped restore cut food rations",
+     "link": "https://www.unocha.org/news/uganda-how-pooled-funds-helped-restore-cut-food-rations",
+     "source": "OCHA - United Nations Office for the Coordination of Humanitarian Affairs",
+     "image": "https://www.unocha.org/sites/default/files/styles/medium/public/2026-12/Untitled%20-%20December%2021%2C%202026%20at%2011.14.12.png",
+     "ts": 1797856882000,
+     "beat": "desastres",
+     "beatName": "Desastres Naturales"
+    }
+   ]
+  },
+  {
+   "name": "Morocco",
+   "es": "Marruecos",
+   "lat": 31.8,
+   "lon": -7.1,
+   "count": 1,
+   "items": [
+    {
+     "title": "Morocco's king hails Eisenkot as Israel's first PM of Moroccan Jewish heritage in personal letter",
+     "link": "https://www.jpost.com/israel-news/article-918906",
      "source": "JPost.com - The Jerusalem Post - All News from the Middle East, Israel, and the Jewish World",
-     "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751634",
-     "ts": 1797829441000,
+     "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_2666,w_4000/751722",
+     "ts": 1797873303000,
      "beat": "medio_oriente",
      "beatName": "Medio Oriente"
     }
@@ -928,13 +1045,31 @@
    "count": 1,
    "items": [
     {
-     "title": "Iraq, Kurdish authorities reach border deal amid tensions",
-     "link": "https://www.aljazeera.com/news/2026/12/21/iraq-kurdish-authorities-reach-border-deal-amid-tensions?traffic_source=rss",
-     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-     "image": "",
-     "ts": 1797824490000,
+     "title": "US targeted car in southern Iraq where several people were killed, US official tells 'Post'",
+     "link": "https://www.jpost.com/middle-east/article-918909",
+     "source": "JPost.com - The Jerusalem Post - All News from the Middle East, Israel, and the Jewish World",
+     "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751729",
+     "ts": 1797871384000,
      "beat": "medio_oriente",
      "beatName": "Medio Oriente"
+    }
+   ]
+  },
+  {
+   "name": "Algeria",
+   "es": "Argelia",
+   "lat": 28.0,
+   "lon": 1.7,
+   "count": 1,
+   "items": [
+    {
+     "title": "Algeria says 6 Chinese nationals freed after Mali kidnapping",
+     "link": "https://www.scmp.com/news/china/article/3378900/algeria-says-6-chinese-nationals-freed-after-mali-kidnapping",
+     "source": "News - South China Morning Post",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/22/6c8d6511-30a2-43d4-90ad-e89fd2032997_3b4e7351.jpg?itok=xp1nl8G-&v=1797878357",
+     "ts": 1797878675000,
+     "beat": "china",
+     "beatName": "China"
     }
    ]
   },
@@ -946,29 +1081,47 @@
    "count": 1,
    "items": [
     {
-     "title": "What a viral protest over Papua postings reveals about Indonesia’s military",
-     "link": "https://www.scmp.com/week-asia/politics/article/3378830/what-viral-protest-over-papua-postings-reveals-about-indonesias-military",
+     "title": "Hong Kong and Indonesia bypass US dollar with direct yuan-rupiah trade settlement",
+     "link": "https://www.scmp.com/business/banking-finance/article/3378870/hong-kong-and-indonesia-bypass-us-dollar-direct-yuan-rupiah-trade-settlement",
      "source": "News - South China Morning Post",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/21/f931fe9c-1cd3-4685-9f88-b266ebec46c7_77db2406.jpg?itok=2yOUU6eu&v=1797835443",
-     "ts": 1797840011000,
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/21/e5985b82-a3ec-46fc-b014-655184a36eb6_a0a0457a.jpg?itok=rU9Rm2mb&v=1797849690",
+     "ts": 1797850810000,
      "beat": "china",
      "beatName": "China"
     }
    ]
   },
   {
-   "name": "Korea",
-   "es": "Corea del Sur",
-   "lat": 35.9,
-   "lon": 127.8,
+   "name": "Malaysia",
+   "es": "Malasia",
+   "lat": 4.2,
+   "lon": 102.0,
    "count": 1,
    "items": [
     {
-     "title": "South Korea weathers Trump’s troop pull-out threat – for now",
-     "link": "https://www.scmp.com/week-asia/politics/article/3378820/south-korea-weathers-trumps-troop-pullout-threat-now",
+     "title": "Malaysia’s US$2,400 bank transfer cap: fraud deterrent or ‘economic problem’?",
+     "link": "https://www.scmp.com/week-asia/economics/article/3378856/malaysias-us2400-bank-transfer-cap-fraud-deterrent-or-economic-problem",
      "source": "News - South China Morning Post",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/21/94218c50-ff2d-4071-b287-5c31b20a472f_7d17ae62.jpg?itok=6H4dhyqS&v=1797833048",
-     "ts": 1797833054000,
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/21/0431791d-95ef-4174-8bf7-ea0be3de0978_cd8b6383.jpg?itok=bSQMUO3W&v=1797844635",
+     "ts": 1797844637000,
+     "beat": "china",
+     "beatName": "China"
+    }
+   ]
+  },
+  {
+   "name": "Australia",
+   "es": "Australia",
+   "lat": -25.3,
+   "lon": 133.8,
+   "count": 1,
+   "items": [
+    {
+     "title": "Australia’s world-first MDMA therapy opens ‘way forward’ after trauma",
+     "link": "https://www.scmp.com/news/asia/australasia/article/3378848/australias-world-first-mdma-therapy-opens-way-forward-after-trauma",
+     "source": "News - South China Morning Post",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/21/928bee86-9f3c-4afd-9982-76ef39975de7_f63d7ca6.jpg?itok=DIiPUHCi&v=1797842734",
+     "ts": 1797842739000,
      "beat": "china",
      "beatName": "China"
     }
