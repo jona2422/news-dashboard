@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-21T02:17:13.062628+00:00",
- "sources_ok": 40,
+ "updated": "2026-12-21T09:15:52.248257+00:00",
+ "sources_ok": 39,
  "sources_total": 41,
  "beats": [
   {
@@ -46,19 +46,27 @@
  ],
  "feeds": [
   {
-   "beat": "medio_oriente",
-   "url": "https://www.jpost.com/rss/rssfeedsfrontpage.aspx",
-   "source": "jpost.com",
+   "beat": "desastres",
+   "url": "https://www.gdacs.org/gdacsapi/api/events/geteventlist/SEARCH?pagesize=50",
+   "source": "gdacs.org",
    "ok": false,
    "count": 0,
-   "error": "HTTP Error 403: Forbidden"
+   "error": "<urlopen error timed out>"
+  },
+  {
+   "beat": "desastres",
+   "url": "https://www.unocha.org/rss.xml",
+   "source": "unocha.org",
+   "ok": false,
+   "count": 0,
+   "error": "sin items"
   },
   {
    "beat": "actualidad",
    "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
    "source": "BBC News",
    "ok": true,
-   "count": 22,
+   "count": 25,
    "error": ""
   },
   {
@@ -167,14 +175,6 @@
   },
   {
    "beat": "desastres",
-   "url": "https://www.gdacs.org/gdacsapi/api/events/geteventlist/SEARCH?pagesize=50",
-   "source": "GDACS",
-   "ok": true,
-   "count": 25,
-   "error": ""
-  },
-  {
-   "beat": "desastres",
    "url": "https://www.theguardian.com/world/natural-disasters/rss",
    "source": "Natural disasters and extreme weather | The Guardian",
    "ok": true,
@@ -186,15 +186,7 @@
    "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/2.5_day.atom",
    "source": "USGS Magnitude 2.5+ Earthquakes, Past Day",
    "ok": true,
-   "count": 48,
-   "error": ""
-  },
-  {
-   "beat": "desastres",
-   "url": "https://www.unocha.org/rss.xml",
-   "source": "OCHA - United Nations Office for the Coordination of Humanitarian Affairs",
-   "ok": true,
-   "count": 10,
+   "count": 42,
    "error": ""
   },
   {
@@ -210,7 +202,7 @@
    "url": "https://feeds.bbci.co.uk/news/world/middle_east/rss.xml",
    "source": "BBC News",
    "ok": true,
-   "count": 29,
+   "count": 30,
    "error": ""
   },
   {
@@ -227,6 +219,14 @@
    "source": "Latest news from the Middle East, daily international news reports - France 24",
    "ok": true,
    "count": 30,
+   "error": ""
+  },
+  {
+   "beat": "medio_oriente",
+   "url": "https://www.jpost.com/rss/rssfeedsfrontpage.aspx",
+   "source": "JPost.com - The Jerusalem Post - All News from the Middle East, Israel, and the Jewish World",
+   "ok": true,
+   "count": 26,
    "error": ""
   },
   {
