@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-22T09:05:57.881592+00:00",
- "sources_ok": 41,
+ "updated": "2026-12-22T16:57:20.780857+00:00",
+ "sources_ok": 39,
  "sources_total": 41,
  "beats": [
   {
@@ -46,6 +46,22 @@
  ],
  "feeds": [
   {
+   "beat": "arte",
+   "url": "https://www.thisiscolossal.com/feed/",
+   "source": "thisiscolossal.com",
+   "ok": false,
+   "count": 0,
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "beat": "desastres",
+   "url": "https://www.gdacs.org/gdacsapi/api/events/geteventlist/SEARCH?pagesize=50",
+   "source": "gdacs.org",
+   "ok": false,
+   "count": 0,
+   "error": "<urlopen error timed out>"
+  },
+  {
    "beat": "actualidad",
    "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
    "source": "BBC News",
@@ -82,7 +98,7 @@
    "url": "https://rss.dw.com/rdf/rss-en-all",
    "source": "Deutsche Welle",
    "ok": true,
-   "count": 134,
+   "count": 136,
    "error": ""
   },
   {
@@ -97,14 +113,6 @@
    "beat": "arte",
    "url": "https://news.artnet.com/feed",
    "source": "Artnet News",
-   "ok": true,
-   "count": 10,
-   "error": ""
-  },
-  {
-   "beat": "arte",
-   "url": "https://www.thisiscolossal.com/feed/",
-   "source": "Colossal",
    "ok": true,
    "count": 10,
    "error": ""
@@ -155,14 +163,6 @@
    "source": "East Asia – The Diplomat",
    "ok": true,
    "count": 96,
-   "error": ""
-  },
-  {
-   "beat": "desastres",
-   "url": "https://www.gdacs.org/gdacsapi/api/events/geteventlist/SEARCH?pagesize=50",
-   "source": "GDACS",
-   "ok": true,
-   "count": 25,
    "error": ""
   },
   {
@@ -298,7 +298,7 @@
    "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/america/portada",
    "source": "EL PAÍS Edición América: el periódico global",
    "ok": true,
-   "count": 94,
+   "count": 114,
    "error": ""
   },
   {
@@ -322,7 +322,7 @@
    "url": "https://rss.dw.com/rdf/rss-sp-all",
    "source": "Deutsche Welle: DW.COM Spanish",
    "ok": true,
-   "count": 14,
+   "count": 17,
    "error": ""
   },
   {
