@@ -1,9 +1,17 @@
 {
- "updated": "2026-12-23T17:56:41.367216+00:00",
+ "updated": "2026-12-23T23:10:51.938082+00:00",
  "terms": [
   {
    "term": "christmas",
-   "count": 9
+   "count": 16
+  },
+  {
+   "term": "ukraine",
+   "count": 11
+  },
+  {
+   "term": "china",
+   "count": 10
   },
   {
    "term": "alaska",
@@ -15,35 +23,27 @@
   },
   {
    "term": "trump",
-   "count": 7
+   "count": 8
   },
   {
-   "term": "china",
-   "count": 7
+   "term": "south",
+   "count": 8
   },
   {
    "term": "museum",
    "count": 6
   },
   {
-   "term": "world",
+   "term": "ahead",
    "count": 6
   },
   {
-   "term": "military",
+   "term": "ceasefire",
    "count": 6
   },
   {
-   "term": "israel",
-   "count": 6
-  },
-  {
-   "term": "gaza",
-   "count": 6
-  },
-  {
-   "term": "iran",
-   "count": 6
+   "term": "police",
+   "count": 5
   },
   {
    "term": "charli",
@@ -54,153 +54,121 @@
    "count": 5
   },
   {
-   "term": "home",
-   "count": 5
-  },
-  {
-   "term": "year",
-   "count": 5
-  },
-  {
-   "term": "protests",
-   "count": 5
-  },
-  {
-   "term": "hong",
-   "count": 5
-  },
-  {
-   "term": "kong",
-   "count": 5
-  },
-  {
-   "term": "dead",
-   "count": 4
-  },
-  {
-   "term": "making",
-   "count": 4
-  },
-  {
-   "term": "aged",
-   "count": 4
-  },
-  {
    "term": "clint",
-   "count": 4
+   "count": 5
   },
   {
    "term": "eastwood",
+   "count": 5
+  },
+  {
+   "term": "artist",
    "count": 4
   },
   {
-   "term": "reportedly",
+   "term": "auction",
    "count": 4
   },
   {
-   "term": "american",
+   "term": "market",
    "count": 4
   },
   {
-   "term": "ukraine",
+   "term": "trade",
    "count": 4
   },
   {
-   "term": "case",
+   "term": "truce",
    "count": 4
   },
   {
-   "term": "eisenkot",
+   "term": "crisis",
    "count": 4
   },
   {
-   "term": "accidente",
+   "term": "justice",
    "count": 4
   },
   {
-   "term": "argentina",
+   "term": "families",
    "count": 4
+  },
+  {
+   "term": "kill",
+   "count": 4
+  },
+  {
+   "term": "iran",
+   "count": 4
+  },
+  {
+   "term": "islands",
+   "count": 4
+  },
+  {
+   "term": "hong",
+   "count": 4
+  },
+  {
+   "term": "kong",
+   "count": 4
+  },
+  {
+   "term": "chinese",
+   "count": 4
+  },
+  {
+   "term": "next",
+   "count": 3
   }
  ],
  "entities": [
+  {
+   "name": "Christmas",
+   "count": 12
+  },
+  {
+   "name": "China",
+   "count": 9
+  },
   {
    "name": "Alaska",
    "count": 9
   },
   {
-   "name": "Christmas",
-   "count": 7
+   "name": "Ukraine",
+   "count": 8
+  },
+  {
+   "name": "Clint Eastwood",
+   "count": 5
   },
   {
    "name": "Trump",
-   "count": 6
-  },
-  {
-   "name": "China",
-   "count": 6
-  },
-  {
-   "name": "Israel",
-   "count": 6
-  },
-  {
-   "name": "Iran",
-   "count": 6
-  },
-  {
-   "name": "Gaza",
    "count": 5
   },
   {
    "name": "Hong Kong",
-   "count": 5
-  },
-  {
-   "name": "Clint Eastwood",
    "count": 4
   },
   {
-   "name": "Eisenkot",
-   "count": 4
-  },
-  {
-   "name": "Argentina",
-   "count": 4
-  },
-  {
-   "name": "Orange",
-   "count": 4
-  },
-  {
-   "name": "Drought",
-   "count": 4
-  },
-  {
-   "name": "Chinese",
-   "count": 4
-  },
-  {
-   "name": "Spain",
+   "name": "Peace",
    "count": 3
   },
   {
-   "name": "Eurovision",
+   "name": "SpaceX",
    "count": 3
   },
   {
-   "name": "Russia",
+   "name": "Starlink",
    "count": 3
   },
   {
-   "name": "Lebanon",
+   "name": "Chile",
    "count": 3
   },
   {
-   "name": "Kenya",
-   "count": 3
-  },
-  {
-   "name": "Panamericana",
+   "name": "Gaza",
    "count": 3
   },
   {
@@ -208,15 +176,47 @@
    "count": 3
   },
   {
-   "name": "Panama",
+   "name": "Russian",
    "count": 3
   },
   {
-   "name": "Brazil",
+   "name": "Peru",
+   "count": 3
+  },
+  {
+   "name": "Catherine Pollard",
+   "count": 3
+  },
+  {
+   "name": "Orange",
+   "count": 3
+  },
+  {
+   "name": "Drought",
+   "count": 3
+  },
+  {
+   "name": "Chinese",
    "count": 3
   },
   {
    "name": "Making",
+   "count": 2
+  },
+  {
+   "name": "Destructive",
+   "count": 2
+  },
+  {
+   "name": "Sky Ferreira",
+   "count": 2
+  },
+  {
+   "name": "Chains",
+   "count": 2
+  },
+  {
+   "name": "Hollywood",
    "count": 2
   }
  ]
