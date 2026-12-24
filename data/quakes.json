@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-23T23:10:52.048313+00:00",
- "count": 277,
+ "updated": "2026-12-24T03:25:08.763026+00:00",
+ "count": 242,
  "max": 5.3,
  "items": [
   {
@@ -23,11 +23,11 @@
   },
   {
    "mag": 5,
-   "place": "27 km NNW of Port-Olry, Vanuatu",
-   "time": 1798064451743,
-   "lon": 166.9776,
-   "lat": -14.8093,
-   "depth": 86.662,
+   "place": "31 km N of Port-Olry, Vanuatu",
+   "time": 1798064450416,
+   "lon": 167.0599,
+   "lat": -14.7592,
+   "depth": 76.413,
    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u87h"
   },
   {
@@ -69,29 +69,20 @@
   {
    "mag": 4.8,
    "place": "Kermadec Islands, New Zealand",
-   "time": 1798063123595,
-   "lon": -178.4153,
-   "lat": -30.1158,
+   "time": 1798063123146,
+   "lon": -178.4209,
+   "lat": -30.1154,
    "depth": 10,
    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u87a"
   },
   {
-   "mag": 4.7,
-   "place": "7 km SE of El Cacao, Panama",
-   "time": 1797986713918,
-   "lon": -80.3572,
-   "lat": 7.406,
-   "depth": 10,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u804"
-  },
-  {
-   "mag": 4.7,
-   "place": "62 km NW of Abra Pampa, Argentina",
-   "time": 1797984305160,
-   "lon": -66.1691,
-   "lat": -22.3661,
-   "depth": 266.679,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7zv"
+   "mag": 4.6,
+   "place": "254 km SSE of Amahai, Indonesia",
+   "time": 1798077851887,
+   "lon": 129.7653,
+   "lat": -5.4834,
+   "depth": 187.454,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u890"
   },
   {
    "mag": 4.6,
@@ -101,6 +92,15 @@
    "lat": -20.3034,
    "depth": 122.837,
    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u820"
+  },
+  {
+   "mag": 4.5,
+   "place": "9 km WNW of Ōzu, Japan",
+   "time": 1798077345185,
+   "lon": 132.461,
+   "lat": 33.5463,
+   "depth": 48.282,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u88z"
   },
   {
    "mag": 4.5,
@@ -175,33 +175,6 @@
    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u821"
   },
   {
-   "mag": 4.2,
-   "place": "Bonin Islands, Japan region",
-   "time": 1797995278243,
-   "lon": 139.7224,
-   "lat": 27.8918,
-   "depth": 467.245,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u80r"
-  },
-  {
-   "mag": 3.8,
-   "place": "141 km S of False Pass, Alaska",
-   "time": 1797992633612,
-   "lon": -163.235,
-   "lat": 53.59,
-   "depth": 23.3,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zhsoop"
-  },
-  {
-   "mag": 3.7,
-   "place": "2 km ENE of San Ramon, CA",
-   "time": 1797981813530,
-   "lon": -121.960166666667,
-   "lat": 37.789,
-   "depth": 9.39,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75482216"
-  },
-  {
    "mag": 3.6,
    "place": "60 km S of Adak, Alaska",
    "time": 1798018492291,
@@ -218,6 +191,15 @@
    "lat": 51.374,
    "depth": 52.8,
    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zimcsc"
+  },
+  {
+   "mag": 3.3,
+   "place": "66 km SE of Punta Cana, Dominican Republic",
+   "time": 1798066089840,
+   "lon": -67.939,
+   "lat": 18.1803333333333,
+   "depth": 97.33,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71542073"
   },
   {
    "mag": 3.3,
@@ -238,6 +220,24 @@
    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zhytfh"
   },
   {
+   "mag": 3.2,
+   "place": "68 km ENE of Chignik, Alaska",
+   "time": 1798081891619,
+   "lon": -157.33,
+   "lat": 56.452,
+   "depth": 54.4,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zjqezh"
+  },
+  {
+   "mag": 3.2,
+   "place": "18 km SE of Silver Springs, Nevada",
+   "time": 1798078609814,
+   "lon": -119.0737,
+   "lat": 39.3,
+   "depth": 7.1159,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00928521"
+  },
+  {
    "mag": 3.1,
    "place": "3 km ENE of San Ramon, CA",
    "time": 1798015313840,
@@ -248,12 +248,30 @@
   },
   {
    "mag": 3,
+   "place": "9 km S of Greenfield, Ohio",
+   "time": 1798077214740,
+   "lon": -83.3773,
+   "lat": 39.2647,
+   "depth": 2.634,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u88x"
+  },
+  {
+   "mag": 3,
    "place": "147 km ESE of Nikolski, Alaska",
    "time": 1798053800706,
    "lon": -166.778,
    "lat": 52.546,
    "depth": 2.7,
    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zjaoym"
+  },
+  {
+   "mag": 2.9,
+   "place": "11 km S of South Lake Tahoe, CA",
+   "time": 1798072554960,
+   "lon": -120.004165649414,
+   "lat": 38.8296661376953,
+   "depth": 7.3600001335144,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75483186"
   },
   {
    "mag": 2.9,
@@ -272,6 +290,24 @@
    "lat": 63.029,
    "depth": 113.9,
    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zipglz"
+  },
+  {
+   "mag": 2.8,
+   "place": "134 km SSE of Perryville, Alaska",
+   "time": 1798074184350,
+   "lon": -157.969,
+   "lat": 54.9,
+   "depth": 5,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zjlxpx"
+  },
+  {
+   "mag": 2.7,
+   "place": "3 km NE of San Ramon, CA",
+   "time": 1798072171880,
+   "lon": -121.957832336426,
+   "lat": 37.7961654663086,
+   "depth": 8.60999965667725,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75483181"
   },
   {
    "mag": 2.7,
@@ -328,22 +364,22 @@
    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zhyvtu"
   },
   {
-   "mag": 2.7,
-   "place": "16 km NW of Pinnacles, CA",
-   "time": 1797990558050,
-   "lon": -121.275497436523,
-   "lat": 36.6295013427734,
-   "depth": 6.11999988555908,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75482491"
+   "mag": 2.6,
+   "place": "135 km SSE of Perryville, Alaska",
+   "time": 1798075315322,
+   "lon": -158.094,
+   "lat": 54.852,
+   "depth": 5.4,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zjmnyb"
   },
   {
-   "mag": 2.7,
-   "place": "90 km NNW of Aleneva, Alaska",
-   "time": 1797987686942,
-   "lon": -153.659,
-   "lat": 58.776,
-   "depth": 5,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zhpvpw"
+   "mag": 2.6,
+   "place": "9 km SSW of Muir Beach, CA",
+   "time": 1798073947670,
+   "lon": -122.635498046875,
+   "lat": 37.7985000610352,
+   "depth": 4.84000015258789,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75483196"
   },
   {
    "mag": 2.6,
@@ -428,6 +464,15 @@
   },
   {
    "mag": 2.4,
+   "place": "52 km SW of Cantwell, Alaska",
+   "time": 1798071952650,
+   "lon": -149.583,
+   "lat": 63.02,
+   "depth": 76.4,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zjkrim"
+  },
+  {
+   "mag": 2.4,
    "place": "6 km NW of Eagle River, Alaska",
    "time": 1798065190873,
    "lon": -149.635,
@@ -500,6 +545,24 @@
   },
   {
    "mag": 2.3,
+   "place": "63 km SW of Cantwell, Alaska",
+   "time": 1798076619754,
+   "lon": -149.928,
+   "lat": 63.035,
+   "depth": 88.1,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zjngts"
+  },
+  {
+   "mag": 2.3,
+   "place": "3 km NE of San Ramon, CA",
+   "time": 1798071731900,
+   "lon": -121.950668334961,
+   "lat": 37.7978324890137,
+   "depth": 8.26000022888184,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75483166"
+  },
+  {
+   "mag": 2.3,
    "place": "61 km SSE of Denali National Park, Alaska",
    "time": 1798048627398,
    "lon": -151.293,
@@ -553,31 +616,31 @@
    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zhvcoh"
   },
   {
-   "mag": 2.3,
-   "place": "24 km WSW of Point MacKenzie, Alaska",
-   "time": 1797989555739,
-   "lon": -150.394,
-   "lat": 61.259,
-   "depth": 48.7,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zhqwqp"
+   "mag": 2.2,
+   "place": "49 km WNW of Ninilchik, Alaska",
+   "time": 1798073849976,
+   "lon": -152.541,
+   "lat": 60.157,
+   "depth": 99.6,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zjlssl"
   },
   {
-   "mag": 2.3,
-   "place": "91 km NNW of Aleneva, Alaska",
-   "time": 1797987029733,
-   "lon": -153.659,
-   "lat": 58.777,
-   "depth": 1.2,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zhpmcw"
+   "mag": 2.2,
+   "place": "11 km NE of Delta, B.C., MX",
+   "time": 1798069466290,
+   "lon": -115.10717,
+   "lat": 32.42367,
+   "depth": 10.76,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41379623"
   },
   {
-   "mag": 2.3,
-   "place": "39 km SW of Cantwell, Alaska",
-   "time": 1797981949800,
-   "lon": -149.532,
-   "lat": 63.154,
-   "depth": 83.9,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zhmqrx"
+   "mag": 2.2,
+   "place": "14 km NNE of Delta, B.C., MX",
+   "time": 1798069006250,
+   "lon": -115.11267,
+   "lat": 32.46067,
+   "depth": 12.04,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41379607"
   },
   {
    "mag": 2.2,
@@ -650,15 +713,6 @@
    "lat": 28.601,
    "depth": 7.2097,
    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/tx2026zdtygu"
-  },
-  {
-   "mag": 2.2,
-   "place": "80 km NW of Skwentna, Alaska",
-   "time": 1797984448156,
-   "lon": -152.32,
-   "lat": 62.567,
-   "depth": 6,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zhoaus"
   },
   {
    "mag": 2.1,
@@ -769,40 +823,22 @@
    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75482606"
   },
   {
-   "mag": 2.1,
-   "place": "8 km SW of Muir Beach, CA",
-   "time": 1797995817570,
-   "lon": -122.635833740234,
-   "lat": 37.800666809082,
-   "depth": 3.71000003814697,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75482591"
+   "mag": 2,
+   "place": "54 km WNW of Happy Valley, Alaska",
+   "time": 1798074088961,
+   "lon": -152.654,
+   "lat": 60.112,
+   "depth": 108.4,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zjlwfw"
   },
   {
-   "mag": 2.1,
-   "place": "3 km NE of San Ramon, CA",
-   "time": 1797995705250,
-   "lon": -121.950500488281,
-   "lat": 37.7958335876465,
-   "depth": 7.73999977111816,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75482586"
-  },
-  {
-   "mag": 2.1,
-   "place": "88 km NNW of Aleneva, Alaska",
-   "time": 1797987411808,
-   "lon": -153.653,
-   "lat": 58.755,
-   "depth": 10.7,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zhprpw"
-  },
-  {
-   "mag": 2.1,
-   "place": "22 km ESE of Point Possession, Alaska",
-   "time": 1797986465682,
-   "lon": -150.314,
-   "lat": 60.831,
-   "depth": 20.5,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zhpdyp"
+   "mag": 2.0,
+   "place": "14 km NNE of Delta, B.C., MX",
+   "time": 1798070392430,
+   "lon": -115.12283,
+   "lat": 32.46533,
+   "depth": 14.2,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41379647"
   },
   {
    "mag": 2,
@@ -886,85 +922,13 @@
    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75482686"
   },
   {
-   "mag": 2.0,
-   "place": "5 km NW of The Geysers, CA",
-   "time": 1797988856870,
-   "lon": -122.807830810547,
-   "lat": 38.804500579834,
-   "depth": 1.0900000333786,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75482466"
-  },
-  {
-   "mag": 2,
-   "place": "20 km SE of Skwentna, Alaska",
-   "time": 1797984648591,
-   "lon": -151.154,
-   "lat": 61.85,
-   "depth": 71.5,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zhodrw"
-  },
-  {
-   "mag": 2.0,
-   "place": "9 km SW of Muir Beach, CA",
-   "time": 1797984454520,
-   "lon": -122.636001586914,
-   "lat": 37.8001670837402,
-   "depth": 2.88000011444092,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75482361"
-  },
-  {
-   "mag": 2,
-   "place": "48 km SSE of Nelchina, Alaska",
-   "time": 1797983777361,
-   "lon": -146.298,
-   "lat": 61.613,
-   "depth": 38.1,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zhnrbp"
-  },
-  {
-   "mag": 2,
-   "place": "60 km WNW of Aleneva, Alaska",
-   "time": 1797983464945,
-   "lon": -153.89,
-   "lat": 58.214,
-   "depth": 81,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zhnmpf"
-  },
-  {
-   "mag": 2,
-   "place": "9 km SW of Muir Beach, CA",
-   "time": 1797983178770,
-   "lon": -122.641334533691,
-   "lat": 37.8014984130859,
-   "depth": 4.55999994277954,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75482301"
-  },
-  {
-   "mag": 2.0,
-   "place": "4 km E of Byron, CA",
-   "time": 1797982009840,
-   "lon": -121.588836669922,
-   "lat": 37.8621673583984,
-   "depth": 2.6800000667572,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75482236"
-  },
-  {
-   "mag": 2,
-   "place": "3 km NE of San Ramon, CA",
-   "time": 1797981987220,
-   "lon": -121.955665588379,
-   "lat": 37.7938346862793,
-   "depth": 7.46999979019165,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75482231"
-  },
-  {
    "mag": 1.9,
-   "place": "56 km S of Kingston, Nevada",
-   "time": 1798064422467,
-   "lon": -117.144,
-   "lat": 38.7084,
-   "depth": 15.9885,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00928510"
+   "place": "4 km E of Kensington, CA",
+   "time": 1798071980460,
+   "lon": -122.236503601074,
+   "lat": 37.9140014648438,
+   "depth": 26.3600006103516,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75483176"
   },
   {
    "mag": 1.9,
@@ -1048,58 +1012,22 @@
    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75482621"
   },
   {
-   "mag": 1.9,
-   "place": "9 km W of Happy Valley, Alaska",
-   "time": 1797988528907,
-   "lon": -151.894,
-   "lat": 59.947,
-   "depth": 132.8,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zhqhtw"
+   "mag": 1.8,
+   "place": "11 km SSW of Nixon, Nevada",
+   "time": 1798079920725,
+   "lon": -119.389,
+   "lat": 39.7307,
+   "depth": 14.3321,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00928526"
   },
   {
-   "mag": 1.9,
-   "place": "13 km S of Fern Forest, Hawaii",
-   "time": 1797987548010,
-   "lon": -155.118833333333,
-   "lat": 19.3415,
-   "depth": 4.13,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75088232"
-  },
-  {
-   "mag": 1.9,
-   "place": "4 km WSW of Hermosa Beach, CA",
-   "time": 1797985910760,
-   "lon": -118.44617,
-   "lat": 33.85217,
-   "depth": 11.84,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41379263"
-  },
-  {
-   "mag": 1.9,
-   "place": "4 km W of Mehama, Oregon",
-   "time": 1797985607100,
-   "lon": -122.675333333333,
-   "lat": 44.7896666666667,
-   "depth": -0.37,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/uw714152072"
-  },
-  {
-   "mag": 1.9,
-   "place": "19 km SSE of Rio Dell, CA",
-   "time": 1797983619170,
-   "lon": -123.985000610352,
-   "lat": 40.3558349609375,
-   "depth": 23.2000007629395,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75482321"
-  },
-  {
-   "mag": 1.9,
-   "place": "2 km ESE of Danville, CA",
-   "time": 1797982054080,
-   "lon": -121.985168457031,
-   "lat": 37.8141670227051,
-   "depth": 16.9099998474121,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75482241"
+   "mag": 1.8,
+   "place": "13 km NW of Wadsworth, Nevada",
+   "time": 1798065053886,
+   "lon": -119.395,
+   "lat": 39.7164,
+   "depth": 12.7352,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00928513"
   },
   {
    "mag": 1.8,
@@ -1165,112 +1093,13 @@
    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41379271"
   },
   {
-   "mag": 1.8,
-   "place": "11 km WSW of Templeton, CA",
-   "time": 1797993136030,
-   "lon": -120.817001342773,
-   "lat": 35.5171661376953,
-   "depth": 7.51999998092651,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75482536"
-  },
-  {
-   "mag": 1.8,
-   "place": "7 km S of Pāhala, Hawaii",
-   "time": 1797992890920,
-   "lon": -155.489334106445,
-   "lat": 19.1403331756592,
-   "depth": 34.2700004577637,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75088242"
-  },
-  {
-   "mag": 1.8,
-   "place": "60 km SSE of King Salmon, Alaska",
-   "time": 1797990816979,
-   "lon": -156.12,
-   "lat": 58.221,
-   "depth": 17.7,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zhrovo"
-  },
-  {
-   "mag": 1.8,
-   "place": "85 km NNW of Karluk, Alaska",
-   "time": 1797989819168,
-   "lon": -155.165,
-   "lat": 58.232,
-   "depth": 5,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zhrakq"
-  },
-  {
-   "mag": 1.8,
-   "place": "2 km NE of San Ramon, CA",
-   "time": 1797987738140,
-   "lon": -121.955001831055,
-   "lat": 37.7924995422363,
-   "depth": 7.30999994277954,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75482441"
-  },
-  {
-   "mag": 1.8,
-   "place": "22 km NE of Tilden, Texas",
-   "time": 1797986316600,
-   "lon": -98.381,
-   "lat": 28.598,
-   "depth": 8.7721,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/tx2026zdnups"
-  },
-  {
-   "mag": 1.8,
-   "place": "59 km S of Whites City, New Mexico",
-   "time": 1797985699164,
-   "lon": -104.346,
-   "lat": 31.641,
-   "depth": 6.0999,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/tx2026zdnlnz"
-  },
-  {
-   "mag": 1.8,
-   "place": "3 km NE of San Ramon, CA",
-   "time": 1797985204290,
-   "lon": -121.950668334961,
-   "lat": 37.7976684570312,
-   "depth": 7.82999992370605,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75482386"
-  },
-  {
-   "mag": 1.8,
-   "place": "13 km E of Silver Springs, Nevada",
-   "time": 1797983935220,
-   "lon": -119.0744,
-   "lat": 39.3925,
-   "depth": 8.6463,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00928482"
-  },
-  {
-   "mag": 1.8,
-   "place": "3 km ENE of San Ramon, CA",
-   "time": 1797983670040,
-   "lon": -121.947998046875,
-   "lat": 37.7948341369629,
-   "depth": 7.46000003814697,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75482331"
-  },
-  {
-   "mag": 1.8,
-   "place": "2 km NE of San Ramon, CA",
-   "time": 1797982066790,
-   "lon": -121.956336975098,
-   "lat": 37.7918319702148,
-   "depth": 7.8600001335144,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75482246"
-  },
-  {
    "mag": 1.7,
-   "place": "11 km SSW of Nixon, Nevada",
-   "time": 1798065053116,
-   "lon": -119.3851,
-   "lat": 39.7342,
-   "depth": 8.5244,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00928513"
+   "place": "91 km N of Karluk, Alaska",
+   "time": 1798070075211,
+   "lon": -154.59,
+   "lat": 58.386,
+   "depth": 6.4,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zjjqfe"
   },
   {
    "mag": 1.7,
@@ -1345,48 +1174,30 @@
    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zhygxw"
   },
   {
-   "mag": 1.7,
-   "place": "2 km ENE of San Ramon, CA",
-   "time": 1797995281410,
-   "lon": -121.956665039062,
-   "lat": 37.7898330688477,
-   "depth": 6.32000017166138,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75482581"
-  },
-  {
-   "mag": 1.7,
-   "place": "79 km W of Karluk, Alaska",
-   "time": 1797989241606,
-   "lon": -155.778,
-   "lat": 57.64,
-   "depth": 18.1,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zhqsbq"
-  },
-  {
-   "mag": 1.7,
-   "place": "2 km NE of San Ramon, CA",
-   "time": 1797988388990,
-   "lon": -121.958335876465,
-   "lat": 37.7919998168945,
-   "depth": 8.14999961853027,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75482451"
-  },
-  {
-   "mag": 1.7,
-   "place": "18 km ENE of Honaunau-Napoopoo, Hawaii",
-   "time": 1797981600010,
-   "lon": -155.716003417969,
-   "lat": 19.5384998321533,
-   "depth": 7.03000020980835,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75088217"
+   "mag": 1.6,
+   "place": "9 km SW of Muir Beach, CA",
+   "time": 1798073147990,
+   "lon": -122.648834228516,
+   "lat": 37.8003349304199,
+   "depth": 5.36999988555908,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75483191"
   },
   {
    "mag": 1.6,
-   "place": "9 km W of Manhattan Beach, CA",
-   "time": 1798065571440,
-   "lon": -118.50733,
-   "lat": 33.88567,
-   "depth": 9.33,
+   "place": "8 km N of Rancho Cucamonga, CA",
+   "time": 1798069946310,
+   "lon": -117.592,
+   "lat": 34.19083,
+   "depth": 3.38,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41379639"
+  },
+  {
+   "mag": 1.6,
+   "place": "9 km WSW of Manhattan Beach, CA",
+   "time": 1798065571100,
+   "lon": -118.5065,
+   "lat": 33.8655,
+   "depth": 9.65,
    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41379591"
   },
   {
@@ -1552,69 +1363,6 @@
    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41379279"
   },
   {
-   "mag": 1.6,
-   "place": "3 km NE of San Ramon, CA",
-   "time": 1797995020710,
-   "lon": -121.951332092285,
-   "lat": 37.7973327636719,
-   "depth": 7.84999990463257,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75482576"
-  },
-  {
-   "mag": 1.6,
-   "place": "3 km ENE of San Ramon, CA",
-   "time": 1797994390540,
-   "lon": -121.942169189453,
-   "lat": 37.7933349609375,
-   "depth": 7.92999982833862,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75482556"
-  },
-  {
-   "mag": 1.6,
-   "place": "3 km NE of San Ramon, CA",
-   "time": 1797993173510,
-   "lon": -121.957496643066,
-   "lat": 37.7963333129883,
-   "depth": 7.63000011444092,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75482541"
-  },
-  {
-   "mag": 1.6,
-   "place": "34 km WNW of Skwentna, Alaska",
-   "time": 1797985236000,
-   "lon": -152.025,
-   "lat": 62.076,
-   "depth": 13.3,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zholfl"
-  },
-  {
-   "mag": 1.6,
-   "place": "5 km NNW of Boron, CA",
-   "time": 1797985136940,
-   "lon": -117.6715,
-   "lat": 35.04283,
-   "depth": -0.79,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41379255"
-  },
-  {
-   "mag": 1.6,
-   "place": "3 km NE of San Ramon, CA",
-   "time": 1797982198720,
-   "lon": -121.960502624512,
-   "lat": 37.7994995117188,
-   "depth": 7.48000001907349,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75482261"
-  },
-  {
-   "mag": 1.6,
-   "place": "15 km NE of Little Lake, CA",
-   "time": 1797981823040,
-   "lon": -117.77833,
-   "lat": 36.02067,
-   "depth": 2.02,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41379239"
-  },
-  {
    "mag": 1.5,
    "place": "3 km ENE of San Ramon, CA",
    "time": 1798063475020,
@@ -1678,22 +1426,13 @@
    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75482626"
   },
   {
-   "mag": 1.5,
-   "place": "22 km NE of Tilden, Texas",
-   "time": 1797993171198,
-   "lon": -98.376,
-   "lat": 28.599,
-   "depth": 8.8392,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/tx2026zdroyx"
-  },
-  {
-   "mag": 1.5,
-   "place": "22 km NE of Tilden, Texas",
-   "time": 1797991669639,
-   "lon": -98.382,
-   "lat": 28.602,
-   "depth": 8.6475,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/tx2026zdqtmm"
+   "mag": 1.4,
+   "place": "16 km ENE of Fox, Alaska",
+   "time": 1798071253638,
+   "lon": -147.28,
+   "lat": 65.01,
+   "depth": 0.7,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zjkhft"
   },
   {
    "mag": 1.4,
@@ -1768,13 +1507,22 @@
    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75482716"
   },
   {
-   "mag": 1.4,
-   "place": "45 km W of Anchor Point, Alaska",
-   "time": 1797988342022,
-   "lon": -152.635,
-   "lat": 59.765,
-   "depth": 5,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zhqfbq"
+   "mag": 1.3,
+   "place": "63 km WNW of Anchor Point, Alaska",
+   "time": 1798072089530,
+   "lon": -152.896,
+   "lat": 59.959,
+   "depth": 98.5,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zjkthv"
+  },
+  {
+   "mag": 1.3,
+   "place": "2 km NE of San Ramon, CA",
+   "time": 1798071706990,
+   "lon": -121.958999633789,
+   "lat": 37.796501159668,
+   "depth": 7.34000015258789,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75483161"
   },
   {
    "mag": 1.3,
@@ -1814,6 +1562,15 @@
   },
   {
    "mag": 1.3,
+   "place": "30 km WNW of Hebgen Lake Estates, Montana",
+   "time": 1798011613950,
+   "lon": -111.558833333333,
+   "lat": 44.8391666666667,
+   "depth": 8.6,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/mb90221943"
+  },
+  {
+   "mag": 1.3,
    "place": "22 km SW of New Idria, CA",
    "time": 1798003701060,
    "lon": -120.870498657227,
@@ -1840,58 +1597,22 @@
    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75482616"
   },
   {
-   "mag": 1.3,
-   "place": "3 km ENE of San Ramon, CA",
-   "time": 1797990835890,
-   "lon": -121.948997497559,
-   "lat": 37.7928352355957,
-   "depth": 7.57999992370605,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75482496"
+   "mag": 1.2,
+   "place": "89 km N of Karluk, Alaska",
+   "time": 1798070380228,
+   "lon": -154.612,
+   "lat": 58.366,
+   "depth": 5,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zjjupr"
   },
   {
-   "mag": 1.3,
-   "place": "2 km NE of San Ramon, CA",
-   "time": 1797985999960,
-   "lon": -121.958000183105,
-   "lat": 37.7921676635742,
-   "depth": 7.8600001335144,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75482401"
-  },
-  {
-   "mag": 1.3,
-   "place": "3 km NE of San Ramon, CA",
-   "time": 1797985292070,
-   "lon": -121.955665588379,
-   "lat": 37.7985000610352,
-   "depth": 5.3600001335144,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75482391"
-  },
-  {
-   "mag": 1.3,
-   "place": "3 km N of San Ramon, CA",
-   "time": 1797983645550,
-   "lon": -121.974334716797,
-   "lat": 37.8028335571289,
-   "depth": 3.54999995231628,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75482326"
-  },
-  {
-   "mag": 1.3,
-   "place": "3 km ENE of San Ramon, CA",
-   "time": 1797982706530,
-   "lon": -121.950836181641,
-   "lat": 37.792667388916,
-   "depth": 5.94000005722046,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75482286"
-  },
-  {
-   "mag": 1.3,
-   "place": "2 km NE of San Ramon, CA",
-   "time": 1797982306550,
-   "lon": -121.96199798584,
-   "lat": 37.7928352355957,
-   "depth": 8.22999954223633,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75482271"
+   "mag": 1.2,
+   "place": "59 km S of Kingston, Nevada",
+   "time": 1798064422517,
+   "lon": -117.1432,
+   "lat": 38.6727,
+   "depth": 0,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00928510"
   },
   {
    "mag": 1.2,
@@ -1930,76 +1651,13 @@
    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75482641"
   },
   {
-   "mag": 1.2,
-   "place": "4 km W of Hollister, CA",
-   "time": 1797994961690,
-   "lon": -121.444999694824,
-   "lat": 36.852165222168,
-   "depth": 11.5,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75482571"
-  },
-  {
-   "mag": 1.2,
-   "place": "3 km ENE of San Ramon, CA",
-   "time": 1797988202910,
-   "lon": -121.944000244141,
-   "lat": 37.7948341369629,
-   "depth": 6.98000001907349,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75482446"
-  },
-  {
-   "mag": 1.2,
-   "place": "16 km E of Seven Trees, CA",
-   "time": 1797987388330,
-   "lon": -121.658332824707,
-   "lat": 37.2813339233398,
-   "depth": 2.28999996185303,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75482431"
-  },
-  {
-   "mag": 1.2,
-   "place": "2 km ENE of San Ramon, CA",
-   "time": 1797986059210,
-   "lon": -121.959335327148,
-   "lat": 37.7893333435059,
-   "depth": 8.3100004196167,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75482406"
-  },
-  {
-   "mag": 1.2,
-   "place": "3 km ENE of San Ramon, CA",
-   "time": 1797982539190,
-   "lon": -121.946830749512,
-   "lat": 37.7938346862793,
-   "depth": 7.55000019073486,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75482276"
-  },
-  {
-   "mag": 1.2,
-   "place": "32 km SSE of West Yellowstone, Montana",
-   "time": 1797982467110,
-   "lon": -110.919666666667,
-   "lat": 44.4026666666667,
-   "depth": 3.48,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/uu80168516"
-  },
-  {
-   "mag": 1.2,
-   "place": "2 km ENE of San Ramon, CA",
-   "time": 1797981951290,
-   "lon": -121.952835083008,
-   "lat": 37.7868347167969,
-   "depth": 6.01000022888184,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75482226"
-  },
-  {
-   "mag": 1.2,
-   "place": "15 km NE of Little Lake, CA",
-   "time": 1797981851550,
-   "lon": -117.7775,
-   "lat": 36.02083,
-   "depth": 1.89,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41379247"
+   "mag": 1.1,
+   "place": "16 km NE of Little Lake, CA",
+   "time": 1798071093590,
+   "lon": -117.77083,
+   "lat": 36.028,
+   "depth": 1.6,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41379655"
   },
   {
    "mag": 1.1,
@@ -2101,13 +1759,22 @@
    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/uu80168536"
   },
   {
-   "mag": 1.1,
-   "place": "3 km NE of San Ramon, CA",
-   "time": 1797994350490,
-   "lon": -121.948829650879,
-   "lat": 37.7955017089844,
-   "depth": 7.59000015258789,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75482551"
+   "mag": 1.0,
+   "place": "8 km WNW of Cobb, CA",
+   "time": 1798076012260,
+   "lon": -122.807662963867,
+   "lat": 38.8366661071777,
+   "depth": 2.02999997138977,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75483226"
+  },
+  {
+   "mag": 1.0,
+   "place": "14 km ENE of Ridgecrest, CA",
+   "time": 1798069257250,
+   "lon": -117.54633,
+   "lat": 35.691,
+   "depth": 7.22,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41379615"
   },
   {
    "mag": 1,
@@ -2117,6 +1784,15 @@
    "lat": 60.022,
    "depth": 6.8,
    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zjhydd"
+  },
+  {
+   "mag": 1.0,
+   "place": "8 km N of Rancho Cucamonga, CA",
+   "time": 1798062258260,
+   "lon": -117.59183,
+   "lat": 34.19517,
+   "depth": 5.29,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41379567"
   },
   {
    "mag": 1.0,
@@ -2135,6 +1811,15 @@
    "lat": 34.00883,
    "depth": 9.34,
    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41379479"
+  },
+  {
+   "mag": 1.0,
+   "place": "22 km WNW of Hebgen Lake Estates, Montana",
+   "time": 1798043211170,
+   "lon": -111.4695,
+   "lat": 44.8183333333333,
+   "depth": 9.51,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/mb90221958"
   },
   {
    "mag": 1.0,
@@ -2164,13 +1849,22 @@
    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/uu80168541"
   },
   {
-   "mag": 1.0,
-   "place": "4 km SW of Packwood, Washington",
-   "time": 1797994854310,
-   "lon": -121.714833333333,
-   "lat": 46.582,
-   "depth": 7.97,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/uw714152092"
+   "mag": 0.9,
+   "place": "8 km NW of The Geysers, CA",
+   "time": 1798081918750,
+   "lon": -122.818664550781,
+   "lat": 38.8311653137207,
+   "depth": 1.75,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75483256"
+  },
+  {
+   "mag": 0.9,
+   "place": "8 km SSE of Redlands, CA",
+   "time": 1798072135180,
+   "lon": -117.1555,
+   "lat": 33.98733,
+   "depth": 10.85,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41379671"
   },
   {
    "mag": 0.9,
@@ -2228,21 +1922,48 @@
   },
   {
    "mag": 0.9,
-   "place": "74 km NW of Ninilchik, Alaska",
-   "time": 1797990024433,
-   "lon": -152.682,
-   "lat": 60.491,
-   "depth": 3.7,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zhrdju"
+   "place": "26 km WNW of Hebgen Lake Estates, Montana",
+   "time": 1798011310380,
+   "lon": -111.506833333333,
+   "lat": 44.852,
+   "depth": 11.8,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/mb90221938"
   },
   {
-   "mag": 0.9,
-   "place": "3 km NNE of San Ramon, CA",
-   "time": 1797982102530,
-   "lon": -121.962333679199,
-   "lat": 37.7993316650391,
-   "depth": 7.69999980926514,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75482251"
+   "mag": 0.8,
+   "place": "9 km NW of The Geysers, CA",
+   "time": 1798076833760,
+   "lon": -122.837333679199,
+   "lat": 38.8316650390625,
+   "depth": 1.08000004291534,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75483236"
+  },
+  {
+   "mag": 0.8,
+   "place": "7 km NW of The Geysers, CA",
+   "time": 1798076807670,
+   "lon": -122.813667297363,
+   "lat": 38.820499420166,
+   "depth": 2.73000001907349,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75483231"
+  },
+  {
+   "mag": 0.8,
+   "place": "16 km NE of Little Lake, CA",
+   "time": 1798071305460,
+   "lon": -117.77133,
+   "lat": 36.02633,
+   "depth": 1.75,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41379663"
+  },
+  {
+   "mag": 0.8,
+   "place": "16 km NE of Little Lake, CA",
+   "time": 1798069491930,
+   "lon": -117.7685,
+   "lat": 36.02733,
+   "depth": 1.66,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41379631"
   },
   {
    "mag": 0.8,
@@ -2300,30 +2021,12 @@
   },
   {
    "mag": 0.8,
-   "place": "5 km NW of The Geysers, CA",
-   "time": 1797992118600,
-   "lon": -122.804664611816,
-   "lat": 38.8051681518555,
-   "depth": 1.49000000953674,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75482526"
-  },
-  {
-   "mag": 0.8,
-   "place": "7 km NW of The Geysers, CA",
-   "time": 1797988464490,
-   "lon": -122.820335388184,
-   "lat": 38.8146667480469,
-   "depth": 1.35000002384186,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75482456"
-  },
-  {
-   "mag": 0.8,
-   "place": "67 km WNW of Beluga, Alaska",
-   "time": 1797986772542,
-   "lon": -152.28,
-   "lat": 61.329,
-   "depth": 5,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zhpijy"
+   "place": "29 km WNW of Hebgen Lake Estates, Montana",
+   "time": 1798010910900,
+   "lon": -111.554666666667,
+   "lat": 44.8348333333333,
+   "depth": 9.06,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/mb90221933"
   },
   {
    "mag": 0.7,
@@ -2345,11 +2048,11 @@
   },
   {
    "mag": 0.7,
-   "place": "19 km ESE of Little Lake, CA",
-   "time": 1798039701440,
-   "lon": -117.71683,
-   "lat": 35.87283,
-   "depth": 8.29,
+   "place": "18 km ESE of Little Lake, CA",
+   "time": 1798039701200,
+   "lon": -117.71917,
+   "lat": 35.876,
+   "depth": 10.34,
    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41379407"
   },
   {
@@ -2417,30 +2120,12 @@
   },
   {
    "mag": 0.6,
-   "place": "3 km SSW of Idyllwild, CA",
-   "time": 1798036547400,
-   "lon": -116.73233,
-   "lat": 33.72017,
-   "depth": 16.87,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41379399"
-  },
-  {
-   "mag": 0.6,
    "place": "19 km ESE of Anza, CA",
    "time": 1798030379970,
    "lon": -116.48733,
    "lat": 33.47567,
    "depth": 13.94,
    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41379367"
-  },
-  {
-   "mag": 0.6,
-   "place": "19 km SSW of Mammoth, Wyoming",
-   "time": 1797995879750,
-   "lon": -110.820166666667,
-   "lat": 44.8181666666667,
-   "depth": 5.03,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/uu80168526"
   },
   {
    "mag": 0.5,
@@ -2453,12 +2138,12 @@
   },
   {
    "mag": 0.5,
-   "place": "38 km NNE of Amboy, Washington",
-   "time": 1797991066130,
-   "lon": -122.188333333333,
-   "lat": 46.204,
-   "depth": 6.01,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/uw714152082"
+   "place": "4 km SSW of Idyllwild, CA",
+   "time": 1798036547290,
+   "lon": -116.73383,
+   "lat": 33.70783,
+   "depth": 18.04,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41379399"
   },
   {
    "mag": 0.4,
@@ -2479,22 +2164,22 @@
    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75483021"
   },
   {
-   "mag": 0.2,
-   "place": "5 km WNW of Cobb, CA",
-   "time": 1797986222900,
-   "lon": -122.782333374023,
-   "lat": 38.8385009765625,
-   "depth": 1.87999999523163,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75482411"
+   "mag": 0.0,
+   "place": "6 km E of Hebgen Lake Estates, Montana",
+   "time": 1798032350180,
+   "lon": -111.11,
+   "lat": 44.7623333333333,
+   "depth": 10.28,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/mb90221953"
   },
   {
-   "mag": -1.0,
-   "place": "61 km ENE of Pedro Bay, Alaska",
-   "time": 1797983352920,
-   "lon": -153.094333333333,
-   "lat": 60.0061666666667,
-   "depth": 5,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/av94561928"
+   "mag": -0.1,
+   "place": "9 km ENE of Hebgen Lake Estates, Montana",
+   "time": 1797999139460,
+   "lon": -111.078333333333,
+   "lat": 44.7888333333333,
+   "depth": 7.76,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/mb90221928"
   }
  ]
 }
