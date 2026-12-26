@@ -1,16 +1,32 @@
 {
- "updated": "2026-12-26T19:27:35.631087+00:00",
+ "updated": "2026-12-26T23:44:46.414632+00:00",
  "terms": [
   {
    "term": "christmas",
-   "count": 23
+   "count": 19
+  },
+  {
+   "term": "israel",
+   "count": 13
+  },
+  {
+   "term": "hezbollah",
+   "count": 12
+  },
+  {
+   "term": "beirut",
+   "count": 12
   },
   {
    "term": "china",
    "count": 10
   },
   {
-   "term": "kills",
+   "term": "military",
+   "count": 8
+  },
+  {
+   "term": "alaska",
    "count": 8
   },
   {
@@ -18,59 +34,39 @@
    "count": 7
   },
   {
-   "term": "israel",
+   "term": "alert",
    "count": 7
   },
   {
-   "term": "alaska",
-   "count": 7
-  },
-  {
-   "term": "year",
+   "term": "food",
    "count": 6
+  },
+  {
+   "term": "chief",
+   "count": 6
+  },
+  {
+   "term": "kills",
+   "count": 6
+  },
+  {
+   "term": "home",
+   "count": 5
+  },
+  {
+   "term": "korean",
+   "count": 5
   },
   {
    "term": "nigeria",
    "count": 5
   },
   {
-   "term": "least",
-   "count": 5
-  },
-  {
-   "term": "ukraine",
-   "count": 5
-  },
-  {
-   "term": "hezbollah",
-   "count": 5
-  },
-  {
-   "term": "airport",
-   "count": 5
-  },
-  {
-   "term": "beirut",
-   "count": 5
-  },
-  {
-   "term": "cuba",
-   "count": 5
-  },
-  {
-   "term": "days",
+   "term": "paraguay",
    "count": 5
   },
   {
    "term": "orange",
-   "count": 5
-  },
-  {
-   "term": "alert",
-   "count": 5
-  },
-  {
-   "term": "japan",
    "count": 5
   },
   {
@@ -86,23 +82,23 @@
    "count": 4
   },
   {
-   "term": "dead",
+   "term": "hits",
    "count": 4
   },
   {
-   "term": "trump",
+   "term": "tech",
    "count": 4
   },
   {
-   "term": "school",
+   "term": "roads",
    "count": 4
   },
   {
-   "term": "block",
+   "term": "airport",
    "count": 4
   },
   {
-   "term": "women",
+   "term": "flights",
    "count": 4
   },
   {
@@ -110,22 +106,38 @@
    "count": 4
   },
   {
-   "term": "yemen",
+   "term": "block",
    "count": 4
   },
   {
-   "term": "lawmakers",
+   "term": "targeted",
    "count": 4
   },
   {
-   "term": "bangladesh",
+   "term": "staff",
+   "count": 4
+  },
+  {
+   "term": "russian",
    "count": 4
   }
  ],
  "entities": [
   {
+   "name": "Israel",
+   "count": 13
+  },
+  {
+   "name": "Beirut",
+   "count": 12
+  },
+  {
    "name": "Christmas",
-   "count": 9
+   "count": 10
+  },
+  {
+   "name": "Hezbollah",
+   "count": 10
   },
   {
    "name": "China",
@@ -133,30 +145,14 @@
   },
   {
    "name": "Alaska",
-   "count": 7
-  },
-  {
-   "name": "Israel",
-   "count": 6
+   "count": 8
   },
   {
    "name": "Nigeria",
    "count": 5
   },
   {
-   "name": "Ukraine",
-   "count": 5
-  },
-  {
-   "name": "Hezbollah",
-   "count": 5
-  },
-  {
-   "name": "Beirut",
-   "count": 5
-  },
-  {
-   "name": "Christmas Day",
+   "name": "Paraguay",
    "count": 5
   },
   {
@@ -164,27 +160,11 @@
    "count": 5
   },
   {
-   "name": "Japan",
-   "count": 5
-  },
-  {
    "name": "Hong Kong",
    "count": 5
   },
   {
-   "name": "Yemen",
-   "count": 4
-  },
-  {
    "name": "Cuba",
-   "count": 4
-  },
-  {
-   "name": "Bangladesh",
-   "count": 4
-  },
-  {
-   "name": "Ucrania",
    "count": 4
   },
   {
@@ -196,27 +176,47 @@
    "count": 3
   },
   {
-   "name": "Ask HN",
+   "name": "France",
    "count": 3
   },
   {
-   "name": "Palestinian",
+   "name": "North Korean",
    "count": 3
   },
   {
-   "name": "Russia",
+   "name": "Lebanon",
    "count": 3
   },
   {
-   "name": "Riyadh",
+   "name": "Poland",
    "count": 3
   },
   {
-   "name": "Trump",
+   "name": "Russian",
    "count": 3
   },
   {
-   "name": "Houthi",
+   "name": "Mexico",
+   "count": 3
+  },
+  {
+   "name": "Indonesia",
+   "count": 3
+  },
+  {
+   "name": "Hamas",
+   "count": 3
+  },
+  {
+   "name": "Hezbolá",
+   "count": 3
+  },
+  {
+   "name": "Medellín",
+   "count": 3
+  },
+  {
+   "name": "Japan",
    "count": 3
   }
  ]
