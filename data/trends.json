@@ -1,20 +1,24 @@
 {
- "updated": "2026-12-27T22:56:56.614245+00:00",
+ "updated": "2026-12-28T02:54:30.002128+00:00",
  "terms": [
   {
    "term": "trump",
-   "count": 16
-  },
-  {
-   "term": "cuba",
-   "count": 11
-  },
-  {
-   "term": "israel",
-   "count": 10
+   "count": 19
   },
   {
    "term": "christmas",
+   "count": 10
+  },
+  {
+   "term": "china",
+   "count": 10
+  },
+  {
+   "term": "cuba",
+   "count": 10
+  },
+  {
+   "term": "alaska",
    "count": 8
   },
   {
@@ -22,19 +26,23 @@
    "count": 7
   },
   {
-   "term": "china",
+   "term": "chip",
+   "count": 7
+  },
+  {
+   "term": "beirut",
+   "count": 7
+  },
+  {
+   "term": "serbia",
    "count": 6
   },
   {
-   "term": "year",
+   "term": "hong",
    "count": 6
   },
   {
-   "term": "ethiopia",
-   "count": 6
-  },
-  {
-   "term": "hezbollah",
+   "term": "kong",
    "count": 6
   },
   {
@@ -42,15 +50,19 @@
    "count": 5
   },
   {
-   "term": "attack",
+   "term": "three",
    "count": 5
   },
   {
-   "term": "declares",
+   "term": "bill",
    "count": 5
   },
   {
-   "term": "serbia",
+   "term": "social",
+   "count": 5
+  },
+  {
+   "term": "third",
    "count": 5
   },
   {
@@ -58,35 +70,15 @@
    "count": 5
   },
   {
-   "term": "election",
+   "term": "sign",
    "count": 5
   },
   {
-   "term": "launch",
+   "term": "israel",
    "count": 5
   },
   {
-   "term": "protests",
-   "count": 5
-  },
-  {
-   "term": "eisenkot",
-   "count": 5
-  },
-  {
-   "term": "chinese",
-   "count": 5
-  },
-  {
-   "term": "deals",
-   "count": 4
-  },
-  {
-   "term": "cases",
-   "count": 4
-  },
-  {
-   "term": "attacks",
+   "term": "least",
    "count": 4
   },
   {
@@ -94,77 +86,85 @@
    "count": 4
   },
   {
-   "term": "student",
+   "term": "ahead",
    "count": 4
   },
   {
-   "term": "alleged",
+   "term": "deals",
    "count": 4
   },
   {
-   "term": "tensions",
+   "term": "year",
    "count": 4
   },
   {
-   "term": "lebanon",
+   "term": "sales",
    "count": 4
   },
   {
-   "term": "alaska",
+   "term": "chips",
    "count": 4
   },
   {
-   "term": "iran",
+   "term": "explosions",
    "count": 4
   },
   {
-   "term": "police",
+   "term": "suburbs",
+   "count": 4
+  },
+  {
+   "term": "bangladesh",
+   "count": 4
+  },
+  {
+   "term": "sheikh",
    "count": 4
   }
  ],
  "entities": [
   {
    "name": "Trump",
-   "count": 14
+   "count": 16
   },
   {
    "name": "Cuba",
-   "count": 11
-  },
-  {
-   "name": "Israel",
-   "count": 8
-  },
-  {
-   "name": "Ethiopia",
-   "count": 6
-  },
-  {
-   "name": "Hezbollah",
-   "count": 6
-  },
-  {
-   "name": "Serbia",
-   "count": 5
-  },
-  {
-   "name": "Eisenkot",
-   "count": 5
+   "count": 10
   },
   {
    "name": "China",
-   "count": 5
-  },
-  {
-   "name": "Chinese",
-   "count": 5
-  },
-  {
-   "name": "Lebanon",
-   "count": 4
+   "count": 8
   },
   {
    "name": "Alaska",
+   "count": 8
+  },
+  {
+   "name": "Beirut",
+   "count": 7
+  },
+  {
+   "name": "Serbia",
+   "count": 6
+  },
+  {
+   "name": "Hong Kong",
+   "count": 6
+  },
+  {
+   "name": "Three",
+   "count": 5
+  },
+  {
+   "name": "Bangladesh",
+   "count": 4
+  },
+  {
+   "name": "Sheikh Hasina",
+   "count": 4
+  },
+  {
+   "name": "Lebanon",
    "count": 4
   },
   {
@@ -172,19 +172,35 @@
    "count": 4
   },
   {
-   "name": "Hong Kong",
+   "name": "Hezbollah",
    "count": 4
+  },
+  {
+   "name": "Israel",
+   "count": 4
+  },
+  {
+   "name": "Cameroon",
+   "count": 3
   },
   {
    "name": "Best After",
    "count": 3
   },
   {
-   "name": "Ebola",
+   "name": "India",
    "count": 3
   },
   {
-   "name": "Nepal",
+   "name": "Saicic",
+   "count": 3
+  },
+  {
+   "name": "Ecuador",
+   "count": 3
+  },
+  {
+   "name": "Gaza",
    "count": 3
   },
   {
@@ -192,31 +208,15 @@
    "count": 3
   },
   {
+   "name": "Eisenkot",
+   "count": 3
+  },
+  {
+   "name": "Chinese",
+   "count": 3
+  },
+  {
    "name": "Bose",
-   "count": 2
-  },
-  {
-   "name": "Beats",
-   "count": 2
-  },
-  {
-   "name": "Greece",
-   "count": 2
-  },
-  {
-   "name": "Republicans",
-   "count": 2
-  },
-  {
-   "name": "Vodafone",
-   "count": 2
-  },
-  {
-   "name": "Windows",
-   "count": 2
-  },
-  {
-   "name": "Disrupt Startup Battlefield",
    "count": 2
   }
  ]
