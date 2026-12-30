@@ -1,103 +1,202 @@
 {
- "updated": "2026-12-30T09:28:43.896523+00:00",
- "total": 115,
+ "updated": "2026-12-30T17:44:21.279494+00:00",
+ "total": 102,
  "countries": [
+  {
+   "name": "United States",
+   "es": "Estados Unidos",
+   "lat": 39.8,
+   "lon": -98.6,
+   "count": 17,
+   "items": [
+    {
+     "title": "Cuba’s president vows defiance against Trump administration pressure and casts doubt on US reason for attack – live",
+     "link": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
+     "source": "World news | The Guardian",
+     "image": "https://i.guim.co.uk/img/media/e10b4fb3f333a8b7f0fe711e6f1740ce154de381/230_0_3333_2667/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=a20e8b6c8d522b82daf84adf895b1b29",
+     "ts": 1798651046000,
+     "beat": "actualidad",
+     "beatName": "Actualidad Global"
+    },
+    {
+     "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+     "link": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/45e9/live/1750e620-0471-11f2-922a-7dfd0ce134df.jpg",
+     "ts": 1798650281000,
+     "beat": "actualidad",
+     "beatName": "Actualidad Global"
+    },
+    {
+     "title": "Cuban president says US claims of drone threat ‘completely ridiculous’",
+     "link": "https://www.aljazeera.com/news/2026/12/30/cuban-president-says-us-claims-of-drone-threat-completely-ridiculous?traffic_source=rss",
+     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+     "image": "",
+     "ts": 1798649875000,
+     "beat": "actualidad",
+     "beatName": "Actualidad Global"
+    },
+    {
+     "title": "Cuban president says US claims of drone threat ‘completely ridiculous’",
+     "link": "https://www.aljazeera.com/news/2026/12/30/cuban-president-says-us-claims-of-drone-threat-completely-ridiculous?traffic_source=rss",
+     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+     "image": "",
+     "ts": 1798649875000,
+     "beat": "medio_oriente",
+     "beatName": "Medio Oriente"
+    },
+    {
+     "title": "Cuban Artists Respond to US Bombing, US Pavilion Stranded at Venice Biennale, and More: Morning Links for December 30, 2026",
+     "link": "https://www.artnews.com/art-news/news/cuban-artists-respond-us-bombing-alma-allen-morning-links-1234811967/",
+     "source": "ARTnews.com",
+     "image": "",
+     "ts": 1798649692000,
+     "beat": "arte",
+     "beatName": "Arte · Cultura · Educación"
+    },
+    {
+     "title": "Sheinbaum niega que Cuba representara una amenaza para EE.UU. antes del ataque militar",
+     "link": "https://ensegundos.com.pa/2026/12/30/sheinbaum-niega-que-cuba-representara-una-amenaza-para-ee-uu-antes-del-ataque-militar/?utm_source=rss&utm_medium=rss&utm_campaign=sheinbaum-niega-que-cuba-representara-una-amenaza-para-ee-uu-antes-del-ataque-militar",
+     "source": "En Segundos Panama",
+     "image": "",
+     "ts": 1798649579000,
+     "beat": "panama_latam",
+     "beatName": "Panamá · LatAm"
+    },
+    {
+     "title": "Switzerland offers to negotiate US-Cuba crisis as European criticism grows",
+     "link": "https://www.aljazeera.com/news/2026/12/30/switzerland-offers-to-negotiate-us-cuba-crisis-as-european-criticism-grows?traffic_source=rss",
+     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+     "image": "",
+     "ts": 1798649497000,
+     "beat": "actualidad",
+     "beatName": "Actualidad Global"
+    },
+    {
+     "title": "Switzerland offers to negotiate US-Cuba crisis as European criticism grows",
+     "link": "https://www.aljazeera.com/news/2026/12/30/switzerland-offers-to-negotiate-us-cuba-crisis-as-european-criticism-grows?traffic_source=rss",
+     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+     "image": "",
+     "ts": 1798649497000,
+     "beat": "medio_oriente",
+     "beatName": "Medio Oriente"
+    },
+    {
+     "title": "Badenoch and Farage criticised for silence over US attack on Cuba",
+     "link": "https://www.theguardian.com/politics/2026/dec/30/badenoch-farage-criticised-for-silence-us-attack-on-cuba",
+     "source": "World news | The Guardian",
+     "image": "https://i.guim.co.uk/img/media/66d95439eb583b9dbfca50c1a75684f185a8443f/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=489c87e088e606e5c864f9a55a348a79",
+     "ts": 1798648487000,
+     "beat": "actualidad",
+     "beatName": "Actualidad Global"
+    },
+    {
+     "title": "Díaz-Canel asegura que Cuba no va  “plegarse y rendirse o arrodillarse” ante Estados Unidos",
+     "link": "https://elpais.com/america/2026-12-30/diaz-canel-asegura-que-cuba-no-va-plegarse-y-rendirse-o-arrodillarse-ante-estados-unidos.html",
+     "source": "EL PAÍS Edición América: el periódico global",
+     "image": "https://imagenes.elpais.com/resizer/v2/MM3KSYA7YVG3HOOCS6QVDA64H4.jpg?auth=08f6172a7f2bb4c8d2dd48381762d7ab4c732fc761584f9baa44153a54d0f932",
+     "ts": 1798644636000,
+     "beat": "panama_latam",
+     "beatName": "Panamá · LatAm"
+    }
+   ]
+  },
   {
    "name": "Cuba",
    "es": "Cuba",
    "lat": 21.5,
    "lon": -77.8,
-   "count": 20,
+   "count": 16,
    "items": [
     {
-     "title": "Trump claims Rubio held ‘good talks’ with Cuba as world warns against fresh strikes – live updates",
+     "title": "Analysis: Rubio and Vance navigate 2028 tightrope after Cuba attack",
+     "link": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b6da/live/06b49130-046d-11f2-bf77-69cfcc2b6d8b.jpg",
+     "ts": 1798652151000,
+     "beat": "actualidad",
+     "beatName": "Actualidad Global"
+    },
+    {
+     "title": "Cuba’s president vows defiance against Trump administration pressure and casts doubt on US reason for attack – live",
      "link": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
      "source": "World news | The Guardian",
-     "image": "https://i.guim.co.uk/img/media/aa348308bf2f8cbbed9230d34d3b5d5d6256edf5/1820_777_5190_4152/master/5190.jpg?width=140&quality=85&auto=format&fit=max&s=149ce55087f8c3f9bed087e4a3480108",
-     "ts": 1798621468000,
+     "image": "https://i.guim.co.uk/img/media/e10b4fb3f333a8b7f0fe711e6f1740ce154de381/230_0_3333_2667/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=a20e8b6c8d522b82daf84adf895b1b29",
+     "ts": 1798651046000,
      "beat": "actualidad",
      "beatName": "Actualidad Global"
     },
     {
-     "title": "Why US should look before it leaps into Cuba quagmire",
-     "link": "https://www.scmp.com/opinion/world-opinion/article/3379687/why-us-should-look-it-leaps-cuba-quagmire",
-     "source": "News - South China Morning Post",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/29/066b63c6-de50-4ae2-a443-1d1a6df406ed_c12fa441.jpg?itok=zKw3c8bb&v=1798538272",
-     "ts": 1798619407000,
-     "beat": "china",
-     "beatName": "China"
-    },
-    {
-     "title": "Trump’s ‘fever dream’ of making Cuba a second Venezuela will fail, experts say",
-     "link": "https://www.theguardian.com/world/2026/dec/30/donald-trump-fever-dream-cuba-former-latin-america-expert",
-     "source": "World news | The Guardian",
-     "image": "https://i.guim.co.uk/img/media/91bd0334fe780f46d8e4dcfbf9db5a2fae04b42e/399_0_4001_3200/master/4001.jpg?width=140&quality=85&auto=format&fit=max&s=23475913cbb546082e667768ded0ca65",
-     "ts": 1798617613000,
-     "beat": "actualidad",
-     "beatName": "Actualidad Global"
-    },
-    {
-     "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
-     "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d90b/live/986bc090-042b-11f2-b462-6bbda1ac84cb.jpg",
-     "ts": 1798616068000,
-     "beat": "actualidad",
-     "beatName": "Actualidad Global"
-    },
-    {
-     "title": "Trump se envuelve en el abrazo de la ultraderecha latinoamericana tras su criticado ataque contra Cuba",
-     "link": "https://elpais.com/us/2026-12-30/trump-se-envuelve-en-el-abrazo-de-la-ultraderecha-latinoamericana-tras-su-ataque-contra-cuba.html",
-     "source": "EL PAÍS Edición América: el periódico global",
-     "image": "https://imagenes.elpais.com/resizer/v2/LN7UQNL33VGPDJUCRWQ2KBYMWU.jpg?auth=dccfb0094bad2d5b1f30e1cb8eb5b551ddb686761d19720a56a01d1069dd7245",
-     "ts": 1798613500000,
+     "title": "Sheinbaum niega que Cuba representara una amenaza para EE.UU. antes del ataque militar",
+     "link": "https://ensegundos.com.pa/2026/12/30/sheinbaum-niega-que-cuba-representara-una-amenaza-para-ee-uu-antes-del-ataque-militar/?utm_source=rss&utm_medium=rss&utm_campaign=sheinbaum-niega-que-cuba-representara-una-amenaza-para-ee-uu-antes-del-ataque-militar",
+     "source": "En Segundos Panama",
+     "image": "",
+     "ts": 1798649579000,
      "beat": "panama_latam",
      "beatName": "Panamá · LatAm"
     },
     {
-     "title": "Trump’s Cuba strike tests tariff-wary Southeast Asia after Venezuela and Iran",
-     "link": "https://www.scmp.com/week-asia/politics/article/3379788/trumps-cuba-strike-tests-tariff-wary-southeast-asia-after-venezuela-and-iran",
-     "source": "News - South China Morning Post",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/30/b75cf391-f677-4307-8781-cf658679792a_1e8579a1.jpg?itok=jo_GB-be&v=1798613496",
-     "ts": 1798613499000,
-     "beat": "china",
-     "beatName": "China"
-    },
-    {
-     "title": "After Cuba, North Korea’s nuclear ‘renewal’ raises US deterrence doubts",
-     "link": "https://www.scmp.com/week-asia/politics/article/3379784/after-cuba-north-koreas-nuclear-renewal-raises-us-deterrence-doubts",
-     "source": "News - South China Morning Post",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/30/1c97fd9e-cf34-4b92-8fae-960701728c13_8c5d7f89.jpg?itok=YAwdsqsS&v=1798611365",
-     "ts": 1798611757000,
-     "beat": "china",
-     "beatName": "China"
-    },
-    {
-     "title": "Cuba’s power players: who’s who on the communist-run island",
-     "link": "https://www.scmp.com/news/world/americas/article/3379779/cubas-power-players-whos-who-communist-run-island",
-     "source": "News - South China Morning Post",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/30/9e8ca575-3dff-4b04-be90-cb725d7fc7b4_fd1411f0.jpg?itok=c4VxeOmm&v=1798608908",
-     "ts": 1798608909000,
-     "beat": "china",
-     "beatName": "China"
-    },
-    {
-     "title": "US strikes Cuba live: Trump says Rubio holding talks with Cuban leaders",
-     "link": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders?traffic_source=rss",
+     "title": "Switzerland offers to negotiate US-Cuba crisis as European criticism grows",
+     "link": "https://www.aljazeera.com/news/2026/12/30/switzerland-offers-to-negotiate-us-cuba-crisis-as-european-criticism-grows?traffic_source=rss",
      "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
      "image": "",
-     "ts": 1798608600000,
+     "ts": 1798649497000,
+     "beat": "actualidad",
+     "beatName": "Actualidad Global"
+    },
+    {
+     "title": "Switzerland offers to negotiate US-Cuba crisis as European criticism grows",
+     "link": "https://www.aljazeera.com/news/2026/12/30/switzerland-offers-to-negotiate-us-cuba-crisis-as-european-criticism-grows?traffic_source=rss",
+     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+     "image": "",
+     "ts": 1798649497000,
      "beat": "medio_oriente",
      "beatName": "Medio Oriente"
     },
     {
-     "title": "Corea del Norte acusa a Estados Unidos de violar la soberanía de Cuba",
-     "link": "https://www.dw.com/es/corea-del-norte-acusa-a-estados-unidos-de-violar-la-soberanía-de-cuba/a-80318107?maca=spa-rss-sp-all-1122-rdf",
-     "source": "Deutsche Welle: DW.COM Spanish",
-     "image": "",
-     "ts": 1798602120000,
+     "title": "Badenoch and Farage criticised for silence over US attack on Cuba",
+     "link": "https://www.theguardian.com/politics/2026/dec/30/badenoch-farage-criticised-for-silence-us-attack-on-cuba",
+     "source": "World news | The Guardian",
+     "image": "https://i.guim.co.uk/img/media/66d95439eb583b9dbfca50c1a75684f185a8443f/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=489c87e088e606e5c864f9a55a348a79",
+     "ts": 1798648487000,
+     "beat": "actualidad",
+     "beatName": "Actualidad Global"
+    },
+    {
+     "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
+     "link": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f90/live/0e086dd0-0468-11f2-bf77-69cfcc2b6d8b.jpg",
+     "ts": 1798647132000,
+     "beat": "actualidad",
+     "beatName": "Actualidad Global"
+    },
+    {
+     "title": "Videoanálisis | Cuba: la brecha generacional que divide al exilio cubano en Miami",
+     "link": "https://elpais.com/us/2026-12-30/videoanalisis-cuba-la-brecha-generacional-que-divide-al-exilio-cubano-en-miami.html",
+     "source": "EL PAÍS Edición América: el periódico global",
+     "image": "https://imagenes.elpais.com/resizer/v2/LBDT3RLFYJBMTNWY3G2U6462ZI.jpg?auth=814e04173091643229345e17144fde6d9b3c3f4b9f82766e75e2b6ab75887234",
+     "ts": 1798646151000,
      "beat": "panama_latam",
      "beatName": "Panamá · LatAm"
+    },
+    {
+     "title": "Díaz-Canel asegura que Cuba no va  “plegarse y rendirse o arrodillarse” ante Estados Unidos",
+     "link": "https://elpais.com/america/2026-12-30/diaz-canel-asegura-que-cuba-no-va-plegarse-y-rendirse-o-arrodillarse-ante-estados-unidos.html",
+     "source": "EL PAÍS Edición América: el periódico global",
+     "image": "https://imagenes.elpais.com/resizer/v2/MM3KSYA7YVG3HOOCS6QVDA64H4.jpg?auth=08f6172a7f2bb4c8d2dd48381762d7ab4c732fc761584f9baa44153a54d0f932",
+     "ts": 1798644636000,
+     "beat": "panama_latam",
+     "beatName": "Panamá · LatAm"
+    },
+    {
+     "title": "Germany questions legality of US strikes on Cuba",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/germany-questions-legality-of-us-strikes-on-cuba?traffic_source=rss",
+     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+     "image": "",
+     "ts": 1798642932000,
+     "beat": "medio_oriente",
+     "beatName": "Medio Oriente"
     }
    ]
   },
@@ -106,8 +205,89 @@
    "es": "China",
    "lat": 35.9,
    "lon": 104.2,
-   "count": 20,
+   "count": 10,
    "items": [
+    {
+     "title": "Panamá mantiene vigilancia epidemiológica ante alerta por MERS tras tres casos en China",
+     "link": "https://ensegundos.com.pa/2026/12/30/panama-mantiene-vigilancia-epidemiologica-ante-alerta-por-mers-tras-tres-casos-en-china/?utm_source=rss&utm_medium=rss&utm_campaign=panama-mantiene-vigilancia-epidemiologica-ante-alerta-por-mers-tras-tres-casos-en-china",
+     "source": "En Segundos Panama",
+     "image": "https://ensegundos.com.pa/wp-content/uploads/2026/12/MERS-CoV-ens-02.jpg",
+     "ts": 1798651810000,
+     "beat": "panama_latam",
+     "beatName": "Panamá · LatAm"
+    },
+    {
+     "title": "Hong Kong student hostel complaints soar tenfold as alert raised over law loophole",
+     "link": "https://www.scmp.com/news/hong-kong/education/article/3379852/hong-kong-student-hostel-complaints-soar-10-fold-alert-raised-over-law-loophole",
+     "source": "News - South China Morning Post",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/30/610fd302-1f66-48b0-875d-a83c2e3b5057_94314f0d.jpg?itok=MhIj_MQ8&v=1798636705",
+     "ts": 1798636817000,
+     "beat": "china",
+     "beatName": "China"
+    },
+    {
+     "title": "Helicopter rescue ‘not an on-demand, free service’, Hong Kong warns after post",
+     "link": "https://www.scmp.com/news/hong-kong/society/article/3379850/helicopter-rescue-not-demand-free-service-hong-kong-warns-after-post",
+     "source": "News - South China Morning Post",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/30/bada3f41-c949-463c-b464-94830cd0f7fb_5937e570.jpg?itok=jiY9B95M&v=1798635362",
+     "ts": 1798636249000,
+     "beat": "china",
+     "beatName": "China"
+    },
+    {
+     "title": "China and Japan locked in stand-off over Osaka, Chongqing consular appointments",
+     "link": "https://www.scmp.com/news/china/diplomacy/article/3379843/china-and-japan-locked-stand-over-osaka-chongqing-consular-appointments",
+     "source": "News - South China Morning Post",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/30/cd2f8106-1dac-496d-8b83-43d63d3d3091_4987fec2.jpg?itok=wuhiZHSQ&v=1798631524",
+     "ts": 1798631534000,
+     "beat": "china",
+     "beatName": "China"
+    },
+    {
+     "title": "How Etihad’s code-share deal could help China’s C919 jet build its international profile",
+     "link": "https://www.scmp.com/economy/china-economy/article/3379811/how-etihads-code-share-deal-could-help-chinas-c919-jet-build-its-international-profile",
+     "source": "News - South China Morning Post",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/30/b9b70baa-9414-4b2c-aa71-3d0c238e9ce9_6a90a6a1.jpg?itok=RwAxRs5e&v=1798620362",
+     "ts": 1798628409000,
+     "beat": "china",
+     "beatName": "China"
+    },
+    {
+     "title": "Hong Kong, Myanmar vow closer law enforcement ties to fight cross-border scams",
+     "link": "https://www.scmp.com/news/hong-kong/politics/article/3379838/hong-kong-myanmar-vow-closer-law-enforcement-ties-fight-cross-border-scams",
+     "source": "News - South China Morning Post",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/30/e15ab798-9257-4131-a94b-45c9f584a552_b0d762fa.jpg?itok=RCRpo6Qw&v=1798627989",
+     "ts": 1798627993000,
+     "beat": "china",
+     "beatName": "China"
+    },
+    {
+     "title": "In Hong Kong for New Year’s Eve? A guide to fireworks, drones, roads and travel",
+     "link": "https://www.scmp.com/news/hong-kong/society/article/3379823/hong-kong-new-years-eve-guide-fireworks-drones-roads-and-travel",
+     "source": "News - South China Morning Post",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/30/1664614f-8074-41bc-bdf8-b45061f1eb82_8c43e2ca.jpg?itok=JfA6z68v&v=1798623128",
+     "ts": 1798625141000,
+     "beat": "china",
+     "beatName": "China"
+    },
+    {
+     "title": "China’s top 5 archaeology finds of 2026: from Terracotta armour to Great Wall risks and AI",
+     "link": "https://www.scmp.com/news/people-culture/trending-china/article/3379836/chinas-top-5-archaeology-finds-2026-terracotta-armour-great-wall-risks-and-ai",
+     "source": "News - South China Morning Post",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/30/ab11f9e8-11a2-456a-b3c9-625ddbf1bf5c_bea0f356.jpg?itok=QOKu9Y5n&v=1798625021",
+     "ts": 1798625021000,
+     "beat": "china",
+     "beatName": "China"
+    },
+    {
+     "title": "Touchdown in Antarctica for China’s Y-12E fixed-wing transport aircraft",
+     "link": "https://www.scmp.com/news/china/science/article/3379828/touchdown-antarctica-chinas-y-12e-fixed-wing-transport-aircraft",
+     "source": "News - South China Morning Post",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/30/4f423bb3-9863-4257-ae30-b7cdb190e3ab_def18fe3.jpg?itok=FhMaYd3G&v=1798624005",
+     "ts": 1798624926000,
+     "beat": "china",
+     "beatName": "China"
+    },
     {
      "title": "Did a year of higher fees and a new drug regulator help Hong Kong patients?",
      "link": "https://www.scmp.com/news/hong-kong/health-environment/article/3379794/did-year-higher-fees-and-new-drug-regulator-help-hong-kong-patients",
@@ -116,249 +296,285 @@
      "ts": 1798621214000,
      "beat": "china",
      "beatName": "China"
-    },
-    {
-     "title": "China eyes AI breakthrough in chip design, but US models remain crucial to progress",
-     "link": "https://www.scmp.com/tech/tech-war/article/3379765/china-eyes-ai-breakthrough-chip-design-us-models-remain-crucial-progress",
-     "source": "News - South China Morning Post",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/30/b335204e-8fff-443f-96e3-fdc4a662fe20_4b504c3f.jpg?itok=1JN2zWU6&v=1798604807",
-     "ts": 1798621209000,
-     "beat": "china",
-     "beatName": "China"
-    },
-    {
-     "title": "Hong Kong rolls out new visa for non-locals to attend full-time training courses",
-     "link": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3379807/hong-kong-rolls-out-new-visa-non-locals-attend-full-time-training-courses",
-     "source": "News - South China Morning Post",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/30/31d84eeb-8da9-4c25-822a-cc0ae9378b38_c94532e0.jpg?itok=vOogQezR&v=1798618935",
-     "ts": 1798618941000,
-     "beat": "china",
-     "beatName": "China"
-    },
-    {
-     "title": "Dune to show in China after premiere cancelled over Dalai Lama row",
-     "link": "https://www.aljazeera.com/news/2026/12/30/dune-to-show-in-china-after-premiere-cancelled-over-dalai-lama-row?traffic_source=rss",
-     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-     "image": "",
-     "ts": 1798618057000,
-     "beat": "actualidad",
-     "beatName": "Actualidad Global"
-    },
-    {
-     "title": "Dune to show in China after premiere cancelled over Dalai Lama row",
-     "link": "https://www.aljazeera.com/news/2026/12/30/dune-to-show-in-china-after-premiere-cancelled-over-dalai-lama-row?traffic_source=rss",
-     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-     "image": "",
-     "ts": 1798618057000,
-     "beat": "medio_oriente",
-     "beatName": "Medio Oriente"
-    },
-    {
-     "title": "China’s ‘super X-ray machine’; experts combine 10,000 laser beams: 7 science highlights",
-     "link": "https://www.scmp.com/news/china/science/article/3379793/chinas-super-x-ray-machine-experts-combine-10000-laser-beams-7-science-highlights",
-     "source": "News - South China Morning Post",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/30/5b4dc162-4c88-4eda-97cc-1a8d4ba7abf2_0255db51.jpg?itok=vHFTlK48&v=1798614704",
-     "ts": 1798615808000,
-     "beat": "china",
-     "beatName": "China"
-    },
-    {
-     "title": "‘AI vs AI’: Hong Kong plans cyber defence trials as financial security threats grow",
-     "link": "https://www.scmp.com/business/banking-finance/article/3379776/ai-vs-ai-hong-kong-plans-cyber-defence-trials-financial-security-threats-grow",
-     "source": "News - South China Morning Post",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/30/44c106d8-bc78-416d-8fd3-0fce268eadd9_ebce2ef1.jpg?itok=BONNgaWH&v=1798608688",
-     "ts": 1798614008000,
-     "beat": "china",
-     "beatName": "China"
-    },
-    {
-     "title": "China races to contain widening AI cyberattacks as businesses struggle to keep pace",
-     "link": "https://www.scmp.com/tech/policy/article/3379785/china-races-contain-widening-ai-cyberattacks-businesses-struggle-keep-pace",
-     "source": "News - South China Morning Post",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/30/34a44e4d-af82-4d8b-973e-7d1c55c52671_494f648d.jpg?itok=Bc2BZ14K&v=1798612647",
-     "ts": 1798614007000,
-     "beat": "china",
-     "beatName": "China"
-    },
-    {
-     "title": "China’s cooling price wars",
-     "link": "https://www.scmp.com/plus/economy/china-economy/article/3379787/chinas-cooling-price-wars",
-     "source": "News - South China Morning Post",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/30/c1dc72c0-12b9-46a2-a2d5-e319cb9f7ecc_ec676936.jpg?itok=dMo118Ib&v=1798613240",
-     "ts": 1798613428000,
-     "beat": "china",
-     "beatName": "China"
-    },
-    {
-     "title": "22 months in, China’s shipbuilding power fuels fast-track Type 004 aircraft carrier",
-     "link": "https://www.scmp.com/news/china/military/article/3379763/22-months-chinas-shipbuilding-power-fuels-fast-track-type-004-aircraft-carrier",
-     "source": "News - South China Morning Post",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/30/0c7a3a3b-58e1-4aa3-bd42-272d7d95206c_48f7ca61.jpg?itok=PPABPhMX&v=1798604296",
-     "ts": 1798610412000,
-     "beat": "china",
-     "beatName": "China"
     }
    ]
   },
   {
-   "name": "United States",
-   "es": "Estados Unidos",
-   "lat": 39.8,
-   "lon": -98.6,
-   "count": 19,
+   "name": "Israel",
+   "es": "Israel",
+   "lat": 31.0,
+   "lon": 34.9,
+   "count": 7,
    "items": [
     {
-     "title": "Philippines’ US$1.85 billion World Bank lifeline: will it boost growth?",
-     "link": "https://www.scmp.com/week-asia/economics/article/3379802/philippines-us185-billion-world-bank-lifeline-will-it-boost-growth",
-     "source": "News - South China Morning Post",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/30/983aab9b-e3be-4b4e-8664-b7f231c9f481_98253fa8.jpg?itok=ajqFTxoZ&v=1798617717",
-     "ts": 1798622088000,
-     "beat": "china",
-     "beatName": "China"
-    },
-    {
-     "title": "Turkey's Russian S-400s out of country, clearing way for US F-35 deal",
-     "link": "https://www.dw.com/en/turkey-s-russian-s-400s-out-of-country-clearing-way-for-us-f-35-deal/a-80318841?maca=en-rss-en-all-1573-rdf",
-     "source": "Deutsche Welle",
+     "title": "Irán afirma que Israel estuvo detrás del asesinato de dos científicos",
+     "link": "https://www.dw.com/es/irán-afirma-que-israel-estuvo-detrás-del-asesinato-de-dos-científicos/a-80322882?maca=spa-rss-sp-all-1122-rdf",
+     "source": "Deutsche Welle: DW.COM Spanish",
      "image": "",
-     "ts": 1798621260000,
-     "beat": "actualidad",
-     "beatName": "Actualidad Global"
+     "ts": 1798648380000,
+     "beat": "panama_latam",
+     "beatName": "Panamá · LatAm"
     },
     {
-     "title": "China eyes AI breakthrough in chip design, but US models remain crucial to progress",
-     "link": "https://www.scmp.com/tech/tech-war/article/3379765/china-eyes-ai-breakthrough-chip-design-us-models-remain-crucial-progress",
-     "source": "News - South China Morning Post",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/30/b335204e-8fff-443f-96e3-fdc4a662fe20_4b504c3f.jpg?itok=1JN2zWU6&v=1798604807",
-     "ts": 1798621209000,
-     "beat": "china",
-     "beatName": "China"
-    },
-    {
-     "title": "Why US should look before it leaps into Cuba quagmire",
-     "link": "https://www.scmp.com/opinion/world-opinion/article/3379687/why-us-should-look-it-leaps-cuba-quagmire",
-     "source": "News - South China Morning Post",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/29/066b63c6-de50-4ae2-a443-1d1a6df406ed_c12fa441.jpg?itok=zKw3c8bb&v=1798538272",
-     "ts": 1798619407000,
-     "beat": "china",
-     "beatName": "China"
-    },
-    {
-     "title": "US mother arrested for leaving baby alone in car while shopping",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/us-mother-arrested-for-leaving-baby-alone-in-car-while-shopping?traffic_source=rss",
-     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-     "image": "",
-     "ts": 1798616423000,
-     "beat": "actualidad",
-     "beatName": "Actualidad Global"
-    },
-    {
-     "title": "US mother arrested for leaving baby alone in car while shopping",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/us-mother-arrested-for-leaving-baby-alone-in-car-while-shopping?traffic_source=rss",
-     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-     "image": "",
-     "ts": 1798616423000,
-     "beat": "medio_oriente",
-     "beatName": "Medio Oriente"
-    },
-    {
-     "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
-     "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d90b/live/986bc090-042b-11f2-b462-6bbda1ac84cb.jpg",
-     "ts": 1798616068000,
-     "beat": "actualidad",
-     "beatName": "Actualidad Global"
-    },
-    {
-     "title": "US, Thai authorities ground flights carrying Iranians vacationing in Phuket, Bessent says",
-     "link": "https://www.jpost.com/middle-east/iran-news/article-919766",
+     "title": "MK Feiglin submits bill requiring Israel's prime minister to be Jewish, as defined by Law of Return",
+     "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919850",
      "source": "JPost.com - The Jerusalem Post - All News from the Middle East, Israel, and the Jewish World",
-     "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/747355",
-     "ts": 1798614395000,
+     "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_5197,w_7791/753031",
+     "ts": 1798647689000,
      "beat": "medio_oriente",
      "beatName": "Medio Oriente"
     },
     {
-     "title": "After Cuba, North Korea’s nuclear ‘renewal’ raises US deterrence doubts",
-     "link": "https://www.scmp.com/week-asia/politics/article/3379784/after-cuba-north-koreas-nuclear-renewal-raises-us-deterrence-doubts",
-     "source": "News - South China Morning Post",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/30/1c97fd9e-cf34-4b92-8fae-960701728c13_8c5d7f89.jpg?itok=YAwdsqsS&v=1798611365",
-     "ts": 1798611757000,
-     "beat": "china",
-     "beatName": "China"
+     "title": "Netanyahu accuses Eisenkot, Liberman of lying through formation of non-Jewish majority government",
+     "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919847",
+     "source": "JPost.com - The Jerusalem Post - All News from the Middle East, Israel, and the Jewish World",
+     "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3696,w_5541/753026",
+     "ts": 1798646551000,
+     "beat": "medio_oriente",
+     "beatName": "Medio Oriente"
     },
     {
-     "title": "Taiwanese F-16 fighters collide during training mission in the US",
-     "link": "https://www.scmp.com/news/china/military/article/3379782/taiwanese-f-16-fighters-collide-during-training-mission-us",
+     "title": "Israeli Arab lawmakers complain to Fifa over racist chants at Beitar Jerusalem match",
+     "link": "https://www.theguardian.com/world/2026/dec/30/israel-beitar-jerusalem-chants-fifa-complaint",
+     "source": "Middle East and north Africa | The Guardian",
+     "image": "https://i.guim.co.uk/img/media/092af469d50f31af22fa3c2a49e848ba186c6306/859_0_6830_5464/master/6830.jpg?width=140&quality=85&auto=format&fit=max&s=d06c5e0e158d7149dffa2c6f684dec0b",
+     "ts": 1798641374000,
+     "beat": "medio_oriente",
+     "beatName": "Medio Oriente"
+    },
+    {
+     "title": "Israel returns bodies of six terrorists killed by IDF after approaching buffer zone to Syria",
+     "link": "https://www.jpost.com/israel-news/defense-news/article-919833",
+     "source": "JPost.com - The Jerusalem Post - All News from the Middle East, Israel, and the Jewish World",
+     "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4672,w_7008/752227",
+     "ts": 1798640408000,
+     "beat": "medio_oriente",
+     "beatName": "Medio Oriente"
+    },
+    {
+     "title": "Swiss ambassador to Israel takes helm of diplomacy at critical juncture - interview",
+     "link": "https://www.jpost.com/international/article-919831",
+     "source": "JPost.com - The Jerusalem Post - All News from the Middle East, Israel, and the Jewish World",
+     "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1080,w_1920/753003",
+     "ts": 1798639049000,
+     "beat": "medio_oriente",
+     "beatName": "Medio Oriente"
+    },
+    {
+     "title": "Israel’s Eisenkot staying in hotel as Netanyahu refuses to leave PM’s residence",
+     "link": "https://www.scmp.com/news/world/middle-east/article/3379854/israels-eisenkot-staying-hotel-netanyahu-refuses-leave-pms-residence",
      "source": "News - South China Morning Post",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/30/79c03e8f-0764-478f-b79a-bf263c469d5f_425b5c87.jpg?itok=5yHA0XFW&v=1798610173",
-     "ts": 1798610175000,
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/30/bc95e7f9-067d-4a03-847a-2d14f42391ee_7fb54398.jpg?itok=1qUaIhHf&v=1798637891",
+     "ts": 1798637895000,
      "beat": "china",
      "beatName": "China"
     }
    ]
   },
   {
-   "name": "Palestine",
-   "es": "Palestina",
-   "lat": 31.9,
-   "lon": 35.2,
-   "count": 6,
+   "name": "Russia",
+   "es": "Rusia",
+   "lat": 61.5,
+   "lon": 105.3,
+   "count": 5,
    "items": [
     {
-     "title": "Photos: Freezing rains, sewage worsen Gaza’s displacement camp crisis",
-     "link": "https://www.aljazeera.com/gallery/2026/12/30/photos-freezing-rains-and-sewage-worsen-gazas-displacement-camp-crisis?traffic_source=rss",
-     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-     "image": "",
-     "ts": 1798620962000,
+     "title": "Rusia y Ucrania intercambian 700 prisioneros, mientras intensifican sus ataques antes de la tregua",
+     "link": "https://www.france24.com/es/europa/20261230-rusia-y-ucrania-intercambian-700-prisioneros-mientras-intensifican-sus-ataques-antes-de-la-tregua",
+     "source": "France 24 - Noticias y actualidad internacional en vivo",
+     "image": "https://s.france24.com/media/display/6a73763c-0463-11f2-9cce-dda51d11c6f2/w:1024/p:16x9/FOTO-PORTADA-UCRANIA-INTERCAMBIO-PRISIONEROS-30-DICIEMBRE.jpg",
+     "ts": 1798648212000,
+     "beat": "panama_latam",
+     "beatName": "Panamá · LatAm"
+    },
+    {
+     "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+     "link": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a5e/live/7e0d7a90-043f-11f2-867a-3f6d23f2a099.jpg",
+     "ts": 1798647919000,
      "beat": "actualidad",
      "beatName": "Actualidad Global"
     },
     {
-     "title": "Photos: Freezing rains, sewage worsen Gaza’s displacement camp crisis",
-     "link": "https://www.aljazeera.com/gallery/2026/12/30/photos-freezing-rains-and-sewage-worsen-gazas-displacement-camp-crisis?traffic_source=rss",
-     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-     "image": "",
-     "ts": 1798620962000,
-     "beat": "medio_oriente",
-     "beatName": "Medio Oriente"
+     "title": "Russia and Ukraine swap 350 prisoners from each side despite mutual attacks",
+     "link": "https://www.scmp.com/news/world/europe/article/3379859/russia-and-ukraine-swap-350-prisoners-each-side-despite-mutual-attacks",
+     "source": "News - South China Morning Post",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/30/d5430ae0-1fa6-44c6-a06f-25fd02b43569_797cac12.jpg?itok=oKRrxGuB&v=1798646007",
+     "ts": 1798646011000,
+     "beat": "china",
+     "beatName": "China"
     },
     {
-     "title": "Israel considers 427 new settlement homes in occupied West Bank",
-     "link": "https://www.aljazeera.com/news/2026/12/30/israel-considers-427-new-settlement-homes-in-occupied-west-bank?traffic_source=rss",
+     "title": "Trump habló con Putin y parece querer terminar la guerra en Ucrania",
+     "link": "https://www.dw.com/es/trump-habló-con-putin-y-parece-querer-terminar-la-guerra-en-ucrania/a-80322514?maca=spa-rss-sp-all-1122-rdf",
+     "source": "Deutsche Welle: DW.COM Spanish",
+     "image": "",
+     "ts": 1798645140000,
+     "beat": "panama_latam",
+     "beatName": "Panamá · LatAm"
+    },
+    {
+     "title": "Russia strikes Kyiv, damaging kindergarten ahead of New Year ceasefire",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-russia-strikes-kyiv-kindergarten-ceasefire?traffic_source=rss",
      "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
      "image": "",
-     "ts": 1798617571000,
+     "ts": 1798644695000,
+     "beat": "medio_oriente",
+     "beatName": "Medio Oriente"
+    }
+   ]
+  },
+  {
+   "name": "Ukraine",
+   "es": "Ucrania",
+   "lat": 48.4,
+   "lon": 31.2,
+   "count": 5,
+   "items": [
+    {
+     "title": "Rusia y Ucrania intercambian 700 prisioneros, mientras intensifican sus ataques antes de la tregua",
+     "link": "https://www.france24.com/es/europa/20261230-rusia-y-ucrania-intercambian-700-prisioneros-mientras-intensifican-sus-ataques-antes-de-la-tregua",
+     "source": "France 24 - Noticias y actualidad internacional en vivo",
+     "image": "https://s.france24.com/media/display/6a73763c-0463-11f2-9cce-dda51d11c6f2/w:1024/p:16x9/FOTO-PORTADA-UCRANIA-INTERCAMBIO-PRISIONEROS-30-DICIEMBRE.jpg",
+     "ts": 1798648212000,
+     "beat": "panama_latam",
+     "beatName": "Panamá · LatAm"
+    },
+    {
+     "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+     "link": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a5e/live/7e0d7a90-043f-11f2-867a-3f6d23f2a099.jpg",
+     "ts": 1798647919000,
      "beat": "actualidad",
      "beatName": "Actualidad Global"
     },
     {
-     "title": "Israel considers 427 new settlement homes in occupied West Bank",
-     "link": "https://www.aljazeera.com/news/2026/12/30/israel-considers-427-new-settlement-homes-in-occupied-west-bank?traffic_source=rss",
+     "title": "Russia and Ukraine swap 350 prisoners from each side despite mutual attacks",
+     "link": "https://www.scmp.com/news/world/europe/article/3379859/russia-and-ukraine-swap-350-prisoners-each-side-despite-mutual-attacks",
+     "source": "News - South China Morning Post",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/30/d5430ae0-1fa6-44c6-a06f-25fd02b43569_797cac12.jpg?itok=oKRrxGuB&v=1798646007",
+     "ts": 1798646011000,
+     "beat": "china",
+     "beatName": "China"
+    },
+    {
+     "title": "Trump habló con Putin y parece querer terminar la guerra en Ucrania",
+     "link": "https://www.dw.com/es/trump-habló-con-putin-y-parece-querer-terminar-la-guerra-en-ucrania/a-80322514?maca=spa-rss-sp-all-1122-rdf",
+     "source": "Deutsche Welle: DW.COM Spanish",
+     "image": "",
+     "ts": 1798645140000,
+     "beat": "panama_latam",
+     "beatName": "Panamá · LatAm"
+    },
+    {
+     "title": "Russia strikes Kyiv, damaging kindergarten ahead of New Year ceasefire",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-russia-strikes-kyiv-kindergarten-ceasefire?traffic_source=rss",
      "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
      "image": "",
-     "ts": 1798617571000,
+     "ts": 1798644695000,
+     "beat": "medio_oriente",
+     "beatName": "Medio Oriente"
+    }
+   ]
+  },
+  {
+   "name": "Bolivia",
+   "es": "Bolivia",
+   "lat": -16.3,
+   "lon": -63.6,
+   "count": 3,
+   "items": [
+    {
+     "title": "Por qué la moneda de Bolivia fue la que más se depreció en el mundo en 2026 (y qué revela sobre la economía del país)",
+     "link": "https://www.bbc.com/mundo/articles/cq0mmznynl1lo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Mundo",
+     "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1587/live/f9ba8200-ff12-11f1-aebd-79a7a320d3e1.jpg",
+     "ts": 1798651849000,
+     "beat": "panama_latam",
+     "beatName": "Panamá · LatAm"
+    },
+    {
+     "title": "Qué no le pase a usted/ Así opera la extorsión con la modalidad de falso servicio: un caso en Sucre alerta a las autoridades por fiestas de fin de año",
+     "link": "https://www.eltiempo.com/colombia/otras-ciudades/que-no-le-pase-a-usted-asi-opera-la-extorsion-con-la-modalidad-de-falso-servicio-un-caso-en-sucre-alerta-a-las-autoridades-por-fiestas-de-fin-de-ano-3612769",
+     "source": "EL TIEMPO.COM -Colombia",
+     "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/30/6b35340c5b6d0.jpeg",
+     "ts": 1798650499000,
+     "beat": "panama_latam",
+     "beatName": "Panamá · LatAm"
+    },
+    {
+     "title": "Trabajador habría matado a su colega en Coveñas, Sucre, porque un cliente prefirió a la víctima: su familia exige justicia",
+     "link": "https://www.eltiempo.com/colombia/otras-ciudades/trabajador-habria-matado-a-su-colega-en-covenas-sucre-porque-un-cliente-prefirio-a-la-victima-su-familia-exige-justicia-3612750",
+     "source": "EL TIEMPO.COM -Colombia",
+     "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/30/6b35318050c61.jpeg",
+     "ts": 1798648423000,
+     "beat": "panama_latam",
+     "beatName": "Panamá · LatAm"
+    }
+   ]
+  },
+  {
+   "name": "Iran",
+   "es": "Irán",
+   "lat": 32.4,
+   "lon": 53.7,
+   "count": 3,
+   "items": [
+    {
+     "title": "Irán afirma que Israel estuvo detrás del asesinato de dos científicos",
+     "link": "https://www.dw.com/es/irán-afirma-que-israel-estuvo-detrás-del-asesinato-de-dos-científicos/a-80322882?maca=spa-rss-sp-all-1122-rdf",
+     "source": "Deutsche Welle: DW.COM Spanish",
+     "image": "",
+     "ts": 1798648380000,
+     "beat": "panama_latam",
+     "beatName": "Panamá · LatAm"
+    },
+    {
+     "title": "How close is Iraq to gaining control over Iran-aligned Kataib Hezbollah?",
+     "link": "https://www.aljazeera.com/news/2026/12/30/how-close-iraq-getting-control-over-iran-aligned-kataib-hezbollah?traffic_source=rss",
+     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+     "image": "",
+     "ts": 1798646192000,
      "beat": "medio_oriente",
      "beatName": "Medio Oriente"
     },
     {
-     "title": "Between blueberries and a ‘ceasefire’: A year of fighting for life in Gaza",
-     "link": "https://www.aljazeera.com/features/2026/12/30/between-blueberries-and-a-ceasefire-in-gaza-a-year-of-fighting-for-life?traffic_source=rss",
-     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-     "image": "",
-     "ts": 1798615448000,
-     "beat": "actualidad",
-     "beatName": "Actualidad Global"
+     "title": "Iranian passengers stranded in Thailand get entangled in US-Iran row",
+     "link": "https://www.scmp.com/news/asia/southeast-asia/article/3379851/iranian-passengers-stranded-thailand-get-entangled-us-iran-row",
+     "source": "News - South China Morning Post",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/30/1cf80c5d-2698-4ea7-91b8-c1c51636bb40_663fe3ff.jpg?itok=UUUlrFHY&v=1798636396",
+     "ts": 1798636406000,
+     "beat": "china",
+     "beatName": "China"
+    }
+   ]
+  },
+  {
+   "name": "Spain",
+   "es": "España",
+   "lat": 40.5,
+   "lon": -3.7,
+   "count": 2,
+   "items": [
+    {
+     "title": "Plans Revived for Major Madrid Museum from Collector Patrizia Sandretto Re Rebaudengo",
+     "link": "https://www.artnews.com/art-news/news/patrizia-sandretto-re-rebaudengo-madrid-museum-plan-revived-1234811935/",
+     "source": "ARTnews.com",
+     "image": "https://www.artnews.com/wp-content/uploads/2026/12/Foto-edificio-General-Ricardos.jpeg?w=400",
+     "ts": 1798645518000,
+     "beat": "arte",
+     "beatName": "Arte · Cultura · Educación"
     },
     {
-     "title": "Between blueberries and a ‘ceasefire’: A year of fighting for life in Gaza",
-     "link": "https://www.aljazeera.com/features/2026/12/30/between-blueberries-and-a-ceasefire-in-gaza-a-year-of-fighting-for-life?traffic_source=rss",
-     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+     "title": "Spain arrests man suspected of AI-powered cyberattack on traffic authority",
+     "link": "https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30/",
+     "source": "Hacker News: Front Page",
      "image": "",
-     "ts": 1798615448000,
-     "beat": "medio_oriente",
-     "beatName": "Medio Oriente"
+     "ts": 1798645371000,
+     "beat": "tech",
+     "beatName": "Tecnología & IA"
     }
    ]
   },
@@ -367,43 +583,16 @@
    "es": "Reino Unido",
    "lat": 55.4,
    "lon": -3.4,
-   "count": 5,
+   "count": 2,
    "items": [
     {
-     "title": "London councils maintain ‘inhumane’ policy of rehousing homeless families hundreds of miles away",
-     "link": "https://www.theguardian.com/society/2026/dec/30/london-councils-maintain-inhumane-policy-of-rehousing-homeless-families-hundreds-of-miles-away",
+     "title": "Man charged with murder after his mother found dead at south London home",
+     "link": "https://www.theguardian.com/uk-news/2026/dec/30/man-charged-murder-of-mother-body-found-south-london-home",
      "source": "World news | The Guardian",
-     "image": "https://i.guim.co.uk/img/media/cc0d9d2950b9ec0e034b12720597a3e5e2416d07/375_0_3126_2501/master/3126.jpg?width=140&quality=85&auto=format&fit=max&s=e7a05c5925cfb94fdef2a2b13c26237e",
-     "ts": 1798621216000,
+     "image": "https://i.guim.co.uk/img/media/a03f2964d4467759ffb59adc9dec796fec5ef998/781_0_3219_2575/master/3219.jpg?width=140&quality=85&auto=format&fit=max&s=319b9920de95cafa41ebf7c2ee70c630",
+     "ts": 1798652391000,
      "beat": "actualidad",
      "beatName": "Actualidad Global"
-    },
-    {
-     "title": "UK house price growth flatlined in 2026 as Iran war drove up borrowing costs",
-     "link": "https://www.theguardian.com/business/2026/dec/30/uk-house-price-growth-flatlined-iran-war-borrowing-costs",
-     "source": "World news | The Guardian",
-     "image": "https://i.guim.co.uk/img/media/9e07c6077ba013c9c40edb46a8015ce268d0d3e3/1850_13_5049_4042/master/5049.jpg?width=140&quality=85&auto=format&fit=max&s=412d5fc1efc6057bbaba0c511ca79189",
-     "ts": 1798620631000,
-     "beat": "actualidad",
-     "beatName": "Actualidad Global"
-    },
-    {
-     "title": "Vikings lead traditional torchlight procession in Scotland",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/vikings-lead-traditional-torchlight-procession-in-scotland?traffic_source=rss",
-     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-     "image": "",
-     "ts": 1798615196000,
-     "beat": "actualidad",
-     "beatName": "Actualidad Global"
-    },
-    {
-     "title": "Vikings lead traditional torchlight procession in Scotland",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/vikings-lead-traditional-torchlight-procession-in-scotland?traffic_source=rss",
-     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-     "image": "",
-     "ts": 1798615196000,
-     "beat": "medio_oriente",
-     "beatName": "Medio Oriente"
     },
     {
      "title": "The Jenny Saville Painting That Was Censored by U.K. Supermarkets",
@@ -417,243 +606,135 @@
    ]
   },
   {
-   "name": "Korea",
-   "es": "Corea del Sur",
-   "lat": 35.9,
-   "lon": 127.8,
-   "count": 5,
-   "items": [
-    {
-     "title": "Japan and South Korea’s stock markets surged in 2026 thanks to AI boom – business live",
-     "link": "https://www.theguardian.com/business/live/2026/dec/30/uk-house-price-growth-interest-rates-stock-markets-latest-news-updates",
-     "source": "World news | The Guardian",
-     "image": "https://i.guim.co.uk/img/media/4cf253d535975639f7600f86948699d93b532733/0_0_3220_2576/master/3220.jpg?width=140&quality=85&auto=format&fit=max&s=846e0ae4c3d4b926944da87f90210cf7",
-     "ts": 1798622343000,
-     "beat": "actualidad",
-     "beatName": "Actualidad Global"
-    },
-    {
-     "title": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
-     "link": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6b04/live/9dfce2c0-041f-11f2-a84e-25f0ef83c790.jpg",
-     "ts": 1798619119000,
-     "beat": "actualidad",
-     "beatName": "Actualidad Global"
-    },
-    {
-     "title": "Andreeva wins in South Korea as tennis stars balance burnout and big money",
-     "link": "https://www.aljazeera.com/sports/2026/12/30/andreeva-wins-in-south-korea-as-tennis-stars-balance-burnout-and-big-money?traffic_source=rss",
-     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-     "image": "",
-     "ts": 1798618995000,
-     "beat": "actualidad",
-     "beatName": "Actualidad Global"
-    },
-    {
-     "title": "Andreeva wins in South Korea as tennis stars balance burnout and big money",
-     "link": "https://www.aljazeera.com/sports/2026/12/30/andreeva-wins-in-south-korea-as-tennis-stars-balance-burnout-and-big-money?traffic_source=rss",
-     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-     "image": "",
-     "ts": 1798618995000,
-     "beat": "medio_oriente",
-     "beatName": "Medio Oriente"
-    },
-    {
-     "title": "North Korea stole record $7bn in crypto in 2026, Seoul spy agency says",
-     "link": "https://www.aljazeera.com/news/2026/12/30/north-korea-stole-record-7bn-in-crypto-in-2026-seoul-spy-agency-says?traffic_source=rss",
-     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-     "image": "",
-     "ts": 1798606765000,
-     "beat": "medio_oriente",
-     "beatName": "Medio Oriente"
-    }
-   ]
-  },
-  {
-   "name": "Israel",
-   "es": "Israel",
-   "lat": 31.0,
-   "lon": 34.9,
-   "count": 5,
-   "items": [
-    {
-     "title": "Beitar Jerusalem fans display Kahanist flag, pig's head in keffiyeh at Bnei Sakhnin match",
-     "link": "https://www.jpost.com/israel-news/article-919773",
-     "source": "JPost.com - The Jerusalem Post - All News from the Middle East, Israel, and the Jewish World",
-     "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_838,w_720/752934",
-     "ts": 1798618069000,
-     "beat": "medio_oriente",
-     "beatName": "Medio Oriente"
-    },
-    {
-     "title": "Israel considers 427 new settlement homes in occupied West Bank",
-     "link": "https://www.aljazeera.com/news/2026/12/30/israel-considers-427-new-settlement-homes-in-occupied-west-bank?traffic_source=rss",
-     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-     "image": "",
-     "ts": 1798617571000,
-     "beat": "actualidad",
-     "beatName": "Actualidad Global"
-    },
-    {
-     "title": "Israel considers 427 new settlement homes in occupied West Bank",
-     "link": "https://www.aljazeera.com/news/2026/12/30/israel-considers-427-new-settlement-homes-in-occupied-west-bank?traffic_source=rss",
-     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-     "image": "",
-     "ts": 1798617571000,
-     "beat": "medio_oriente",
-     "beatName": "Medio Oriente"
-    },
-    {
-     "title": "Will Zelensky visit Jerusalem? Ukraine seeks meeting with Eisenkot after he opts out of Davos",
-     "link": "https://www.jpost.com/israel-news/article-919769",
-     "source": "JPost.com - The Jerusalem Post - All News from the Middle East, Israel, and the Jewish World",
-     "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_2867,w_4301/752927",
-     "ts": 1798615580000,
-     "beat": "medio_oriente",
-     "beatName": "Medio Oriente"
-    },
-    {
-     "title": "Israel’s defense tech advantage in a world of competing ecosystems- opinion",
-     "link": "https://www.jpost.com/defense-and-tech/article-919768",
-     "source": "JPost.com - The Jerusalem Post - All News from the Middle East, Israel, and the Jewish World",
-     "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/737967",
-     "ts": 1798613317000,
-     "beat": "medio_oriente",
-     "beatName": "Medio Oriente"
-    }
-   ]
-  },
-  {
-   "name": "Japan",
-   "es": "Japón",
-   "lat": 36.2,
-   "lon": 138.3,
-   "count": 3,
-   "items": [
-    {
-     "title": "Japan and South Korea’s stock markets surged in 2026 thanks to AI boom – business live",
-     "link": "https://www.theguardian.com/business/live/2026/dec/30/uk-house-price-growth-interest-rates-stock-markets-latest-news-updates",
-     "source": "World news | The Guardian",
-     "image": "https://i.guim.co.uk/img/media/4cf253d535975639f7600f86948699d93b532733/0_0_3220_2576/master/3220.jpg?width=140&quality=85&auto=format&fit=max&s=846e0ae4c3d4b926944da87f90210cf7",
-     "ts": 1798622343000,
-     "beat": "actualidad",
-     "beatName": "Actualidad Global"
-    },
-    {
-     "title": "Man wielding 3 knives dies in Japan after stabbing himself during police stand-off",
-     "link": "https://www.scmp.com/week-asia/people/article/3379805/man-wielding-3-knives-dies-japan-after-stabbing-himself-during-police-stand",
-     "source": "News - South China Morning Post",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/30/e6730af8-5b72-4f89-95ea-7362206339f6_674cfc72.jpg?itok=VFPoXsKK&v=1798618270",
-     "ts": 1798618278000,
-     "beat": "china",
-     "beatName": "China"
-    },
-    {
-     "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
-     "link": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
-     "source": "Hacker News: Front Page",
-     "image": "",
-     "ts": 1798563992000,
-     "beat": "tech",
-     "beatName": "Tecnología & IA"
-    }
-   ]
-  },
-  {
-   "name": "Venezuela",
-   "es": "Venezuela",
-   "lat": 6.4,
-   "lon": -66.6,
-   "count": 3,
-   "items": [
-    {
-     "title": "Trump’s ‘fever dream’ of making Cuba a second Venezuela will fail, experts say",
-     "link": "https://www.theguardian.com/world/2026/dec/30/donald-trump-fever-dream-cuba-former-latin-america-expert",
-     "source": "World news | The Guardian",
-     "image": "https://i.guim.co.uk/img/media/91bd0334fe780f46d8e4dcfbf9db5a2fae04b42e/399_0_4001_3200/master/4001.jpg?width=140&quality=85&auto=format&fit=max&s=23475913cbb546082e667768ded0ca65",
-     "ts": 1798617613000,
-     "beat": "actualidad",
-     "beatName": "Actualidad Global"
-    },
-    {
-     "title": "Trump’s Cuba strike tests tariff-wary Southeast Asia after Venezuela and Iran",
-     "link": "https://www.scmp.com/week-asia/politics/article/3379788/trumps-cuba-strike-tests-tariff-wary-southeast-asia-after-venezuela-and-iran",
-     "source": "News - South China Morning Post",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/30/b75cf391-f677-4307-8781-cf658679792a_1e8579a1.jpg?itok=jo_GB-be&v=1798613496",
-     "ts": 1798613499000,
-     "beat": "china",
-     "beatName": "China"
-    },
-    {
-     "title": "¿Podrá EE. UU. imponer un tutelaje en Cuba como hizo en Venezuela?",
-     "link": "https://www.france24.com/es/am%C3%A9rica-latina/20261230-podr%C3%A1-ee-uu-imponer-un-tutelaje-en-cuba-como-hizo-en-venezuela",
-     "source": "France 24 - Noticias y actualidad internacional en vivo",
-     "image": "",
-     "ts": 1798595169000,
-     "beat": "panama_latam",
-     "beatName": "Panamá · LatAm"
-    }
-   ]
-  },
-  {
-   "name": "Dem. Rep. Korea",
-   "es": "Corea del Norte",
-   "lat": 40.3,
-   "lon": 127.5,
-   "count": 3,
-   "items": [
-    {
-     "title": "After Cuba, North Korea’s nuclear ‘renewal’ raises US deterrence doubts",
-     "link": "https://www.scmp.com/week-asia/politics/article/3379784/after-cuba-north-koreas-nuclear-renewal-raises-us-deterrence-doubts",
-     "source": "News - South China Morning Post",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/30/1c97fd9e-cf34-4b92-8fae-960701728c13_8c5d7f89.jpg?itok=YAwdsqsS&v=1798611365",
-     "ts": 1798611757000,
-     "beat": "china",
-     "beatName": "China"
-    },
-    {
-     "title": "North Korea stole record $7bn in crypto in 2026, Seoul spy agency says",
-     "link": "https://www.aljazeera.com/news/2026/12/30/north-korea-stole-record-7bn-in-crypto-in-2026-seoul-spy-agency-says?traffic_source=rss",
-     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-     "image": "",
-     "ts": 1798606765000,
-     "beat": "medio_oriente",
-     "beatName": "Medio Oriente"
-    },
-    {
-     "title": "Corea del Norte acusa a Estados Unidos de violar la soberanía de Cuba",
-     "link": "https://www.dw.com/es/corea-del-norte-acusa-a-estados-unidos-de-violar-la-soberanía-de-cuba/a-80318107?maca=spa-rss-sp-all-1122-rdf",
-     "source": "Deutsche Welle: DW.COM Spanish",
-     "image": "",
-     "ts": 1798602120000,
-     "beat": "panama_latam",
-     "beatName": "Panamá · LatAm"
-    }
-   ]
-  },
-  {
-   "name": "Iran",
-   "es": "Irán",
-   "lat": 32.4,
-   "lon": 53.7,
+   "name": "Iraq",
+   "es": "Irak",
+   "lat": 33.2,
+   "lon": 43.7,
    "count": 2,
    "items": [
     {
-     "title": "UK house price growth flatlined in 2026 as Iran war drove up borrowing costs",
-     "link": "https://www.theguardian.com/business/2026/dec/30/uk-house-price-growth-flatlined-iran-war-borrowing-costs",
-     "source": "World news | The Guardian",
-     "image": "https://i.guim.co.uk/img/media/9e07c6077ba013c9c40edb46a8015ce268d0d3e3/1850_13_5049_4042/master/5049.jpg?width=140&quality=85&auto=format&fit=max&s=412d5fc1efc6057bbaba0c511ca79189",
-     "ts": 1798620631000,
+     "title": "Greetings from Iraq's central marshes, where water is returning after drought",
+     "link": "https://www.npr.org/2026/12/30/g-s1-160759/iraq-marshes-drought",
+     "source": "NPR Topics: News",
+     "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/1920x1080!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F53%2F91%2Fedaac1ea496d87946a5015b60c97%2Ffarflungpostcard-horz-recovered-iraq.jpg",
+     "ts": 1798651900000,
      "beat": "actualidad",
      "beatName": "Actualidad Global"
     },
     {
-     "title": "Trump’s Cuba strike tests tariff-wary Southeast Asia after Venezuela and Iran",
-     "link": "https://www.scmp.com/week-asia/politics/article/3379788/trumps-cuba-strike-tests-tariff-wary-southeast-asia-after-venezuela-and-iran",
+     "title": "How close is Iraq to gaining control over Iran-aligned Kataib Hezbollah?",
+     "link": "https://www.aljazeera.com/news/2026/12/30/how-close-iraq-getting-control-over-iran-aligned-kataib-hezbollah?traffic_source=rss",
+     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+     "image": "",
+     "ts": 1798646192000,
+     "beat": "medio_oriente",
+     "beatName": "Medio Oriente"
+    }
+   ]
+  },
+  {
+   "name": "Switzerland",
+   "es": "Suiza",
+   "lat": 46.8,
+   "lon": 8.2,
+   "count": 2,
+   "items": [
+    {
+     "title": "Switzerland offers to negotiate US-Cuba crisis as European criticism grows",
+     "link": "https://www.aljazeera.com/news/2026/12/30/switzerland-offers-to-negotiate-us-cuba-crisis-as-european-criticism-grows?traffic_source=rss",
+     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+     "image": "",
+     "ts": 1798649497000,
+     "beat": "actualidad",
+     "beatName": "Actualidad Global"
+    },
+    {
+     "title": "Switzerland offers to negotiate US-Cuba crisis as European criticism grows",
+     "link": "https://www.aljazeera.com/news/2026/12/30/switzerland-offers-to-negotiate-us-cuba-crisis-as-european-criticism-grows?traffic_source=rss",
+     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+     "image": "",
+     "ts": 1798649497000,
+     "beat": "medio_oriente",
+     "beatName": "Medio Oriente"
+    }
+   ]
+  },
+  {
+   "name": "Germany",
+   "es": "Alemania",
+   "lat": 51.2,
+   "lon": 10.5,
+   "count": 2,
+   "items": [
+    {
+     "title": "The battles of a female, hijab-wearing referee in Germany",
+     "link": "https://www.dw.com/en/the-battles-of-a-female-hijab-wearing-referee-in-germany/a-80316027?maca=en-rss-en-all-1573-rdf",
+     "source": "Deutsche Welle",
+     "image": "",
+     "ts": 1798646880000,
+     "beat": "actualidad",
+     "beatName": "Actualidad Global"
+    },
+    {
+     "title": "Germany questions legality of US strikes on Cuba",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/germany-questions-legality-of-us-strikes-on-cuba?traffic_source=rss",
+     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+     "image": "",
+     "ts": 1798642932000,
+     "beat": "medio_oriente",
+     "beatName": "Medio Oriente"
+    }
+   ]
+  },
+  {
+   "name": "Colombia",
+   "es": "Colombia",
+   "lat": 4.6,
+   "lon": -74.3,
+   "count": 2,
+   "items": [
+    {
+     "title": "Daniel Quintero respondió por apartamento recuperado por la SAE en Medellín que habría ocupado su hermano: estas fueron sus aclaraciones",
+     "link": "https://www.eltiempo.com/colombia/medellin/daniel-quintero-exalcalde-de-medellin-respondio-a-informacion-sobre-apartamento-recuperado-por-la-sae-en-medellin-esto-dijo-3612794",
+     "source": "EL TIEMPO.COM -Colombia",
+     "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/30/6b35179010ae0.png",
+     "ts": 1798651730000,
+     "beat": "panama_latam",
+     "beatName": "Panamá · LatAm"
+    },
+    {
+     "title": "Nacen en Medellín Emily, Evelyn y Evanyelín, trillizas idénticas de alto riesgo: esto se sabe de su estado",
+     "link": "https://www.eltiempo.com/colombia/medellin/nacen-en-medellin-emily-evelyn-y-evanyelin-trillizas-identicas-de-alto-riesgo-esto-se-sabe-de-su-estado-3612766",
+     "source": "EL TIEMPO.COM -Colombia",
+     "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/10/30/6ae50d608d358.jpeg",
+     "ts": 1798648093000,
+     "beat": "panama_latam",
+     "beatName": "Panamá · LatAm"
+    }
+   ]
+  },
+  {
+   "name": "Thailand",
+   "es": "Tailandia",
+   "lat": 15.9,
+   "lon": 100.9,
+   "count": 2,
+   "items": [
+    {
+     "title": "Iranian passengers stranded in Thailand get entangled in US-Iran row",
+     "link": "https://www.scmp.com/news/asia/southeast-asia/article/3379851/iranian-passengers-stranded-thailand-get-entangled-us-iran-row",
      "source": "News - South China Morning Post",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/30/b75cf391-f677-4307-8781-cf658679792a_1e8579a1.jpg?itok=jo_GB-be&v=1798613496",
-     "ts": 1798613499000,
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/30/1cf80c5d-2698-4ea7-91b8-c1c51636bb40_663fe3ff.jpg?itok=UUUlrFHY&v=1798636396",
+     "ts": 1798636406000,
+     "beat": "china",
+     "beatName": "China"
+    },
+    {
+     "title": "Can diplomacy help Thailand tackle toxic river pollution from mining?",
+     "link": "https://www.scmp.com/week-asia/health-environment/article/3379844/can-diplomacy-help-thailand-tackle-toxic-river-pollution-mining",
+     "source": "News - South China Morning Post",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/30/4648b5ac-2999-401d-8d16-9e73f0231e46_37745646.jpg?itok=HsQuuBCJ&v=1798631870",
+     "ts": 1798631872000,
      "beat": "china",
      "beatName": "China"
     }
@@ -667,166 +748,112 @@
    "count": 2,
    "items": [
     {
-     "title": "India, Bangladesh spar over Hasina's bid to return",
-     "link": "https://www.dw.com/en/india-bangladesh-spar-over-hasina-s-bid-to-return/live-80318117?maca=en-rss-en-all-1573-rdf",
-     "source": "Deutsche Welle",
-     "image": "",
-     "ts": 1798616520000,
-     "beat": "actualidad",
-     "beatName": "Actualidad Global"
-    },
-    {
-     "title": "Residents in India’s Lakshadweep protest as cargo curbs empty shop shelves",
-     "link": "https://www.aljazeera.com/news/2026/12/30/residents-in-indias-lakshadweep-protest-as-cargo-curbs-empty-shop-shelves?traffic_source=rss",
-     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-     "image": "",
-     "ts": 1798610755000,
-     "beat": "medio_oriente",
-     "beatName": "Medio Oriente"
-    }
-   ]
-  },
-  {
-   "name": "Australia",
-   "es": "Australia",
-   "lat": -25.3,
-   "lon": 133.8,
-   "count": 2,
-   "items": [
-    {
-     "title": "Sydney swelters ahead of cool change as BoM forecasts chilly ‘jacket’ weather for many on New Year’s Eve",
-     "link": "https://www.theguardian.com/australia-news/2026/dec/30/sydney-swelters-ahead-of-cool-change-as-bom-forecasts-chilly-jacket-weather-for-many-on-new-years-eve",
-     "source": "World news | The Guardian",
-     "image": "https://i.guim.co.uk/img/media/2e6e8ec43f680ea34f7c568f231db5c5cd8844e3/175_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=968fbcb410edca7b324be0ed99e7c34b",
-     "ts": 1798616487000,
-     "beat": "actualidad",
-     "beatName": "Actualidad Global"
-    },
-    {
-     "title": "New Zealand denied historic Test series win over Australia by rain",
-     "link": "https://www.aljazeera.com/sports/2026/12/30/new-zealand-australia-third-test-drawn-rain-melbourne-cricket?traffic_source=rss",
-     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-     "image": "",
-     "ts": 1798613811000,
-     "beat": "medio_oriente",
-     "beatName": "Medio Oriente"
-    }
-   ]
-  },
-  {
-   "name": "Peru",
-   "es": "Perú",
-   "lat": -9.2,
-   "lon": -75.0,
-   "count": 2,
-   "items": [
-    {
-     "title": "Peru deploys helicopters to rescue people amid record El Nino rains",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/peru-deploys-helicopters-to-rescue-people-amid-record-el-nino-rains?traffic_source=rss",
-     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-     "image": "",
-     "ts": 1798615231000,
-     "beat": "actualidad",
-     "beatName": "Actualidad Global"
-    },
-    {
-     "title": "Peru deploys helicopters to rescue people amid record El Nino rains",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/peru-deploys-helicopters-to-rescue-people-amid-record-el-nino-rains?traffic_source=rss",
-     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-     "image": "",
-     "ts": 1798615231000,
-     "beat": "medio_oriente",
-     "beatName": "Medio Oriente"
-    }
-   ]
-  },
-  {
-   "name": "Philippines",
-   "es": "Filipinas",
-   "lat": 12.9,
-   "lon": 121.8,
-   "count": 2,
-   "items": [
-    {
-     "title": "Philippines’ US$1.85 billion World Bank lifeline: will it boost growth?",
-     "link": "https://www.scmp.com/week-asia/economics/article/3379802/philippines-us185-billion-world-bank-lifeline-will-it-boost-growth",
+     "title": "Will Trump’s offshoring review stall India’s US$100 billion hub boom?",
+     "link": "https://www.scmp.com/week-asia/economics/article/3379839/will-trumps-offshoring-review-stall-indias-us100-billion-hub-boom",
      "source": "News - South China Morning Post",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/30/983aab9b-e3be-4b4e-8664-b7f231c9f481_98253fa8.jpg?itok=ajqFTxoZ&v=1798617717",
-     "ts": 1798622088000,
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/30/6aa3e8f4-6283-4c26-b92d-ffbdad1875d8_4f5f90c6.jpg?itok=MoNntrJ8&v=1798628446",
+     "ts": 1798630212000,
      "beat": "china",
      "beatName": "China"
     },
     {
-     "title": "China en nuevos patrullajes cerca de atolón disputado con Filipinas",
-     "link": "https://www.dw.com/es/china-en-nuevos-patrullajes-cerca-de-atolón-disputado-con-filipinas/a-80318108?maca=spa-rss-sp-all-1122-rdf",
-     "source": "Deutsche Welle: DW.COM Spanish",
-     "image": "",
-     "ts": 1798603080000,
+     "title": "Chinese exporters face choice as India tariffs phone cases: relocate or risk losing out?",
+     "link": "https://www.scmp.com/economy/global-economy/article/3379816/chinese-exporters-face-choice-india-tariffs-phone-cases-relocate-or-risk-losing-out",
+     "source": "News - South China Morning Post",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/30/03dcdd6e-2a7a-4323-b23c-f1f86e53ac5b_b60dd3e3.jpg?itok=mGbEI4qP&v=1798621665",
+     "ts": 1798623008000,
+     "beat": "china",
+     "beatName": "China"
+    }
+   ]
+  },
+  {
+   "name": "Ecuador",
+   "es": "Ecuador",
+   "lat": -1.8,
+   "lon": -78.2,
+   "count": 1,
+   "items": [
+    {
+     "title": "El Niño deja 40.000 hectáreas de cultivos perdidas en Ecuador y amenaza futuras cosechas",
+     "link": "https://ensegundos.com.pa/2026/12/30/el-nino-deja-40-000-hectareas-de-cultivos-perdidas-en-ecuador-y-amenaza-futuras-cosechas/?utm_source=rss&utm_medium=rss&utm_campaign=el-nino-deja-40-000-hectareas-de-cultivos-perdidas-en-ecuador-y-amenaza-futuras-cosechas",
+     "source": "En Segundos Panama",
+     "image": "https://ensegundos.com.pa/wp-content/uploads/2026/12/productor-de-cacao-Alberto-Acosta-mostrando-los-danos-causados.jpg",
+     "ts": 1798651957000,
      "beat": "panama_latam",
      "beatName": "Panamá · LatAm"
     }
    ]
   },
   {
-   "name": "Ukraine",
-   "es": "Ucrania",
-   "lat": 48.4,
-   "lon": 31.2,
-   "count": 2,
+   "name": "Panama",
+   "es": "Panamá",
+   "lat": 8.5,
+   "lon": -80.8,
+   "count": 1,
    "items": [
     {
-     "title": "Will Zelensky visit Jerusalem? Ukraine seeks meeting with Eisenkot after he opts out of Davos",
-     "link": "https://www.jpost.com/israel-news/article-919769",
-     "source": "JPost.com - The Jerusalem Post - All News from the Middle East, Israel, and the Jewish World",
-     "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_2867,w_4301/752927",
-     "ts": 1798615580000,
-     "beat": "medio_oriente",
-     "beatName": "Medio Oriente"
-    },
-    {
-     "title": "Rusia lanza misiles contra Kiev horas antes de tregua de Año Nuevo",
-     "link": "https://www.dw.com/es/rusia-lanza-misiles-contra-kiev-horas-antes-de-tregua-de-año-nuevo/a-80317754?maca=spa-rss-sp-all-1122-rdf",
-     "source": "Deutsche Welle: DW.COM Spanish",
-     "image": "",
-     "ts": 1798589520000,
+     "title": "Panamá mantiene vigilancia epidemiológica ante alerta por MERS tras tres casos en China",
+     "link": "https://ensegundos.com.pa/2026/12/30/panama-mantiene-vigilancia-epidemiologica-ante-alerta-por-mers-tras-tres-casos-en-china/?utm_source=rss&utm_medium=rss&utm_campaign=panama-mantiene-vigilancia-epidemiologica-ante-alerta-por-mers-tras-tres-casos-en-china",
+     "source": "En Segundos Panama",
+     "image": "https://ensegundos.com.pa/wp-content/uploads/2026/12/MERS-CoV-ens-02.jpg",
+     "ts": 1798651810000,
      "beat": "panama_latam",
      "beatName": "Panamá · LatAm"
     }
    ]
   },
   {
-   "name": "Puerto Rico",
-   "es": "Puerto Rico",
-   "lat": 18.2,
-   "lon": -66.5,
+   "name": "Mexico",
+   "es": "México",
+   "lat": 23.6,
+   "lon": -102.6,
    "count": 1,
    "items": [
     {
-     "title": "Reggaeton Star Ozuna Smashes Porsche with Baseball Bat During Long-Awaited Puerto Rico Homecoming: Watch",
-     "link": "https://consequence.net/2026/12/ozuna-smashes-porsche-puerto-rico-concert/",
-     "source": "Consequence",
-     "image": "https://consequence.net/wp-content/uploads/2026/12/Ozuna-Smashes-Portsche-Puerto-Rico-Concert.jpg?quality=80",
-     "ts": 1798478531000,
-     "beat": "musica",
-     "beatName": "Música & Industria"
+     "title": "Sheinbaum niega que Cuba representara una amenaza para EE.UU. antes del ataque militar",
+     "link": "https://ensegundos.com.pa/2026/12/30/sheinbaum-niega-que-cuba-representara-una-amenaza-para-ee-uu-antes-del-ataque-militar/?utm_source=rss&utm_medium=rss&utm_campaign=sheinbaum-niega-que-cuba-representara-una-amenaza-para-ee-uu-antes-del-ataque-militar",
+     "source": "En Segundos Panama",
+     "image": "",
+     "ts": 1798649579000,
+     "beat": "panama_latam",
+     "beatName": "Panamá · LatAm"
     }
    ]
   },
   {
-   "name": "Turkey",
-   "es": "Turquía",
-   "lat": 38.9,
-   "lon": 35.2,
+   "name": "Brazil",
+   "es": "Brasil",
+   "lat": -14.2,
+   "lon": -51.9,
    "count": 1,
    "items": [
     {
-     "title": "Turkey's Russian S-400s out of country, clearing way for US F-35 deal",
-     "link": "https://www.dw.com/en/turkey-s-russian-s-400s-out-of-country-clearing-way-for-us-f-35-deal/a-80318841?maca=en-rss-en-all-1573-rdf",
-     "source": "Deutsche Welle",
-     "image": "",
-     "ts": 1798621260000,
-     "beat": "actualidad",
-     "beatName": "Actualidad Global"
+     "title": "Muere a los 25 años Diógenes, arquero del Santos de Brasil, en un accidente de lancha junto a su hijo",
+     "link": "https://www.bbc.com/mundo/articles/cv0ll0w960wno?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Mundo",
+     "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f59c/live/e63ca270-0468-11f2-bf77-69cfcc2b6d8b.jpg",
+     "ts": 1798649495000,
+     "beat": "panama_latam",
+     "beatName": "Panamá · LatAm"
+    }
+   ]
+  },
+  {
+   "name": "Argentina",
+   "es": "Argentina",
+   "lat": -38.4,
+   "lon": -63.6,
+   "count": 1,
+   "items": [
+    {
+     "title": "Balazos y una cabeza de cerdo: condenado en Argentina el instigador de las amenazas contra Ángel Di María",
+     "link": "https://elpais.com/argentina/2026-12-30/balazos-y-una-cabeza-de-cerdo-condenado-en-argentina-el-instigador-de-las-amenazas-contra-angel-di-maria.html",
+     "source": "EL PAÍS Edición América: el periódico global",
+     "image": "https://imagenes.elpais.com/resizer/v2/WXYSQAMF2BM35GJSKSLSFXMIGU.jpg?auth=b8c502cd515ad410ebde6fd7876ebdc8afcf0cb092219037c199a53b11e8d068",
+     "ts": 1798647563000,
+     "beat": "panama_latam",
+     "beatName": "Panamá · LatAm"
     }
    ]
   },
@@ -838,137 +865,65 @@
    "count": 1,
    "items": [
     {
-     "title": "How has 20 years in the EU changed Bulgaria and Romania?",
-     "link": "https://www.dw.com/en/how-has-20-years-in-the-eu-changed-bulgaria-and-romania/a-80264754?maca=en-rss-en-all-1573-rdf",
-     "source": "Deutsche Welle",
-     "image": "",
-     "ts": 1798619280000,
-     "beat": "actualidad",
-     "beatName": "Actualidad Global"
-    }
-   ]
-  },
-  {
-   "name": "Bangladesh",
-   "es": "Bangladés",
-   "lat": 23.7,
-   "lon": 90.4,
-   "count": 1,
-   "items": [
-    {
-     "title": "India, Bangladesh spar over Hasina's bid to return",
-     "link": "https://www.dw.com/en/india-bangladesh-spar-over-hasina-s-bid-to-return/live-80318117?maca=en-rss-en-all-1573-rdf",
-     "source": "Deutsche Welle",
-     "image": "",
-     "ts": 1798616520000,
-     "beat": "actualidad",
-     "beatName": "Actualidad Global"
-    }
-   ]
-  },
-  {
-   "name": "Chile",
-   "es": "Chile",
-   "lat": -35.7,
-   "lon": -71.5,
-   "count": 1,
-   "items": [
-    {
-     "title": "Chile: miles protestan por derrames de residuos mineros en el río Mapocho",
-     "link": "https://www.france24.com/es/video/20261230-chile-miles-protestan-por-derrames-de-residuos-mineros-en-el-r%C3%ADo-mapocho",
-     "source": "France 24 - Noticias y actualidad internacional en vivo",
-     "image": "https://s.france24.com/media/display/b6c3fe22-03db-11f2-a8bb-b345180e84f4/w:1024/p:16x9/ES-20261229-161313-161453-CS.jpg",
-     "ts": 1798592725000,
-     "beat": "panama_latam",
-     "beatName": "Panamá · LatAm"
-    }
-   ]
-  },
-  {
-   "name": "Russia",
-   "es": "Rusia",
-   "lat": 61.5,
-   "lon": 105.3,
-   "count": 1,
-   "items": [
-    {
-     "title": "Rusia lanza misiles contra Kiev horas antes de tregua de Año Nuevo",
-     "link": "https://www.dw.com/es/rusia-lanza-misiles-contra-kiev-horas-antes-de-tregua-de-año-nuevo/a-80317754?maca=spa-rss-sp-all-1122-rdf",
+     "title": "¿Cómo han cambiado Bulgaria y Rumania tras 20 años en la UE?",
+     "link": "https://www.dw.com/es/¿cómo-han-cambiado-bulgaria-y-rumania-tras-20-años-en-la-ue/a-80322132?maca=spa-rss-sp-all-1122-rdf",
      "source": "Deutsche Welle: DW.COM Spanish",
      "image": "",
-     "ts": 1798589520000,
+     "ts": 1798645380000,
      "beat": "panama_latam",
      "beatName": "Panamá · LatAm"
     }
    ]
   },
   {
-   "name": "Guatemala",
-   "es": "Guatemala",
-   "lat": 15.8,
-   "lon": -90.2,
+   "name": "Libya",
+   "es": "Libia",
+   "lat": 26.3,
+   "lon": 17.2,
    "count": 1,
    "items": [
     {
-     "title": "Nuevo juicio contra el periodista José Rubén Zamora por presunta obstrucción de la justicia en Guatemala",
-     "link": "https://elpais.com/america/2026-12-29/nuevo-juicio-contra-el-periodista-jose-ruben-zamora-por-presunta-obstruccion-de-la-justicia-en-guatemala.html",
-     "source": "EL PAÍS Edición América: el periódico global",
-     "image": "https://imagenes.elpais.com/resizer/v2/QM6IOYGY3ZG7PKV7NZRJQ36AUM.jpg?auth=b404b69f764076e0e422876bb6a7da54d73d69105761845a7d965cd1ec725d96",
-     "ts": 1798588188000,
+     "title": "Las llaves después del terremoto: el nuevo comienzo de doña Libia y las primeras familias que reciben vivienda temporal en Cali",
+     "link": "https://www.eltiempo.com/colombia/cali/las-llaves-despues-del-terremoto-el-nuevo-comienzo-de-dona-libia-y-las-primeras-familias-que-reciben-vivienda-temporal-en-cali-3612738",
+     "source": "EL TIEMPO.COM -Colombia",
+     "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/30/6b351b02befe0.r_d.724-309-0.jpeg",
+     "ts": 1798643141000,
      "beat": "panama_latam",
      "beatName": "Panamá · LatAm"
     }
    ]
   },
   {
-   "name": "Colombia",
-   "es": "Colombia",
-   "lat": 4.6,
-   "lon": -74.3,
+   "name": "Kenya",
+   "es": "Kenia",
+   "lat": -0.02,
+   "lon": 37.9,
    "count": 1,
    "items": [
     {
-     "title": "Colombia queda como el único apoyo de Estados Unidos en el Consejo de Seguridad tras el ataque a Cuba",
-     "link": "https://elpais.com/america-colombia/2026-12-29/colombia-queda-como-el-unico-apoyo-de-estados-unidos-en-el-consejo-de-seguridad-tras-el-ataque-a-cuba.html",
-     "source": "EL PAÍS Edición América: el periódico global",
-     "image": "https://imagenes.elpais.com/resizer/v2/CYCRALMHJVKPLOMI2JOOLO77KI.jpg?auth=70eeb91d1ba4445eec2f0d3ec961f19c0dd971a5fbc16361475fb728de06a10a",
-     "ts": 1798586530000,
-     "beat": "panama_latam",
-     "beatName": "Panamá · LatAm"
+     "title": "From doorsteps to border crossings: How Kenya strengthened Ebola response",
+     "link": "https://www.unocha.org/news/doorsteps-border-crossings-how-kenya-strengthened-ebola-response",
+     "source": "OCHA - United Nations Office for the Coordination of Humanitarian Affairs",
+     "image": "https://www.unocha.org/sites/default/files/styles/medium/public/2026-12/Pre-screening%20for%20Ebola%20Kenya.png",
+     "ts": 1798640393000,
+     "beat": "desastres",
+     "beatName": "Desastres Naturales"
     }
    ]
   },
   {
-   "name": "Spain",
-   "es": "España",
-   "lat": 40.5,
-   "lon": -3.7,
+   "name": "Lebanon",
+   "es": "Líbano",
+   "lat": 33.9,
+   "lon": 35.9,
    "count": 1,
    "items": [
     {
-     "title": "España: el rey Felipe VI encarga a Feijóo formar Gobierno tras las elecciones",
-     "link": "https://www.france24.com/es/video/20261229-espa%C3%B1a-el-rey-felipe-vi-encarga-a-feij%C3%B3o-formar-gobierno-tras-las-elecciones",
-     "source": "France 24 - Noticias y actualidad internacional en vivo",
-     "image": "https://s.france24.com/media/display/8c4d8548-03d4-11f2-9367-59ec80bf33d0/w:1024/p:16x9/ES-20261229-151237-151434-CS.jpg",
-     "ts": 1798584797000,
-     "beat": "panama_latam",
-     "beatName": "Panamá · LatAm"
-    }
-   ]
-  },
-  {
-   "name": "New Zealand",
-   "es": "Nueva Zelanda",
-   "lat": -40.9,
-   "lon": 174.9,
-   "count": 1,
-   "items": [
-    {
-     "title": "New Zealand denied historic Test series win over Australia by rain",
-     "link": "https://www.aljazeera.com/sports/2026/12/30/new-zealand-australia-third-test-drawn-rain-melbourne-cricket?traffic_source=rss",
+     "title": "How close is Iraq to gaining control over Iran-aligned Kataib Hezbollah?",
+     "link": "https://www.aljazeera.com/news/2026/12/30/how-close-iraq-getting-control-over-iran-aligned-kataib-hezbollah?traffic_source=rss",
      "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
      "image": "",
-     "ts": 1798613811000,
+     "ts": 1798646192000,
      "beat": "medio_oriente",
      "beatName": "Medio Oriente"
     }
@@ -982,65 +937,191 @@
    "count": 1,
    "items": [
     {
-     "title": "Sudan’s year of war in numbers: Drones, displacement and hunger",
-     "link": "https://www.aljazeera.com/news/2026/12/30/sudans-year-of-war-in-numbers-drones-displacement-and-hunger?traffic_source=rss",
+     "title": "Sudan’s FM: Ethiopia has allowed its territory to be used by rebel groups",
+     "link": "https://www.aljazeera.com/news/2026/12/30/sudans-fm-ethiopia-has-allowed-its-territory-to-be-used-by-rebel-groups?traffic_source=rss",
      "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
      "image": "",
-     "ts": 1798609599000,
+     "ts": 1798644356000,
      "beat": "medio_oriente",
      "beatName": "Medio Oriente"
     }
    ]
   },
   {
-   "name": "Lebanon",
-   "es": "Líbano",
-   "lat": 33.9,
-   "lon": 35.9,
-   "count": 1,
-   "items": [
-    {
-     "title": "Lebanon’s video game developers on a quest to remake their country",
-     "link": "https://www.theguardian.com/world/2026/dec/30/lebanon-video-game-developers-quest-remake-happily-never-after-al-zaim",
-     "source": "Middle East and north Africa | The Guardian",
-     "image": "https://i.guim.co.uk/img/media/7eeb7aa1467f942aad7368bd092809d6ba9d8491/131_0_1041_833/master/1041.jpg?width=140&quality=85&auto=format&fit=max&s=342417aa46f1d329e59f03092eea7c02",
-     "ts": 1798606811000,
-     "beat": "medio_oriente",
-     "beatName": "Medio Oriente"
-    }
-   ]
-  },
-  {
-   "name": "Nigeria",
-   "es": "Nigeria",
+   "name": "Ethiopia",
+   "es": "Etiopía",
    "lat": 9.1,
-   "lon": 8.7,
+   "lon": 40.5,
    "count": 1,
    "items": [
     {
-     "title": "At least 41 killed in truck crash in central Nigeria",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/at-least-41-killed-in-truck-crash-in-central-nigeria?traffic_source=rss",
+     "title": "Sudan’s FM: Ethiopia has allowed its territory to be used by rebel groups",
+     "link": "https://www.aljazeera.com/news/2026/12/30/sudans-fm-ethiopia-has-allowed-its-territory-to-be-used-by-rebel-groups?traffic_source=rss",
      "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
      "image": "",
-     "ts": 1798603512000,
+     "ts": 1798644356000,
      "beat": "medio_oriente",
      "beatName": "Medio Oriente"
     }
    ]
   },
   {
-   "name": "Italy",
-   "es": "Italia",
-   "lat": 41.9,
-   "lon": 12.6,
+   "name": "Austria",
+   "es": "Austria",
+   "lat": 47.5,
+   "lon": 14.6,
    "count": 1,
    "items": [
     {
-     "title": "Working holiday visas for Italy open to young Hongkongers from January 1",
-     "link": "https://www.scmp.com/news/hong-kong/society/article/3379800/working-holiday-visas-italy-open-young-hongkongers-january-1",
+     "title": "Israeli-led project revisits century-old research from Vienna institute devastated by Nazis",
+     "link": "https://www.jpost.com/science/article-919839",
+     "source": "JPost.com - The Jerusalem Post - All News from the Middle East, Israel, and the Jewish World",
+     "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1209,w_1636/753014",
+     "ts": 1798643179000,
+     "beat": "medio_oriente",
+     "beatName": "Medio Oriente"
+    }
+   ]
+  },
+  {
+   "name": "Syria",
+   "es": "Siria",
+   "lat": 34.8,
+   "lon": 39.0,
+   "count": 1,
+   "items": [
+    {
+     "title": "Israel returns bodies of six terrorists killed by IDF after approaching buffer zone to Syria",
+     "link": "https://www.jpost.com/israel-news/defense-news/article-919833",
+     "source": "JPost.com - The Jerusalem Post - All News from the Middle East, Israel, and the Jewish World",
+     "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4672,w_7008/752227",
+     "ts": 1798640408000,
+     "beat": "medio_oriente",
+     "beatName": "Medio Oriente"
+    }
+   ]
+  },
+  {
+   "name": "Singapore",
+   "es": "Singapur",
+   "lat": 1.35,
+   "lon": 103.8,
+   "count": 1,
+   "items": [
+    {
+     "title": "Cuba looks to Singapore’s chairmanship to deepen Asean ties",
+     "link": "https://www.scmp.com/week-asia/politics/article/3379857/cuba-looks-singapores-chairmanship-deepen-asean-ties",
      "source": "News - South China Morning Post",
-     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/30/cb76b773-8558-4643-9d79-3398c77a5fb7_6f334e7a.jpg?itok=iYiHqN_x&v=1798617150",
-     "ts": 1798617153000,
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/30/e5600c7b-366c-4cb0-8b66-dbc9a33752b9_8c1280ad.jpg?itok=X3w3Ab_D&v=1798639665",
+     "ts": 1798639669000,
+     "beat": "china",
+     "beatName": "China"
+    }
+   ]
+  },
+  {
+   "name": "Japan",
+   "es": "Japón",
+   "lat": 36.2,
+   "lon": 138.3,
+   "count": 1,
+   "items": [
+    {
+     "title": "China and Japan locked in stand-off over Osaka, Chongqing consular appointments",
+     "link": "https://www.scmp.com/news/china/diplomacy/article/3379843/china-and-japan-locked-stand-over-osaka-chongqing-consular-appointments",
+     "source": "News - South China Morning Post",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/30/cd2f8106-1dac-496d-8b83-43d63d3d3091_4987fec2.jpg?itok=wuhiZHSQ&v=1798631524",
+     "ts": 1798631534000,
+     "beat": "china",
+     "beatName": "China"
+    }
+   ]
+  },
+  {
+   "name": "Pakistan",
+   "es": "Pakistán",
+   "lat": 30.4,
+   "lon": 69.3,
+   "count": 1,
+   "items": [
+    {
+     "title": "Pakistan central bank says financial firms may suspend online services over cyber risks",
+     "link": "https://www.scmp.com/news/asia/south-asia/article/3379841/pakistan-central-bank-says-financial-firms-may-suspend-online-services-over-cyber-risks",
+     "source": "News - South China Morning Post",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/30/4d8da7c1-c78d-418e-9d0f-9c3e507b6a52_e1bb5607.jpg?itok=XpXWVHI8&v=1798629220",
+     "ts": 1798629225000,
+     "beat": "china",
+     "beatName": "China"
+    }
+   ]
+  },
+  {
+   "name": "Myanmar",
+   "es": "Birmania",
+   "lat": 21.9,
+   "lon": 95.9,
+   "count": 1,
+   "items": [
+    {
+     "title": "Hong Kong, Myanmar vow closer law enforcement ties to fight cross-border scams",
+     "link": "https://www.scmp.com/news/hong-kong/politics/article/3379838/hong-kong-myanmar-vow-closer-law-enforcement-ties-fight-cross-border-scams",
+     "source": "News - South China Morning Post",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/30/e15ab798-9257-4131-a94b-45c9f584a552_b0d762fa.jpg?itok=RCRpo6Qw&v=1798627989",
+     "ts": 1798627993000,
+     "beat": "china",
+     "beatName": "China"
+    }
+   ]
+  },
+  {
+   "name": "Malaysia",
+   "es": "Malasia",
+   "lat": 4.2,
+   "lon": 102.0,
+   "count": 1,
+   "items": [
+    {
+     "title": "Why Malaysia’s real market risk isn’t politics – it’s the price of survival",
+     "link": "https://www.scmp.com/week-asia/politics/article/3379808/why-malaysias-real-market-risk-isnt-politics-its-price-survival",
+     "source": "News - South China Morning Post",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/30/c8316acf-0e90-4ae2-b2a4-edfacf927153_23ea5c06.jpg?itok=nXwez1PO&v=1798619169",
+     "ts": 1798624813000,
+     "beat": "china",
+     "beatName": "China"
+    }
+   ]
+  },
+  {
+   "name": "Turkey",
+   "es": "Turquía",
+   "lat": 38.9,
+   "lon": 35.2,
+   "count": 1,
+   "items": [
+    {
+     "title": "Turkey’s Russian S-400 defence systems have left the country, removing hurdle for F-35s",
+     "link": "https://www.scmp.com/news/world/europe/article/3379831/turkeys-russian-s-400-defence-systems-have-left-country-removing-hurdle-f-35s",
+     "source": "News - South China Morning Post",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/30/0c27593f-e371-4c0c-aca0-2b0b3d2cae41_bd1845b9.jpg?itok=3E-XrK9h&v=1798624496",
+     "ts": 1798624499000,
+     "beat": "china",
+     "beatName": "China"
+    }
+   ]
+  },
+  {
+   "name": "Philippines",
+   "es": "Filipinas",
+   "lat": 12.9,
+   "lon": 121.8,
+   "count": 1,
+   "items": [
+    {
+     "title": "Philippines’ US$1.85 billion World Bank lifeline: will it boost growth?",
+     "link": "https://www.scmp.com/week-asia/economics/article/3379802/philippines-us185-billion-world-bank-lifeline-will-it-boost-growth",
+     "source": "News - South China Morning Post",
+     "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/30/983aab9b-e3be-4b4e-8664-b7f231c9f481_98253fa8.jpg?itok=ajqFTxoZ&v=1798617717",
+     "ts": 1798622088000,
      "beat": "china",
      "beatName": "China"
     }
