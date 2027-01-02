@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-02T07:52:27.402932+00:00",
- "sources_ok": 40,
+ "updated": "2027-01-02T15:27:04.009283+00:00",
+ "sources_ok": 39,
  "sources_total": 41,
  "beats": [
   {
@@ -46,6 +46,14 @@
  ],
  "feeds": [
   {
+   "beat": "medio_oriente",
+   "url": "https://www.france24.com/en/middle-east/rss",
+   "source": "france24.com",
+   "ok": false,
+   "count": 0,
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
    "beat": "tech",
    "url": "https://www.technologyreview.com/feed/",
    "source": "technologyreview.com",
@@ -58,7 +66,7 @@
    "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
    "source": "BBC News",
    "ok": true,
-   "count": 41,
+   "count": 42,
    "error": ""
   },
   {
@@ -210,7 +218,7 @@
    "url": "https://feeds.bbci.co.uk/news/world/middle_east/rss.xml",
    "source": "BBC News",
    "ok": true,
-   "count": 33,
+   "count": 34,
    "error": ""
   },
   {
@@ -219,14 +227,6 @@
    "source": "Middle East and north Africa | The Guardian",
    "ok": true,
    "count": 20,
-   "error": ""
-  },
-  {
-   "beat": "medio_oriente",
-   "url": "https://www.france24.com/en/middle-east/rss",
-   "source": "Latest news from the Middle East, daily international news reports - France 24",
-   "ok": true,
-   "count": 30,
    "error": ""
   },
   {
@@ -306,7 +306,7 @@
    "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/america/portada",
    "source": "EL PAÍS Edición América: el periódico global",
    "ok": true,
-   "count": 91,
+   "count": 104,
    "error": ""
   },
   {
