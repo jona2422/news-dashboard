@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T15:27:04.009283+00:00",
+ "updated": "2027-01-02T20:50:48.940310+00:00",
  "sources_ok": 39,
  "sources_total": 41,
  "beats": [
@@ -46,12 +46,12 @@
  ],
  "feeds": [
   {
-   "beat": "medio_oriente",
-   "url": "https://www.france24.com/en/middle-east/rss",
-   "source": "france24.com",
+   "beat": "desastres",
+   "url": "https://www.unocha.org/rss.xml",
+   "source": "unocha.org",
    "ok": false,
    "count": 0,
-   "error": "HTTP Error 403: Forbidden"
+   "error": "sin items"
   },
   {
    "beat": "tech",
@@ -66,7 +66,7 @@
    "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
    "source": "BBC News",
    "ok": true,
-   "count": 42,
+   "count": 30,
    "error": ""
   },
   {
@@ -199,14 +199,6 @@
   },
   {
    "beat": "desastres",
-   "url": "https://www.unocha.org/rss.xml",
-   "source": "OCHA - United Nations Office for the Coordination of Humanitarian Affairs",
-   "ok": true,
-   "count": 10,
-   "error": ""
-  },
-  {
-   "beat": "desastres",
    "url": "https://earthobservatory.nasa.gov/feeds/natural-hazards.rss",
    "source": "NASA Science",
    "ok": true,
@@ -227,6 +219,14 @@
    "source": "Middle East and north Africa | The Guardian",
    "ok": true,
    "count": 20,
+   "error": ""
+  },
+  {
+   "beat": "medio_oriente",
+   "url": "https://www.france24.com/en/middle-east/rss",
+   "source": "Latest news from the Middle East, daily international news reports - France 24",
+   "ok": true,
+   "count": 30,
    "error": ""
   },
   {
